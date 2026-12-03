@@ -5,7 +5,24 @@ import { formaterDuree } from "@/lib/chrono";
 export const boutonPrincipal =
   "rounded-lg bg-indigo-600 px-5 py-3 font-medium text-white hover:bg-indigo-500 disabled:opacity-50";
 
+export const boutonSecondaire =
+  "rounded-lg border border-neutral-300 px-5 py-3 font-medium hover:bg-neutral-100 disabled:opacity-50 dark:border-neutral-700 dark:hover:bg-neutral-900";
+
 export const carte = "rounded-xl border border-neutral-200 p-4 dark:border-neutral-800";
+
+/** Les notes de recherche, visibles mais plus modifiables (préparation, restitution). */
+export function NotesEnLecture({ notes }: { notes: string }) {
+  return (
+    <section className="flex flex-col gap-2">
+      <h2 className="font-medium">Vos notes</h2>
+      {notes.trim() ? (
+        <p className={`${carte} whitespace-pre-wrap`}>{notes}</p>
+      ) : (
+        <p className="text-sm text-neutral-500">Pas de notes dans l&apos;app.</p>
+      )}
+    </section>
+  );
+}
 
 const SEUIL_ALERTE_MS = 60_000;
 

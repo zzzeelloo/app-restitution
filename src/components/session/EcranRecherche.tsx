@@ -1,6 +1,6 @@
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
-import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
+import type { Envoyer } from "./SessionApp";
 import { boutonPrincipal, carte, Chrono, ConseilPapier, EnTeteSujet } from "./ui";
 
 type Props = {
@@ -8,16 +8,9 @@ type Props = {
   session: Session;
   restantMs: number;
   envoyer: Envoyer;
-  envoyerAvecHeure: EnvoyerAvecHeure;
 };
 
-export default function EcranRecherche({
-  sujet,
-  session,
-  restantMs,
-  envoyer,
-  envoyerAvecHeure,
-}: Props) {
+export default function EcranRecherche({ sujet, session, restantMs, envoyer }: Props) {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-6">
       <header className="sticky top-0 z-10 -mx-4 flex items-start justify-between gap-4 border-b border-neutral-200 bg-background/95 px-4 py-3 backdrop-blur dark:border-neutral-800">
@@ -69,7 +62,7 @@ export default function EcranRecherche({
       <button
         type="button"
         className={`${boutonPrincipal} self-start`}
-        onClick={() => envoyerAvecHeure((maintenant) => ({ type: "PRET", maintenant }))}
+        onClick={() => envoyer({ type: "PRET" })}
       >
         Je suis prêt
       </button>

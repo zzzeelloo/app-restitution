@@ -1,7 +1,13 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { effacerAudios } from "@/lib/audio";
+import { couperMicro, demanderMicro, type StatutMicro } from "@/lib/micro";
 import type { DureeRestitution, Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Jauge from "./Jauge";
 import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
-import { boutonPrincipal, carte, ConseilPapier, EnTeteSujet } from "./ui";
+import { boutonPrincipal, boutonSecondaire, carte, ConseilPapier, EnTeteSujet } from "./ui";
 
 const DUREES: DureeRestitution[] = [2, 5];
 
@@ -13,6 +19,27 @@ type Props = {
 };
 
 export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeure }: Props) {
+  const [statut, setStatut] = useState<StatutMicro>("inconnu");
+  const [flux, setFlux] = useState<MediaStream | null>(null);
+  const [demandeEnCours, setDemandeEnCours] = useState(false);
+
+  // Le micro ne sert ici qu'au test : on le coupe en quittant l'écran.
+  useEffect(() => () => couperMicro(flux), [flux]);
+
+  async function testerMicro() {
+    setDemandeEnCours(true);
+    const resultat = await demanderMicro();
+    setDemandeEnCours(false);
+    setStatut(resultat.statut);
+    setFlux(resultat.statut === "autorise" ? resultat.flux : null);
+  }
+
+  function demarrer() {
+    void effacerAudios(); // enregistrements d'une session précédente
+    const mode = statut === "autorise" ? "oral" : "ecrit";
+    envoyerAvecHeure((maintenant) => ({ type: "DEMARRER", maintenant, mode }));
+  }
+
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-8 px-4 py-10">
       <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
@@ -38,6 +65,57 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         </div>
       </fieldset>
 
+      <section className={`${carte} flex flex-col gap-3`}>
+        <h2 className="font-medium">Micro</h2>
+        {statut === "inconnu" && (
+          <>
+            <p className="text-sm text-neutral-600 dark:text-neutral-400">
+              Votre restitution sera enregistrée pour que vous puissiez la réécouter. Elle reste
+              sur votre appareil.
+            </p>
+            <button
+              type="button"
+              className={`${boutonSecondaire} self-start`}
+              onClick={testerMicro}
+              disabled={demandeEnCours}
+            >
+              {demandeEnCours ? "En attente de votre accord…" : "Activer et tester le micro"}
+            </button>
+          </>
+        )}
+        {statut === "autorise" && (
+          <>
+            <p className="text-sm text-emerald-700 dark:text-emerald-400">
+              Micro activé. Parlez : la barre doit bouger.
+            </p>
+            <Jauge flux={flux} />
+          </>
+        )}
+        {statut === "refuse" && (
+          <>
+            <p className="text-sm text-amber-700 dark:text-amber-400">
+              L&apos;accès au micro est bloqué. Pour l&apos;autoriser, cliquez sur l&apos;icône à
+              gauche de l&apos;adresse du site, puis réessayez. Sinon, vous ferez votre restitution
+              à l&apos;écrit.
+            </p>
+            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+              Réessayer
+            </button>
+          </>
+        )}
+        {statut === "absent" && (
+          <>
+            <p className="text-sm text-amber-700 dark:text-amber-400">
+              Aucun micro utilisable n&apos;a été trouvé. Vous ferez votre restitution à
+              l&apos;écrit.
+            </p>
+            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+              Réessayer
+            </button>
+          </>
+        )}
+      </section>
+
       <div className="flex flex-col gap-2 text-sm text-neutral-600 dark:text-neutral-400">
         <p>Vous avez ensuite 30 minutes pour chercher, sans IA. Vous pouvez finir plus tôt.</p>
         <ConseilPapier />
@@ -46,9 +124,12 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
       <button
         type="button"
         className={`${boutonPrincipal} self-start`}
-        onClick={() => envoyerAvecHeure((maintenant) => ({ type: "DEMARRER", maintenant }))}
+        onClick={demarrer}
+        disabled={statut === "inconnu"}
       >
-        Démarrer les 30 minutes de recherche
+        {statut === "inconnu" || statut === "autorise"
+          ? "Démarrer les 30 minutes de recherche"
+          : "Démarrer (restitution à l'écrit)"}
       </button>
     </main>
   );

@@ -1,12 +1,14 @@
 // Sauvegarde de la session en cours dans localStorage, pour survivre à un
-// rechargement de page. La clé porte un numéro de version : si le format de
-// `Session` change, on passe à v2 et les anciennes sauvegardes sont ignorées.
+// rechargement de page. La clé porte un numéro de version : quand le format de
+// `Session` change, on change de version et les anciennes sauvegardes sont ignorées.
 
 import type { Session } from "./session";
 import { trouverSujet } from "./sujet";
 
-const CLE = "restitution:session:v1";
-const PHASES = ["lancement", "recherche", "restitution", "bilan"];
+// v2 : étape 4 (mode oral/écrit, recommencements, phases preparation et reecoute).
+const CLE = "restitution:session:v2";
+const PHASES = ["lancement", "recherche", "preparation", "restitution", "reecoute", "bilan"];
+const MODES = ["oral", "ecrit"];
 
 /** Relit une sauvegarde. Renvoie null si elle est absente, illisible ou incohérente. */
 export function decoderSession(brut: string | null): Session | null {
@@ -14,6 +16,7 @@ export function decoderSession(brut: string | null): Session | null {
   try {
     const session = JSON.parse(brut) as Session;
     if (!PHASES.includes(session.phase)) return null;
+    if (!MODES.includes(session.mode)) return null;
     if (!trouverSujet(session.sujetId)) return null;
     return session;
   } catch {

@@ -21,6 +21,9 @@ https://claude.ai/artifact/BJC9oL2U52UiLkekUgZcDi
 - Navigation : une seule page `/session`, l'écran affiché dépend de la phase (machine à états). Pas d'URL par écran.
 - Notes : bloc-notes pendant la recherche, **toujours visibles pendant la restitution**. L'app recommande de prendre des notes sur papier (on retient mieux en écrivant).
 - Responsive : l'interface doit bien marcher sur mobile et sur ordinateur.
+- On suit les étapes de réalisation **dans l'ordre** (l'audio avant le tirage).
+- Tirage (étape 5) : bouton « Tirer un sujet » au hasard, avec filtres optionnels par domaine et par format. Changement de sujet (décidé le 2026-12-03) : **un seul** par session, **pendant les 10 premières minutes** de recherche ; le chrono repart à 30:00 et le bloc-notes est vidé. Dans la machine à états : événement `CHANGER_SUJET`, ignoré hors de ces conditions ; l'état garde « changement utilisé ».
+- Git : une branche et une PR par étape (`etape-N-…`).
 
 ### Stack V1
 - Next.js + React + TypeScript, Tailwind CSS, export statique (`output: 'export'`).
@@ -65,7 +68,7 @@ Le parcours théorique est mis en pause au profit du développement : les notion
 1. Rédiger 6 sujets JSON (chaque format au moins une fois, 6 domaines différents) pour tester le format. — **fait** (dossier `sujets/`, 10 sujets dont 5 notions)
 2. Monter le projet (Next.js, TypeScript, Tailwind), le dépôt GitHub et le déploiement automatique. — **fait** (dépôt https://github.com/zzzeelloo/app-restitution, site https://app-restitution-tau.vercel.app, déployé à chaque push sur `main`)
 3. Boucle de base : écrans Recherche, Restitution, Bilan avec un sujet en dur. — **fait** (branche `etape-3-boucle-de-base`) : logique pure dans `src/lib/` (machine à états `session.ts`, `chrono.ts`, `score.ts`, `stockage.ts`) testée avec Vitest (`npm test`), écrans dans `src/components/session/`, CI GitHub Actions (lint, tests, build).
-4. Enregistrement audio et réécoute.
+4. Enregistrement audio et réécoute. — **fait** (branche `etape-4-audio`). Décisions : test du micro avec jauge au lancement ; à la fin de la recherche, phase **Préparation** puis bouton « Je commence » (chrono + enregistrement) ; **3 restitutions max** (2 recommencements, `MAX_RECOMMENCEMENTS`) ; écran **Réécoute** avant le corrigé ; micro coupé hors restitution ; un enregistrement par essai dans IndexedDB (`src/lib/audio.ts`) ; rechargement pendant un enregistrement = événement `INTERRUPTION` (compte comme un essai). Phases : lancement → recherche → preparation → restitution → reecoute → bilan.
 5. Fichiers de sujets, Accueil et tirage.
 6. Historique, score, README.
 7. Tests avec 3 à 5 personnes, puis 50 sujets.
