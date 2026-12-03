@@ -1,6 +1,8 @@
+import { effacerAudios } from "@/lib/audio";
 import { CRITERES, scoreCriteres, scorePointsCles, type Note } from "@/lib/score";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import LecteurRestitution from "./LecteurRestitution";
 import type { Envoyer } from "./SessionApp";
 import { boutonPrincipal, carte, EnTeteSujet } from "./ui";
 
@@ -39,6 +41,19 @@ export default function EcranBilan({ sujet, session, envoyer }: Props) {
           </p>
         </div>
       </header>
+
+      <section className="flex flex-col gap-2">
+        <h2 className="font-semibold">
+          {session.mode === "oral" ? "Votre enregistrement" : "Votre restitution écrite"}
+        </h2>
+        {session.mode === "oral" ? (
+          <LecteurRestitution essai={session.recommencements} />
+        ) : (
+          <p className={`${carte} whitespace-pre-wrap text-sm`}>
+            {session.texteRestitution.trim() || "Vous n'avez rien écrit."}
+          </p>
+        )}
+      </section>
 
       <section className="flex flex-col gap-3">
         <h2 className="text-lg font-semibold">Points clés : cochez ceux que vous avez couverts</h2>
@@ -138,7 +153,10 @@ export default function EcranBilan({ sujet, session, envoyer }: Props) {
       <button
         type="button"
         className={`${boutonPrincipal} self-start`}
-        onClick={() => envoyer({ type: "RECOMMENCER" })}
+        onClick={() => {
+          void effacerAudios();
+          envoyer({ type: "NOUVELLE_SESSION" });
+        }}
       >
         Nouvelle session
       </button>
