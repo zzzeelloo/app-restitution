@@ -18,6 +18,9 @@ https://claude.ai/artifact/BJC9oL2U52UiLkekUgZcDi
 - Format JSON : le corrigé a la même forme pour tous les sujets, une seule liste `points_cles`, sans listes « pour / contre ».
 - Les « concepts à restituer » sont des sujets au format `notion` (pas de type à part) : le catalogue doit en contenir beaucoup.
 - Hébergement : Vercel (déploiement à chaque push). Dépôt GitHub public.
+- Navigation : une seule page `/session`, l'écran affiché dépend de la phase (machine à états). Pas d'URL par écran.
+- Notes : bloc-notes pendant la recherche, **toujours visibles pendant la restitution**. L'app recommande de prendre des notes sur papier (on retient mieux en écrivant).
+- Responsive : l'interface doit bien marcher sur mobile et sur ordinateur.
 
 ### Stack V1
 - Next.js + React + TypeScript, Tailwind CSS, export statique (`output: 'export'`).
@@ -52,7 +55,7 @@ L'utilisateur, Zackarya, vient de l'école 42 (C, C++, un peu de Python ; projet
 3. React (écran = fonction de l'état, composants, état minimal vs valeurs dérivées) — **fait**
 Le parcours théorique est mis en pause au profit du développement : les notions 4 à 8 seront vues au moment où le code en a besoin.
 
-4. Machine à états de la session — **à voir en codant l'étape 3 de réalisation** : il doit lister les événements et écrire la table « dans *état*, si *événement*, alors *nouvel état* » pour les phases Tirage, Recherche, Restitution, Bilan. Point à lui faire découvrir ensuite : le double déclenchement (fin du chrono et clic sur « Je suis prêt » presque en même temps), que la machine à états règle en ignorant les transitions invalides.
+4. Machine à états de la session — **codée** (`src/lib/session.ts`) ; notes d'origine : il doit lister les événements et écrire la table « dans *état*, si *événement*, alors *nouvel état* » pour les phases Tirage, Recherche, Restitution, Bilan. Point à lui faire découvrir ensuite : le double déclenchement (fin du chrono et clic sur « Je suis prêt » presque en même temps), que la machine à états règle en ignorant les transitions invalides.
 5. Le temps et le chrono
 6. Les API du navigateur (micro, permissions)
 7. Le stockage local
@@ -60,8 +63,8 @@ Le parcours théorique est mis en pause au profit du développement : les notion
 
 ## Étapes de réalisation
 1. Rédiger 6 sujets JSON (chaque format au moins une fois, 6 domaines différents) pour tester le format. — **fait** (dossier `sujets/`, 10 sujets dont 5 notions)
-2. Monter le projet (Next.js, TypeScript, Tailwind), le dépôt GitHub et le déploiement automatique.
-3. Boucle de base : écrans Recherche, Restitution, Bilan avec un sujet en dur.
+2. Monter le projet (Next.js, TypeScript, Tailwind), le dépôt GitHub et le déploiement automatique. — **fait** (dépôt https://github.com/zzzeelloo/app-restitution, site https://app-restitution-tau.vercel.app, déployé à chaque push sur `main`)
+3. Boucle de base : écrans Recherche, Restitution, Bilan avec un sujet en dur. — **fait** (branche `etape-3-boucle-de-base`) : logique pure dans `src/lib/` (machine à états `session.ts`, `chrono.ts`, `score.ts`, `stockage.ts`) testée avec Vitest (`npm test`), écrans dans `src/components/session/`, CI GitHub Actions (lint, tests, build).
 4. Enregistrement audio et réécoute.
 5. Fichiers de sujets, Accueil et tirage.
 6. Historique, score, README.
