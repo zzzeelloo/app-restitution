@@ -1,0 +1,44 @@
+{
+  "id": "infini",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "L'infini",
+  "consigne": "Expliquez ce que les mathématiciens entendent par « infini », et montrez qu'il existe plusieurs tailles d'infini.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Infini – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Infini",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et partie mathématique"
+    },
+    {
+      "titre": "Hôtel de Hilbert – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_de_Hilbert",
+      "licence": "CC BY-SA",
+      "a_lire": "L'article entier, il est court"
+    },
+    {
+      "titre": "Argument de la diagonale de Cantor – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Argument_de_la_diagonale_de_Cantor",
+      "licence": "CC BY-SA",
+      "a_lire": "Le principe de la démonstration"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Distinguer l'infini potentiel (on peut toujours ajouter 1) et l'infini actuel (un ensemble infini pris comme un tout)",
+      "Deux ensembles ont la même taille si on peut associer leurs éléments un à un (bijection)",
+      "Hôtel de Hilbert : un hôtel plein à chambres infinies peut accueillir un nouveau client",
+      "Les entiers naturels et les entiers pairs ont la même taille, alors que les pairs sont « inclus » dedans",
+      "Cantor montre par la diagonale que les nombres réels sont plus nombreux que les entiers : il y a des infinis plus grands que d'autres"
+    ],
+    "notions": ["infini potentiel", "infini actuel", "bijection", "ensemble dénombrable", "Cantor"],
+    "pieges": [
+      "Traiter l'infini comme un très grand nombre",
+      "Croire que tous les infinis se valent"
+    ],
+    "pour_aller_plus_loin": ["Les paradoxes de Zénon d'Élée"]
+  }
+}

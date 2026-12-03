@@ -1,0 +1,44 @@
+{
+  "id": "biais-cognitifs",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "Les biais cognitifs",
+  "consigne": "Expliquez ce qu'est un biais cognitif et pourquoi notre cerveau en produit, avec au moins deux exemples précis.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Biais cognitif – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Biais_cognitif",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et origine"
+    },
+    {
+      "titre": "Biais de confirmation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Biais_de_confirmation",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Effet Dunning-Kruger – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Effet_Dunning-Kruger",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et critiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un biais cognitif est une erreur de jugement systématique, pas un hasard : tout le monde la fait, dans le même sens",
+      "Ils viennent de raccourcis mentaux (heuristiques) qui font gagner du temps mais se trompent dans certains cas",
+      "Exemple : le biais de confirmation pousse à chercher et retenir ce qui confirme ce qu'on pense déjà",
+      "Notion popularisée par les travaux de Daniel Kahneman et Amos Tversky dans les années 1970",
+      "On ne les supprime pas, mais on peut s'en protéger : chercher les contre-arguments, s'appuyer sur des données"
+    ],
+    "notions": ["heuristique", "biais de confirmation", "Kahneman et Tversky", "esprit critique"],
+    "pieges": [
+      "Confondre biais cognitif et manque d'intelligence",
+      "Présenter l'effet Dunning-Kruger comme un fait établi sans mentionner les débats sur sa mesure"
+    ],
+    "pour_aller_plus_loin": ["Daniel Kahneman, Système 1 / Système 2 (2011)"]
+  }
+}

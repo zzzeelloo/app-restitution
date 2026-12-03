@@ -1,0 +1,37 @@
+{
+  "id": "entropie",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "L'entropie",
+  "consigne": "Expliquez ce que mesure l'entropie et pourquoi elle donne un sens au temps, avec des exemples de la vie courante.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Entropie (thermodynamique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Entropie_(thermodynamique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et approche statistique"
+    },
+    {
+      "titre": "Deuxième principe de la thermodynamique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_principe_de_la_thermodynamique",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncés du principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'entropie mesure le nombre de façons d'arranger un système à l'échelle microscopique sans changer ce qu'on observe à notre échelle",
+      "Deuxième principe : l'entropie d'un système isolé ne peut qu'augmenter ou rester stable",
+      "La chaleur passe spontanément du chaud vers le froid, jamais l'inverse sans apport d'énergie",
+      "Ce principe explique qu'on voit un verre se briser, mais jamais les morceaux se recoller seuls : c'est la « flèche du temps »"
+    ],
+    "notions": ["deuxième principe de la thermodynamique", "système isolé", "irréversibilité", "Boltzmann"],
+    "pieges": [
+      "Réduire l'entropie au « désordre » sans expliquer ce que l'on compte",
+      "Croire que l'entropie ne peut jamais baisser nulle part (elle peut baisser localement, comme dans un frigo, si elle augmente ailleurs)"
+    ],
+    "pour_aller_plus_loin": ["La formule de Boltzmann gravée sur sa tombe à Vienne"]
+  }
+}

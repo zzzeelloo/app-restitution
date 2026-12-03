@@ -1,0 +1,38 @@
+{
+  "id": "marie-curie",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "personnage",
+  "titre": "Marie Curie",
+  "consigne": "Présentez sa vie et ses découvertes, puis expliquez pourquoi elle compte encore aujourd'hui.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Marie Curie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux scientifiques"
+    },
+    {
+      "titre": "Radioactivité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Radioactivit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et historique"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Née Maria Skłodowska à Varsovie en 1867, elle vient étudier à Paris faute de pouvoir le faire en Pologne",
+      "Avec Pierre Curie, elle découvre le polonium et le radium en 1898",
+      "Prix Nobel de physique en 1903 (avec Pierre Curie et Henri Becquerel), puis de chimie en 1911",
+      "Première femme prix Nobel, et seule personne à l'avoir reçu dans deux sciences différentes",
+      "Pendant la Première Guerre mondiale, elle crée des unités de radiologie mobiles pour soigner les blessés"
+    ],
+    "notions": ["radioactivité", "radium", "polonium", "rayons X"],
+    "pieges": [
+      "Lui attribuer seule la découverte de la radioactivité (Becquerel l'observe en 1896)",
+      "Oublier le contexte : une femme scientifique dans un milieu presque exclusivement masculin"
+    ],
+    "pour_aller_plus_loin": ["Sa mort en 1934, liée à l'exposition aux radiations, et son entrée au Panthéon en 1995"]
+  }
+}

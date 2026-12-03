@@ -1,0 +1,37 @@
+{
+  "id": "chute-mur-de-berlin",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "La chute du mur de Berlin",
+  "consigne": "Racontez l'événement, ses causes et ses conséquences.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Chute du mur de Berlin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin",
+      "licence": "CC BY-SA",
+      "a_lire": "Contexte et déroulement de la nuit du 9 novembre"
+    },
+    {
+      "titre": "Mur de Berlin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin",
+      "licence": "CC BY-SA",
+      "a_lire": "Construction en 1961 et fonctionnement du mur"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le mur est construit en août 1961 par la RDA pour empêcher la fuite de ses habitants vers l'Ouest",
+      "Contexte de 1989 : réformes de Gorbatchev en URSS, ouverture de la frontière hongroise, grandes manifestations en RDA",
+      "Le 9 novembre 1989, une annonce confuse lors d'une conférence de presse pousse les Berlinois vers les postes-frontières, qui finissent par s'ouvrir",
+      "Conséquences : réunification de l'Allemagne le 3 octobre 1990, puis fin de la guerre froide avec la disparition de l'URSS en 1991"
+    ],
+    "notions": ["guerre froide", "RDA et RFA", "rideau de fer", "réunification"],
+    "pieges": [
+      "Confondre la chute du mur (1989) et la réunification (1990)",
+      "Croire que le mur a été détruit en une nuit : ce sont les passages qui s'ouvrent, la démolition prend des mois"
+    ],
+    "pour_aller_plus_loin": ["Le rôle des manifestations du lundi à Leipzig"]
+  }
+}

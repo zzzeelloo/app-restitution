@@ -1,0 +1,34 @@
+{
+  "id": "liberte-et-loi",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "question",
+  "titre": "Peut-on être libre sans lois ?",
+  "consigne": "Expliquez pourquoi la question se pose, puis donnez deux réponses argumentées.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Liberté – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Sections sur la liberté politique"
+    },
+    {
+      "titre": "Rousseau, Du contrat social (1762) – Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Du_contrat_social",
+      "licence": "domaine public",
+      "a_lire": "Livre I, chapitre 8"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Distinguer liberté naturelle (faire ce qu'on veut) et liberté civile (garantie par la loi)",
+      "Sans loi, la liberté de chacun dépend de la force des autres",
+      "Rousseau : obéir à la loi qu'on s'est prescrite, c'est la liberté",
+      "Limite : une loi injuste peut opprimer (désobéissance civile)"
+    ],
+    "notions": ["liberté", "loi", "contrat social", "état de nature"],
+    "pieges": ["Confondre liberté et absence de contrainte"],
+    "pour_aller_plus_loin": ["Montesquieu, De l'esprit des lois, livre XI"]
+  }
+}

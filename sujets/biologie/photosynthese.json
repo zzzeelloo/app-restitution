@@ -1,0 +1,37 @@
+{
+  "id": "photosynthese",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "La photosynthèse",
+  "consigne": "Expliquez comment une plante fabrique sa matière à partir de la lumière, et pourquoi c'est essentiel pour la vie sur Terre.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Photosynthèse – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et bilan de la réaction"
+    },
+    {
+      "titre": "Chlorophylle – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chlorophylle",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La plante utilise l'énergie de la lumière pour fabriquer du sucre (glucose) à partir de CO2 et d'eau",
+      "La réaction rejette du dioxygène : c'est l'origine de l'oxygène de l'atmosphère",
+      "Elle a lieu dans les chloroplastes, grâce à la chlorophylle qui capte la lumière (et donne la couleur verte)",
+      "Elle est à la base presque de toutes les chaînes alimentaires et retire du CO2 de l'air"
+    ],
+    "notions": ["chlorophylle", "chloroplaste", "glucose", "dioxygène", "chaîne alimentaire"],
+    "pieges": [
+      "Croire que la plante tire sa matière du sol : l'essentiel vient du CO2 de l'air",
+      "Oublier que les plantes respirent aussi, jour et nuit"
+    ],
+    "pour_aller_plus_loin": ["Le rôle du phytoplancton dans la production d'oxygène"]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "inflation",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "L'inflation",
+  "consigne": "Expliquez ce qu'est l'inflation, comment on la mesure, d'où elle vient et comment on la combat.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Inflation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Inflation",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, mesure et causes"
+    },
+    {
+      "titre": "Indice des prix à la consommation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Indice_des_prix_%C3%A0_la_consommation",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Banque centrale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Banque_centrale",
+      "licence": "CC BY-SA",
+      "a_lire": "Le rôle des taux directeurs"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'inflation est la hausse générale et durable des prix, qui fait baisser le pouvoir d'achat de la monnaie",
+      "On la mesure avec un indice des prix à la consommation, calculé sur un panier de biens et de services (l'INSEE en France)",
+      "Elle peut venir d'une demande plus forte que l'offre, ou de la hausse des coûts de production (énergie, matières premières)",
+      "Les banques centrales la combattent en relevant leurs taux d'intérêt, ce qui freine le crédit et la demande",
+      "La Banque centrale européenne vise une inflation d'environ 2 % par an"
+    ],
+    "notions": ["pouvoir d'achat", "indice des prix", "taux directeur", "banque centrale", "déflation"],
+    "pieges": [
+      "Confondre la hausse du prix d'un seul produit et l'inflation, qui concerne l'ensemble des prix",
+      "Croire qu'une inflation nulle est toujours l'objectif"
+    ],
+    "pour_aller_plus_loin": ["L'hyperinflation en Allemagne en 1923"]
+  }
+}

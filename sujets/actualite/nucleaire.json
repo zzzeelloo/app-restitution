@@ -1,0 +1,51 @@
+{
+  "id": "nucleaire",
+  "famille": "societe",
+  "domaine": "actualite",
+  "format": "question",
+  "titre": "Quels sont les enjeux du nucléaire ?",
+  "consigne": "Expliquez la place du nucléaire dans la production d'électricité, puis ses atouts et ses limites.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Énergie nucléaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_nucl%C3%A9aire",
+      "licence": "CC BY-SA",
+      "a_lire": "Avantages, inconvénients et controverses"
+    },
+    {
+      "titre": "Électricité en France – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lectricit%C3%A9_en_France",
+      "licence": "CC BY-SA",
+      "a_lire": "La part du nucléaire dans la production"
+    },
+    {
+      "titre": "Déchet radioactif – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9chet_radioactif",
+      "licence": "CC BY-SA",
+      "a_lire": "Déchets à vie longue et stockage"
+    },
+    {
+      "titre": "Sortie du nucléaire civil – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sortie_du_nucl%C3%A9aire_civil",
+      "licence": "CC BY-SA",
+      "a_lire": "Les pays qui ont choisi d'en sortir, comme l'Allemagne"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une centrale nucléaire émet très peu de CO2",
+      "Sa production est pilotable : disponible même sans vent ni soleil",
+      "La France tire environ deux tiers de son électricité du nucléaire",
+      "Les déchets radioactifs restent dangereux pendant des milliers d'années, sans solution définitive en service",
+      "Des accidents graves ont eu lieu : Tchernobyl en 1986, Fukushima en 2011",
+      "Les chantiers sont très longs et coûteux, et l'uranium est importé"
+    ],
+    "notions": ["énergie pilotable", "mix électrique", "déchets à vie longue", "transition énergétique"],
+    "pieges": [
+      "Confondre l'électricité et l'énergie totale consommée (transports, chauffage)",
+      "Croire que la fumée blanche des centrales est polluante : c'est de la vapeur d'eau"
+    ],
+    "pour_aller_plus_loin": ["La sortie du nucléaire en Allemagne, achevée en 2023"]
+  }
+}

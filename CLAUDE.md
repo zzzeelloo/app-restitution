@@ -1,0 +1,69 @@
+# Projet : app de recherche et restitution (sans IA)
+
+## Le projet
+
+Webapp grand public. L'utilisateur tire un sujet parmi une vingtaine de domaines (sciences, histoire, économie, arts, technologie, philosophie…), a 30 minutes pour faire ses recherches **sans IA**, puis restitue ce qu'il a appris à l'oral en 2 ou 5 minutes. Ensuite, il compare sa restitution à un corrigé et s'auto-évalue.
+
+Objectif double : projet portfolio (code propre, déployé, testé) et vrai produit (trouver des utilisateurs).
+
+Cadrage complet (écrans, catalogue de sujets, format JSON, grille, périmètre) :
+https://claude.ai/artifact/BJC9oL2U52UiLkekUgZcDi
+
+### Décisions V1
+- Public : curieux, grand public.
+- Sources : corpus intégré à chaque sujet (références libres de droits ou liens) + recherche libre « sur l'honneur ».
+- Restitution : orale, enregistrée dans le navigateur, **sans correction automatique** (correction IA = V2). Repli en restitution écrite si le micro est refusé ou absent.
+- Lancement : environ 50 sujets, 5 par domaine sur 10 domaines.
+- Cinq formats de sujet : question, notion, comment ça marche, personnage, événement. Le format « débat » du cadrage est **retiré** (2026-12-03) : l'app sert à restituer, pas à débattre.
+- Format JSON : le corrigé a la même forme pour tous les sujets, une seule liste `points_cles`, sans listes « pour / contre ».
+- Les « concepts à restituer » sont des sujets au format `notion` (pas de type à part) : le catalogue doit en contenir beaucoup.
+- Hébergement : Vercel (déploiement à chaque push). Dépôt GitHub public.
+
+### Stack V1
+- Next.js + React + TypeScript, Tailwind CSS, export statique (`output: 'export'`).
+- Sujets en fichiers JSON dans `sujets/`, validés par un schéma Zod au build.
+- Tout tourne dans le navigateur : pas de serveur, pas de comptes.
+- Micro : `getUserMedia` + `MediaRecorder`. Stockage : `localStorage` (session en cours, réglages) et IndexedDB via `idb-keyval` (audio, historique).
+- Hébergement : Vercel ou GitHub Pages. Tests : Vitest (logique), Playwright (parcours complet).
+
+### Principes d'implémentation déjà établis
+- L'écran est une fonction de l'état. On stocke l'état **minimal** ; tout ce qui se calcule est dérivé (temps restant, score, références du sujet).
+- État d'une session : phase, sujet, relance utilisée, durée de restitution, mode (oral/écrit), heure de fin du chrono, notes de recherche, enregistrement (ou texte), points cochés et notes des critères.
+- Chrono : un callback régulier dit *quand* vérifier, l'heure de fin stockée dit *où on en est*. Jamais de compteur décrémenté, jamais de boucle bloquante.
+- La session est sauvegardée dans `localStorage` pour survivre à un rechargement. Le score est calculé pendant la session et figé seulement dans l'historique.
+- Le micro est demandé dès le début de la session. Gérer séparément « refusé » et « pas de micro ».
+
+## Mode de travail (important)
+
+L'utilisateur, Zackarya, vient de l'école 42 (C, C++, un peu de Python ; projets ft_irc, cub3D, so_long, pipex). Il découvre le développement web.
+
+**Depuis le 2026-12-03 : on développe en se formant.** Claude écrit le code, mais **explique à chaque étape ce qu'il fait et pourquoi** (le choix, l'alternative écartée, ce que ça change pour la suite).
+
+- Expliquer les concepts avec des analogies tirées du C et de ses projets (ex. : boucle d'événements ≈ `poll()` dans ft_irc ; rendu React ≈ redessiner la scène depuis l'état dans cub3D).
+- Avancer par petites étapes vérifiables ; à la fin de chacune, résumer ce qui a été fait.
+- **Aucune question de cours ni de vérification de ses connaissances.** Poser les questions **avant** d'implémenter, et seulement sur les choix de structure du projet (format, organisation, outils) ; ensuite, exécuter.
+- S'il veut écrire une partie lui-même, le laisser faire : relire son code, signaler ce qui cloche et pourquoi, sans le réécrire.
+- Toujours répondre en français.
+
+## Avancement du parcours
+
+1. Comment marche le web (DNS, HTTP, requêtes, SPA) — **fait**
+2. JavaScript vu depuis le C (un seul thread, boucle d'événements, callbacks, promesses, async/await) — **fait**
+3. React (écran = fonction de l'état, composants, état minimal vs valeurs dérivées) — **fait**
+Le parcours théorique est mis en pause au profit du développement : les notions 4 à 8 seront vues au moment où le code en a besoin.
+
+4. Machine à états de la session — **à voir en codant l'étape 3 de réalisation** : il doit lister les événements et écrire la table « dans *état*, si *événement*, alors *nouvel état* » pour les phases Tirage, Recherche, Restitution, Bilan. Point à lui faire découvrir ensuite : le double déclenchement (fin du chrono et clic sur « Je suis prêt » presque en même temps), que la machine à états règle en ignorant les transitions invalides.
+5. Le temps et le chrono
+6. Les API du navigateur (micro, permissions)
+7. Le stockage local
+8. Le build et le déploiement
+
+## Étapes de réalisation
+1. Rédiger 6 sujets JSON (chaque format au moins une fois, 6 domaines différents) pour tester le format. — **fait** (dossier `sujets/`, 10 sujets dont 5 notions)
+2. Monter le projet (Next.js, TypeScript, Tailwind), le dépôt GitHub et le déploiement automatique.
+3. Boucle de base : écrans Recherche, Restitution, Bilan avec un sujet en dur.
+4. Enregistrement audio et réécoute.
+5. Fichiers de sujets, Accueil et tirage.
+6. Historique, score, README.
+7. Tests avec 3 à 5 personnes, puis 50 sujets.
+8. Publication sur le portfolio.

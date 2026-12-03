@@ -1,0 +1,44 @@
+{
+  "id": "comment-marche-internet",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche Internet ?",
+  "consigne": "Expliquez le trajet d'une page web, de l'adresse tapée jusqu'à l'affichage, en nommant les grandes étapes.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Internet – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Internet",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction, historique et fonctionnement technique"
+    },
+    {
+      "titre": "Suite des protocoles Internet – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet",
+      "licence": "CC BY-SA",
+      "a_lire": "Le rôle de TCP et d'IP"
+    },
+    {
+      "titre": "Domain Name System – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Domain_Name_System",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Internet est un réseau de réseaux, relié par des routeurs et des câbles (dont des câbles sous-marins)",
+      "Chaque machine a une adresse IP ; le DNS traduit un nom comme wikipedia.org en adresse IP",
+      "Les données voyagent découpées en paquets, qui peuvent prendre des chemins différents",
+      "TCP vérifie que tous les paquets arrivent et les remet dans l'ordre",
+      "Le Web (pages, liens, HTTP) n'est qu'un service parmi d'autres qui utilisent Internet"
+    ],
+    "notions": ["adresse IP", "DNS", "paquet", "routeur", "TCP/IP", "HTTP"],
+    "pieges": [
+      "Confondre Internet et le Web",
+      "Croire qu'Internet passe surtout par satellite"
+    ],
+    "pour_aller_plus_loin": ["ARPANET (1969) et l'invention du Web au CERN par Tim Berners-Lee"]
+  }
+}
