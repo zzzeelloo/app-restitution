@@ -1,13 +1,23 @@
 import Link from "next/link";
+import { chargerCatalogue } from "@/lib/catalogue";
+import { libelleDomaine } from "@/lib/libelles";
+import { domainesDisponibles } from "@/lib/tirage";
 
 const ETAPES = [
-  { titre: "Un sujet", texte: "Une question, une notion, un personnage, un événement…" },
+  {
+    titre: "Un sujet tiré au sort",
+    texte: "Une question, une notion, un personnage, un événement… Filtrez si vous voulez.",
+  },
   { titre: "30 minutes de recherche", texte: "Avec les sources proposées ou ailleurs, mais sans IA." },
   { titre: "2 ou 5 minutes à l'oral", texte: "Vous restituez ce que vous avez compris, à voix haute." },
   { titre: "Le corrigé", texte: "Vous comparez et vous vous notez sur une grille simple." },
 ];
 
 export default function Accueil() {
+  // Lu au build : la page d'accueil reste un fichier HTML statique.
+  const catalogue = chargerCatalogue();
+  const domaines = domainesDisponibles(catalogue);
+
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-10 px-4 py-12 sm:py-20">
       <header className="flex flex-col gap-4">
@@ -35,6 +45,22 @@ export default function Accueil() {
           </li>
         ))}
       </ol>
+
+      <section className="flex flex-col gap-3">
+        <h2 className="font-medium">
+          {catalogue.length} sujets dans {domaines.length} domaines
+        </h2>
+        <ul className="flex flex-wrap gap-2">
+          {domaines.map((domaine) => (
+            <li
+              key={domaine}
+              className="rounded-full bg-neutral-100 px-3 py-1 text-sm dark:bg-neutral-800"
+            >
+              {libelleDomaine(domaine)}
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <Link
         href="/session"

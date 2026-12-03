@@ -1,6 +1,8 @@
 // Petits éléments d'interface partagés par les écrans de la session.
 
 import { formaterDuree } from "@/lib/chrono";
+import { LIBELLES_FORMAT, libelleDomaine } from "@/lib/libelles";
+import type { Sujet } from "@/lib/sujet";
 
 export const boutonPrincipal =
   "rounded-lg bg-indigo-600 px-5 py-3 font-medium text-white hover:bg-indigo-500 disabled:opacity-50";
@@ -48,6 +50,21 @@ export function EnTeteSujet({ titre, consigne }: { titre: string; consigne?: str
       <h1 className="text-xl font-semibold leading-tight sm:text-2xl">{titre}</h1>
       {consigne && <p className="text-sm text-neutral-600 dark:text-neutral-400">{consigne}</p>}
     </div>
+  );
+}
+
+/** Domaine et format du sujet, en petites étiquettes. */
+export function BadgesSujet({ sujet }: { sujet: Sujet }) {
+  const badge = "rounded-full px-3 py-1 text-xs font-medium";
+  return (
+    <p className="flex flex-wrap gap-2">
+      <span className={`${badge} bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300`}>
+        {libelleDomaine(sujet.domaine)}
+      </span>
+      <span className={`${badge} bg-neutral-100 dark:bg-neutral-800`}>
+        {LIBELLES_FORMAT[sujet.format]}
+      </span>
+    </p>
   );
 }
 

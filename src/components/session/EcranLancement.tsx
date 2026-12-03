@@ -7,7 +7,14 @@ import type { DureeRestitution, Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import Jauge from "./Jauge";
 import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
-import { boutonPrincipal, boutonSecondaire, carte, ConseilPapier, EnTeteSujet } from "./ui";
+import {
+  BadgesSujet,
+  boutonPrincipal,
+  boutonSecondaire,
+  carte,
+  ConseilPapier,
+  EnTeteSujet,
+} from "./ui";
 
 const DUREES: DureeRestitution[] = [2, 5];
 
@@ -42,7 +49,17 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
 
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-8 px-4 py-10">
-      <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
+      <header className="flex flex-col gap-3">
+        <BadgesSujet sujet={sujet} />
+        <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
+        <button
+          type="button"
+          className="self-start text-sm text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-400"
+          onClick={() => envoyer({ type: "RETOUR_AU_TIRAGE" })}
+        >
+          ← Tirer un autre sujet
+        </button>
+      </header>
 
       <fieldset className={`${carte} flex flex-col gap-3`}>
         <legend className="px-1 font-medium">Durée de votre restitution orale</legend>

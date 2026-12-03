@@ -1,16 +1,26 @@
+import { formaterDuree } from "@/lib/chrono";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import type { Envoyer } from "./SessionApp";
-import { boutonPrincipal, carte, Chrono, ConseilPapier, EnTeteSujet } from "./ui";
+import {
+  boutonPrincipal,
+  boutonSecondaire,
+  carte,
+  Chrono,
+  ConseilPapier,
+  EnTeteSujet,
+} from "./ui";
 
 type Props = {
   sujet: Sujet;
   session: Session;
   restantMs: number;
   envoyer: Envoyer;
+  /** Présent tant que le changement de sujet est possible. */
+  changement: { restantMs: number; changer: () => void } | null;
 };
 
-export default function EcranRecherche({ sujet, session, restantMs, envoyer }: Props) {
+export default function EcranRecherche({ sujet, session, restantMs, envoyer, changement }: Props) {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-6">
       <header className="sticky top-0 z-10 -mx-4 flex items-start justify-between gap-4 border-b border-neutral-200 bg-background/95 px-4 py-3 backdrop-blur dark:border-neutral-800">
@@ -59,13 +69,20 @@ export default function EcranRecherche({ sujet, session, restantMs, envoyer }: P
         </section>
       </div>
 
-      <button
-        type="button"
-        className={`${boutonPrincipal} self-start`}
-        onClick={() => envoyer({ type: "PRET" })}
-      >
-        Je suis prêt
-      </button>
+      <div className="flex flex-wrap items-center gap-3">
+        <button
+          type="button"
+          className={boutonPrincipal}
+          onClick={() => envoyer({ type: "PRET" })}
+        >
+          Je suis prêt
+        </button>
+        {changement && (
+          <button type="button" className={boutonSecondaire} onClick={changement.changer}>
+            Changer de sujet (encore {formaterDuree(changement.restantMs)})
+          </button>
+        )}
+      </div>
     </main>
   );
 }
