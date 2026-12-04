@@ -1,15 +1,32 @@
 import { describe, expect, it } from "vitest";
 import { DUREE_RECHERCHE_MS, MINUTE_MS } from "./chrono";
-import { nouvelleSession, transition, type Evenement, type Mode, type Session } from "./session";
+import {
+  DELAI_CHANGEMENT_MS,
+  nouvelleSession,
+  peutChangerSujet,
+  transition,
+  type Evenement,
+  type Mode,
+  type Session,
+} from "./session";
 
 const T0 = 1_000_000;
+const FILTRES = { domaine: "mathematiques", format: null };
 
 function enchainer(session: Session, ...evenements: Evenement[]): Session {
   return evenements.reduce(transition, session);
 }
 
+function enLancement(): Session {
+  return enchainer(
+    nouvelleSession(FILTRES),
+    { type: "TIRER", sujetId: "infini" },
+    { type: "CHOISIR_SUJET" },
+  );
+}
+
 function enRecherche(mode: Mode = "oral"): Session {
-  return transition(nouvelleSession("infini"), { type: "DEMARRER", maintenant: T0, mode });
+  return transition(enLancement(), { type: "DEMARRER", maintenant: T0, mode });
 }
 
 function enPreparation(mode: Mode = "oral"): Session {
@@ -28,16 +45,59 @@ function enBilan(): Session {
   return transition(enReecoute(), { type: "VOIR_CORRIGE" });
 }
 
-describe("lancement", () => {
-  it("une nouvelle session commence en lancement, sans chrono", () => {
-    const session = nouvelleSession("infini");
-    expect(session.phase).toBe("lancement");
+describe("tirage", () => {
+  it("une nouvelle session commence au tirage, sans sujet ni chrono", () => {
+    const session = nouvelleSession();
+    expect(session.phase).toBe("tirage");
+    expect(session.sujetId).toBeNull();
     expect(session.finChrono).toBeNull();
-    expect(session.recommencements).toBe(0);
+    expect(session.changementUtilise).toBe(false);
+  });
+
+  it("on peut retirer autant qu'on veut avant le chrono", () => {
+    const session = enchainer(
+      nouvelleSession(),
+      { type: "TIRER", sujetId: "infini" },
+      { type: "TIRER", sujetId: "entropie" },
+      { type: "TIRER", sujetId: "inflation" },
+    );
+    expect(session.sujetId).toBe("inflation");
+    expect(session.phase).toBe("tirage");
+  });
+
+  it("changer les filtres retire le sujet tiré", () => {
+    const tire = transition(nouvelleSession(), { type: "TIRER", sujetId: "infini" });
+    const session = transition(tire, { type: "FILTRER", filtres: FILTRES });
+    expect(session.filtres).toEqual(FILTRES);
+    expect(session.sujetId).toBeNull();
+  });
+
+  it("on ne peut pas choisir avant d'avoir tiré", () => {
+    const avant = nouvelleSession();
+    expect(transition(avant, { type: "CHOISIR_SUJET" })).toBe(avant);
+  });
+
+  it("on ne peut pas démarrer la recherche depuis le tirage", () => {
+    const avant = transition(nouvelleSession(), { type: "TIRER", sujetId: "infini" });
+    expect(transition(avant, { type: "DEMARRER", maintenant: T0, mode: "oral" })).toBe(avant);
+  });
+});
+
+describe("lancement", () => {
+  it("« Choisir ce sujet » mène au lancement", () => {
+    const session = enLancement();
+    expect(session.phase).toBe("lancement");
+    expect(session.sujetId).toBe("infini");
+  });
+
+  it("on peut revenir au tirage, en gardant le sujet tiré", () => {
+    const session = transition(enLancement(), { type: "RETOUR_AU_TIRAGE" });
+    expect(session.phase).toBe("tirage");
+    expect(session.sujetId).toBe("infini");
   });
 
   it("on peut choisir la durée de restitution", () => {
-    const session = transition(nouvelleSession("infini"), { type: "CHOISIR_DUREE", duree: 5 });
+    const session = transition(enLancement(), { type: "CHOISIR_DUREE", duree: 5 });
     expect(session.dureeRestitution).toBe(5);
   });
 
@@ -75,6 +135,48 @@ describe("recherche", () => {
     const fin = T0 + DUREE_RECHERCHE_MS;
     const session = transition(enRecherche(), { type: "TEMPS_ECOULE", maintenant: fin });
     expect(session.phase).toBe("preparation");
+  });
+});
+
+describe("changement de sujet", () => {
+  const changer = (maintenant: number, sujetId = "entropie"): Evenement => ({
+    type: "CHANGER_SUJET",
+    sujetId,
+    maintenant,
+  });
+
+  it("remplace le sujet, efface les notes et relance 30 minutes", () => {
+    const avecNotes = transition(enRecherche(), { type: "ECRIRE_NOTES", notes: "Cantor" });
+    const t = T0 + 5 * MINUTE_MS;
+    const session = transition(avecNotes, changer(t));
+    expect(session.sujetId).toBe("entropie");
+    expect(session.notes).toBe("");
+    expect(session.finChrono).toBe(t + DUREE_RECHERCHE_MS);
+    expect(session.changementUtilise).toBe(true);
+    expect(session.phase).toBe("recherche");
+  });
+
+  it("n'est possible qu'une fois", () => {
+    const une = transition(enRecherche(), changer(T0 + MINUTE_MS));
+    expect(transition(une, changer(T0 + 2 * MINUTE_MS, "inflation"))).toBe(une);
+  });
+
+  it("n'est plus possible après 10 minutes de recherche", () => {
+    const avant = enRecherche();
+    expect(peutChangerSujet(avant, T0 + DELAI_CHANGEMENT_MS - 1)).toBe(true);
+    expect(peutChangerSujet(avant, T0 + DELAI_CHANGEMENT_MS)).toBe(false);
+    expect(transition(avant, changer(T0 + DELAI_CHANGEMENT_MS))).toBe(avant);
+  });
+
+  it("vers le même sujet, est ignoré", () => {
+    const avant = enRecherche();
+    expect(transition(avant, changer(T0, "infini"))).toBe(avant);
+  });
+
+  it("est impossible hors de la recherche", () => {
+    const avant = enPreparation();
+    expect(peutChangerSujet(avant, T0)).toBe(false);
+    expect(transition(avant, changer(T0))).toBe(avant);
   });
 });
 
@@ -215,9 +317,9 @@ describe("bilan", () => {
     expect(transition(avant, { type: "REFAIRE_RESTITUTION" })).toBe(avant);
   });
 
-  it("NOUVELLE_SESSION repart d'une session vierge sur le même sujet", () => {
+  it("NOUVELLE_SESSION repart au tirage, en gardant les filtres", () => {
     const session = transition(enBilan(), { type: "NOUVELLE_SESSION" });
-    expect(session).toEqual(nouvelleSession("infini"));
+    expect(session).toEqual(nouvelleSession(FILTRES));
   });
 });
 

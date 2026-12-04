@@ -2,17 +2,26 @@
 
 import { use, useCallback, useEffect, useState } from "react";
 import { browser } from "react-dom";
-import { tempsRestant } from "@/lib/chrono";
+import { DUREE_RECHERCHE_MS, tempsRestant } from "@/lib/chrono";
 import { couperMicro, demanderMicro } from "@/lib/micro";
-import { nouvelleSession, transition, type Evenement, type Session } from "@/lib/session";
+import {
+  DELAI_CHANGEMENT_MS,
+  nouvelleSession,
+  peutChangerSujet,
+  transition,
+  type Evenement,
+  type Session,
+} from "@/lib/session";
 import { chargerSession, sauvegarderSession } from "@/lib/stockage";
-import { SUJET_DEMO, trouverSujet } from "@/lib/sujet";
+import type { Sujet } from "@/lib/sujet";
+import { tirerSujet } from "@/lib/tirage";
 import EcranBilan from "./EcranBilan";
 import EcranLancement from "./EcranLancement";
 import EcranPreparation from "./EcranPreparation";
 import EcranRecherche from "./EcranRecherche";
 import EcranReecoute from "./EcranReecoute";
 import EcranRestitution from "./EcranRestitution";
+import EcranTirage from "./EcranTirage";
 
 /** Fréquence à laquelle on vérifie le chrono (le temps restant, lui, vient de l'heure de fin). */
 const INTERVALLE_CHRONO_MS = 250;
@@ -26,19 +35,24 @@ export type Envoyer = (evenement: Evenement) => void;
 /** Pour les événements qui ont besoin de l'heure : on la lit au moment du clic. */
 export type EnvoyerAvecHeure = (creer: (maintenant: number) => Evenement) => void;
 
-function sessionDeDepart(): Session {
-  const sauvegardee = chargerSession();
-  if (!sauvegardee) return nouvelleSession(SUJET_DEMO.id);
+function sessionDeDepart(catalogue: readonly Sujet[]): Session {
+  const sauvegardee = chargerSession((id) => catalogue.some((s) => s.id === id));
+  if (!sauvegardee) return nouvelleSession();
   // Un rechargement pendant un enregistrement le perd : la machine à états
   // décide de la suite (nouvel essai, ou réécoute s'il n'en reste plus).
   return transition(sauvegardee, { type: "INTERRUPTION" });
 }
 
-export default function SessionApp() {
+type Props = {
+  /** Tous les sujets, lus et validés au build par la page. */
+  catalogue: readonly Sujet[];
+};
+
+export default function SessionApp({ catalogue }: Props) {
   // Ce composant lit localStorage : il ne s'exécute que dans le navigateur.
   use(browser("La session en cours est lue depuis localStorage."));
 
-  const [session, setSession] = useState<Session>(sessionDeDepart);
+  const [session, setSession] = useState<Session>(() => sessionDeDepart(catalogue));
   const [maintenant, setMaintenant] = useState(() => Date.now());
   /** Flux du micro pendant la restitution orale. Jamais sauvegardé : il n'existe que dans cet onglet. */
   const [flux, setFlux] = useState<MediaStream | null>(null);
@@ -95,8 +109,32 @@ export default function SessionApp() {
     envoyerAvecHeure((t) => ({ type: "COMMENCER", maintenant: t }));
   }, [mode, envoyer, envoyerAvecHeure]);
 
-  const sujet = trouverSujet(session.sujetId) ?? SUJET_DEMO;
+  // Changer de sujet : nouveau tirage avec les mêmes filtres, sans retomber sur le sujet actuel.
+  const { filtres, sujetId } = session;
+  const changerSujet = useCallback(() => {
+    const nouveau = tirerSujet(catalogue, filtres, sujetId);
+    if (!nouveau) return;
+    const ok = window.confirm(
+      "Changer de sujet ? Vos notes seront effacées et le chrono repartira à 30:00. " +
+        "Vous ne pourrez le faire qu'une fois.",
+    );
+    if (ok) envoyerAvecHeure((t) => ({ type: "CHANGER_SUJET", sujetId: nouveau.id, maintenant: t }));
+  }, [catalogue, filtres, sujetId, envoyerAvecHeure]);
+
+  const sujet = catalogue.find((s) => s.id === sujetId);
   const restantMs = finChrono === null ? 0 : tempsRestant(finChrono, maintenant);
+
+  if (phase === "tirage") {
+    return <EcranTirage catalogue={catalogue} session={session} sujet={sujet} envoyer={envoyer} />;
+  }
+  // Après le tirage, le sujet existe toujours : la machine à états l'exige pour en
+  // sortir, et une sauvegarde qui pointe vers un sujet retiré est ignorée au chargement.
+  if (!sujet) throw new Error(`Sujet introuvable : ${sujetId}`);
+
+  const changement =
+    peutChangerSujet(session, maintenant) && tirerSujet(catalogue, filtres, sujetId) !== null
+      ? { restantMs: restantMs - (DUREE_RECHERCHE_MS - DELAI_CHANGEMENT_MS), changer: changerSujet }
+      : null;
 
   switch (phase) {
     case "lancement":
@@ -110,7 +148,13 @@ export default function SessionApp() {
       );
     case "recherche":
       return (
-        <EcranRecherche sujet={sujet} session={session} restantMs={restantMs} envoyer={envoyer} />
+        <EcranRecherche
+          sujet={sujet}
+          session={session}
+          restantMs={restantMs}
+          envoyer={envoyer}
+          changement={changement}
+        />
       );
     case "preparation":
       return (

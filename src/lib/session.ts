@@ -8,14 +8,19 @@
 // presque ensemble, le second événement tombe dans la phase suivante, où il
 // est ignoré.
 //
-//   lancement → recherche → preparation → restitution → reecoute → bilan
-//                              ↑______________|______________|
-//                         refaire la restitution (2 fois au plus)
+//   tirage ⇄ lancement → recherche → preparation → restitution → reecoute → bilan
+//                         ↺ changer de sujet  ↑______________|______________|
+//                          (une fois)    refaire la restitution (2 fois au plus)
+//
+// Le hasard reste hors de la machine : TIRER et CHANGER_SUJET arrivent avec
+// l'id déjà tiré (voir tirage.ts).
 
 import { DUREE_RECHERCHE_MS, MINUTE_MS } from "./chrono";
 import type { CritereId, Note, NotesCriteres } from "./score";
+import { SANS_FILTRE, type Filtres } from "./tirage";
 
 export type Phase =
+  | "tirage"
   | "lancement"
   | "recherche"
   | "preparation"
@@ -29,10 +34,18 @@ export type Mode = "oral" | "ecrit";
 /** On peut refaire sa restitution 2 fois : 3 restitutions en tout. */
 export const MAX_RECOMMENCEMENTS = 2;
 
+/** On peut changer de sujet une fois, pendant les 10 premières minutes de recherche. */
+export const DELAI_CHANGEMENT_MS = 10 * MINUTE_MS;
+
 /** État minimal : tout le reste (temps restant, score, sujet complet) se calcule. */
 export type Session = {
   phase: Phase;
-  sujetId: string;
+  /** null seulement en phase tirage, tant que rien n'a été tiré. */
+  sujetId: string | null;
+  /** Filtres du tirage, réutilisés pour un changement de sujet. */
+  filtres: Filtres;
+  /** Le changement de sujet (unique) a-t-il déjà servi ? */
+  changementUtilise: boolean;
   dureeRestitution: DureeRestitution;
   mode: Mode;
   /** Heure de fin du chrono en cours (ms depuis 1970), ou null s'il n'y en a pas. */
@@ -48,9 +61,14 @@ export type Session = {
 };
 
 export type Evenement =
+  | { type: "FILTRER"; filtres: Filtres }
+  | { type: "TIRER"; sujetId: string }
+  | { type: "CHOISIR_SUJET" }
+  | { type: "RETOUR_AU_TIRAGE" }
   | { type: "CHOISIR_DUREE"; duree: DureeRestitution }
   | { type: "DEMARRER"; maintenant: number; mode: Mode }
   | { type: "ECRIRE_NOTES"; notes: string }
+  | { type: "CHANGER_SUJET"; sujetId: string; maintenant: number }
   | { type: "PRET" }
   | { type: "TEMPS_ECOULE"; maintenant: number }
   | { type: "PASSER_A_L_ECRIT" }
@@ -65,10 +83,13 @@ export type Evenement =
   | { type: "NOTER_CRITERE"; critere: CritereId; note: Note }
   | { type: "NOUVELLE_SESSION" };
 
-export function nouvelleSession(sujetId: string): Session {
+/** Une nouvelle session commence au tirage ; on garde les filtres de la précédente. */
+export function nouvelleSession(filtres: Filtres = SANS_FILTRE): Session {
   return {
-    phase: "lancement",
-    sujetId,
+    phase: "tirage",
+    sujetId: null,
+    filtres,
+    changementUtilise: false,
     dureeRestitution: 2,
     mode: "oral",
     finChrono: null,
@@ -82,6 +103,20 @@ export function nouvelleSession(sujetId: string): Session {
 
 export function peutRecommencer(session: Session): boolean {
   return session.recommencements < MAX_RECOMMENCEMENTS;
+}
+
+/**
+ * Le changement de sujet est-il encore possible ? Une seule fois, et seulement
+ * pendant les 10 premières minutes : il reste alors plus de 20 minutes au chrono.
+ * (Le début de la recherche se déduit de l'heure de fin : pas besoin de le stocker.)
+ */
+export function peutChangerSujet(session: Session, maintenant: number): boolean {
+  return (
+    session.phase === "recherche" &&
+    !session.changementUtilise &&
+    session.finChrono !== null &&
+    session.finChrono - maintenant > DUREE_RECHERCHE_MS - DELAI_CHANGEMENT_MS
+  );
 }
 
 function versPreparation(session: Session): Session {
@@ -109,8 +144,23 @@ function chronoFini(session: Session, maintenant: number): boolean {
 
 export function transition(session: Session, evenement: Evenement): Session {
   switch (session.phase) {
+    case "tirage":
+      switch (evenement.type) {
+        case "FILTRER":
+          // Le sujet tiré ne correspond peut-être plus aux filtres : on le retire.
+          return { ...session, filtres: evenement.filtres, sujetId: null };
+        case "TIRER":
+          return { ...session, sujetId: evenement.sujetId };
+        case "CHOISIR_SUJET":
+          return session.sujetId === null ? session : { ...session, phase: "lancement" };
+        default:
+          return session;
+      }
+
     case "lancement":
       switch (evenement.type) {
+        case "RETOUR_AU_TIRAGE":
+          return { ...session, phase: "tirage" };
         case "CHOISIR_DUREE":
           return { ...session, dureeRestitution: evenement.duree };
         case "DEMARRER":
@@ -128,6 +178,16 @@ export function transition(session: Session, evenement: Evenement): Session {
       switch (evenement.type) {
         case "ECRIRE_NOTES":
           return { ...session, notes: evenement.notes };
+        case "CHANGER_SUJET":
+          if (!peutChangerSujet(session, evenement.maintenant)) return session;
+          if (evenement.sujetId === session.sujetId) return session;
+          return {
+            ...session,
+            sujetId: evenement.sujetId,
+            changementUtilise: true,
+            notes: "",
+            finChrono: evenement.maintenant + DUREE_RECHERCHE_MS,
+          };
         case "PRET":
           return versPreparation(session);
         case "TEMPS_ECOULE":
@@ -195,7 +255,7 @@ export function transition(session: Session, evenement: Evenement): Session {
             notesCriteres: { ...session.notesCriteres, [evenement.critere]: evenement.note },
           };
         case "NOUVELLE_SESSION":
-          return nouvelleSession(session.sujetId);
+          return nouvelleSession(session.filtres);
         default:
           return session;
       }
