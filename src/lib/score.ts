@@ -45,6 +45,26 @@ export function scoreCriteres(notes: NotesCriteres): number {
   return CRITERES.reduce((somme, critere) => somme + (notes[critere.id] ?? 0), 0);
 }
 
-export function scoreTotal(coches: number, total: number, notes: NotesCriteres): number {
-  return scorePointsCles(coches, total) + scoreCriteres(notes);
+export type DetailScore = {
+  /** Sur 10. */
+  pointsCles: number;
+  /** Sur 10. */
+  criteres: number;
+  /** Sur 20. */
+  total: number;
+};
+
+/**
+ * Score détaillé d'une session. Les indices cochés au-delà du nombre de points
+ * clés sont ignorés (le corrigé a pu changer depuis la sauvegarde).
+ */
+export function detailScore(
+  pointsCoches: readonly number[],
+  nombrePoints: number,
+  notes: NotesCriteres,
+): DetailScore {
+  const coches = pointsCoches.filter((i) => i < nombrePoints).length;
+  const pointsCles = scorePointsCles(coches, nombrePoints);
+  const criteres = scoreCriteres(notes);
+  return { pointsCles, criteres, total: pointsCles + criteres };
 }

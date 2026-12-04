@@ -106,6 +106,7 @@ describe("lancement", () => {
     expect(session.phase).toBe("recherche");
     expect(session.mode).toBe("ecrit");
     expect(session.finChrono).toBe(T0 + DUREE_RECHERCHE_MS);
+    expect(session.debut).toBe(T0);
   });
 });
 

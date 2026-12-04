@@ -1,6 +1,7 @@
 // Stockage des enregistrements dans IndexedDB (via idb-keyval).
-// Un enregistrement par essai : `essai-0`, `essai-1`, `essai-2`. On ne garde que
-// ceux de la session en cours (l'historique arrivera à l'étape 6).
+// Un enregistrement par essai de la session en cours : `essai-0`, `essai-1`,
+// `essai-2`. Quand la session est terminée, le dernier essai est recopié dans
+// l'historique (stockage-historique.ts) et ceux-ci sont effacés.
 
 import { clear, createStore, get, set, type UseStore } from "idb-keyval";
 

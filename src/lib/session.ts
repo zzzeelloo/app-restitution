@@ -46,6 +46,8 @@ export type Session = {
   filtres: Filtres;
   /** Le changement de sujet (unique) a-t-il déjà servi ? */
   changementUtilise: boolean;
+  /** Heure du début de la recherche : identifie la session dans l'historique. */
+  debut: number | null;
   dureeRestitution: DureeRestitution;
   mode: Mode;
   /** Heure de fin du chrono en cours (ms depuis 1970), ou null s'il n'y en a pas. */
@@ -90,6 +92,7 @@ export function nouvelleSession(filtres: Filtres = SANS_FILTRE): Session {
     sujetId: null,
     filtres,
     changementUtilise: false,
+    debut: null,
     dureeRestitution: 2,
     mode: "oral",
     finChrono: null,
@@ -168,6 +171,7 @@ export function transition(session: Session, evenement: Evenement): Session {
             ...session,
             phase: "recherche",
             mode: evenement.mode,
+            debut: evenement.maintenant,
             finChrono: evenement.maintenant + DUREE_RECHERCHE_MS,
           };
         default:
