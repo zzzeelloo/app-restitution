@@ -1,8 +1,11 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { use, useCallback, useEffect, useState } from "react";
 import { browser } from "react-dom";
+import { chargerAudio, effacerAudios } from "@/lib/audio";
 import { DUREE_RECHERCHE_MS, tempsRestant } from "@/lib/chrono";
+import { creerEntree } from "@/lib/historique";
 import { couperMicro, demanderMicro } from "@/lib/micro";
 import {
   DELAI_CHANGEMENT_MS,
@@ -13,6 +16,7 @@ import {
   type Session,
 } from "@/lib/session";
 import { chargerSession, sauvegarderSession } from "@/lib/stockage";
+import { enregistrerDansHistorique } from "@/lib/stockage-historique";
 import type { Sujet } from "@/lib/sujet";
 import { tirerSujet } from "@/lib/tirage";
 import EcranBilan from "./EcranBilan";
@@ -52,6 +56,7 @@ export default function SessionApp({ catalogue }: Props) {
   // Ce composant lit localStorage : il ne s'exécute que dans le navigateur.
   use(browser("La session en cours est lue depuis localStorage."));
 
+  const router = useRouter();
   const [session, setSession] = useState<Session>(() => sessionDeDepart(catalogue));
   const [maintenant, setMaintenant] = useState(() => Date.now());
   /** Flux du micro pendant la restitution orale. Jamais sauvegardé : il n'existe que dans cet onglet. */
@@ -124,6 +129,22 @@ export default function SessionApp({ catalogue }: Props) {
   const sujet = catalogue.find((s) => s.id === sujetId);
   const restantMs = finChrono === null ? 0 : tempsRestant(finChrono, maintenant);
 
+  // « Terminer et enregistrer » : le score est figé dans l'historique avec le
+  // dernier enregistrement, puis on repart d'une session vierge.
+  const terminer = useCallback(async () => {
+    if (!sujet) return;
+    const audio = session.mode === "oral" ? await chargerAudio(session.recommencements) : undefined;
+    const avecAudio = audio !== undefined && audio.size > 0;
+    const entree = creerEntree(session, sujet, Date.now(), avecAudio);
+    await enregistrerDansHistorique(entree, avecAudio ? audio : null);
+    await effacerAudios();
+    // Sauvegardée tout de suite : on quitte la page juste après.
+    const suivante = transition(session, { type: "NOUVELLE_SESSION" });
+    sauvegarderSession(suivante);
+    setSession(suivante);
+    router.push(`/historique#${entree.id}`);
+  }, [session, sujet, router]);
+
   if (phase === "tirage") {
     return <EcranTirage catalogue={catalogue} session={session} sujet={sujet} envoyer={envoyer} />;
   }
@@ -178,6 +199,6 @@ export default function SessionApp({ catalogue }: Props) {
     case "reecoute":
       return <EcranReecoute sujet={sujet} session={session} envoyer={envoyer} />;
     case "bilan":
-      return <EcranBilan sujet={sujet} session={session} envoyer={envoyer} />;
+      return <EcranBilan sujet={sujet} session={session} envoyer={envoyer} terminer={terminer} />;
   }
 }

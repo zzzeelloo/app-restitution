@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { scoreCriteres, scorePointsCles, scoreTotal } from "./score";
+import { detailScore, scoreCriteres, scorePointsCles } from "./score";
 
 describe("scorePointsCles", () => {
   it("donne 10 × cochés ÷ total, arrondi", () => {
@@ -26,8 +26,16 @@ describe("scoreCriteres", () => {
   });
 });
 
-describe("scoreTotal", () => {
+describe("detailScore", () => {
   it("combine les deux parties sur 20", () => {
-    expect(scoreTotal(3, 5, { comprehension: 2, structure: 1 })).toBe(9);
+    expect(detailScore([0, 2, 4], 5, { comprehension: 2, structure: 1 })).toEqual({
+      pointsCles: 6,
+      criteres: 3,
+      total: 9,
+    });
+  });
+
+  it("ignore les indices au-delà du nombre de points clés", () => {
+    expect(detailScore([0, 7, 9], 2, {}).pointsCles).toBe(5);
   });
 });

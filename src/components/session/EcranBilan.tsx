@@ -1,5 +1,7 @@
-import { effacerAudios } from "@/lib/audio";
-import { CRITERES, scoreCriteres, scorePointsCles, type Note } from "@/lib/score";
+"use client";
+
+import { useState } from "react";
+import { CRITERES, detailScore, type Note } from "@/lib/score";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import LecteurRestitution from "./LecteurRestitution";
@@ -12,15 +14,16 @@ type Props = {
   sujet: Sujet;
   session: Session;
   envoyer: Envoyer;
+  /** Fige le score dans l'historique et passe à la page historique. */
+  terminer: () => Promise<void>;
 };
 
-export default function EcranBilan({ sujet, session, envoyer }: Props) {
+type Enregistrement = "pret" | "en-cours" | "erreur";
+
+export default function EcranBilan({ sujet, session, envoyer, terminer }: Props) {
   const { corrige } = sujet;
-  const total = corrige.points_cles.length;
-  // Les indices cochés sont filtrés : si le corrigé a changé, un ancien indice ne compte plus.
-  const coches = session.pointsCoches.filter((i) => i < total).length;
-  const points = scorePointsCles(coches, total);
-  const criteres = scoreCriteres(session.notesCriteres);
+  const score = detailScore(session.pointsCoches, corrige.points_cles.length, session.notesCriteres);
+  const [enregistrement, setEnregistrement] = useState<Enregistrement>("pret");
   const criteresNotes = CRITERES.filter((c) => session.notesCriteres[c.id] !== undefined).length;
 
   return (
@@ -32,11 +35,11 @@ export default function EcranBilan({ sujet, session, envoyer }: Props) {
         <EnTeteSujet titre={sujet.titre} />
         <div className={`${carte} flex flex-wrap items-baseline gap-x-6 gap-y-1`}>
           <p className="text-3xl font-semibold tabular-nums">
-            {points + criteres}
+            {score.total}
             <span className="text-lg text-neutral-500"> / 20</span>
           </p>
           <p className="text-sm text-neutral-600 dark:text-neutral-400">
-            Points clés {points}/10 · Critères {criteres}/10 ({criteresNotes}/{CRITERES.length}{" "}
+            Points clés {score.pointsCles}/10 · Critères {score.criteres}/10 ({criteresNotes}/{CRITERES.length}{" "}
             notés)
           </p>
         </div>
@@ -150,16 +153,32 @@ export default function EcranBilan({ sujet, session, envoyer }: Props) {
         </details>
       )}
 
-      <button
-        type="button"
-        className={`${boutonPrincipal} self-start`}
-        onClick={() => {
-          void effacerAudios();
-          envoyer({ type: "NOUVELLE_SESSION" });
-        }}
-      >
-        Nouvelle session
-      </button>
+      <section className="flex flex-col gap-2">
+        <p className="text-sm text-neutral-600 dark:text-neutral-400">
+          Une fois votre auto-évaluation finie, enregistrez la session : son score sera figé dans
+          votre historique, avec votre dernier enregistrement.
+        </p>
+        <button
+          type="button"
+          className={`${boutonPrincipal} self-start`}
+          disabled={enregistrement === "en-cours"}
+          onClick={async () => {
+            setEnregistrement("en-cours");
+            try {
+              await terminer();
+            } catch {
+              setEnregistrement("erreur");
+            }
+          }}
+        >
+          {enregistrement === "en-cours" ? "Enregistrement…" : "Terminer et enregistrer"}
+        </button>
+        {enregistrement === "erreur" && (
+          <p className="text-sm text-red-600 dark:text-red-400" role="alert">
+            L&apos;enregistrement a échoué (stockage du navigateur indisponible ?). Réessayez.
+          </p>
+        )}
+      </section>
     </main>
   );
 }
