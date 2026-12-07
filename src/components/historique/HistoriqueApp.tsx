@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { resumer, type EntreeHistorique } from "@/lib/historique";
 import { effacerHistorique, listerHistorique } from "@/lib/stockage-historique";
-import { boutonPrincipal, boutonSecondaire, carte } from "../session/ui";
+import { Alerte, boutonPrincipal, boutonSecondaire, Ecran } from "../session/ui";
+import Fleche from "../Fleche";
+import Souligne from "../Souligne";
 import CarteSession from "./CarteSession";
 
 type Etat =
@@ -48,28 +50,28 @@ export default function HistoriqueApp() {
   }, [ouverte]);
 
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-10">
-      <header className="flex flex-col gap-2">
-        <p className="text-sm font-medium uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
-          Historique
-        </p>
-        <h1 className="text-2xl font-semibold leading-tight">Vos sessions</h1>
-        <p className="text-sm text-neutral-600 dark:text-neutral-400">
+    <Ecran>
+      <header className="flex flex-col gap-3">
+        <p className="surtitre">Archives personnelles</p>
+        <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
+          Vos <Souligne>sessions</Souligne>.
+        </h1>
+        <p className="font-serif text-xl italic text-encre/80">
           Tout reste sur cet appareil, dans ce navigateur.
         </p>
       </header>
 
-      {etat.statut === "chargement" && <p className="text-neutral-500">Chargement…</p>}
+      {etat.statut === "chargement" && <p className="meta">Chargement…</p>}
       {etat.statut === "erreur" && (
-        <p className="text-red-600 dark:text-red-400" role="alert">
+        <Alerte>
           Impossible de lire l&apos;historique : le stockage du navigateur est indisponible
           (navigation privée ?).
-        </p>
+        </Alerte>
       )}
       {etat.statut === "pret" && (
         <Contenu entrees={etat.entrees} ouverte={ouverte} toutEffacer={toutEffacer} />
       )}
-    </main>
+    </Ecran>
   );
 }
 
@@ -85,12 +87,12 @@ function Contenu({
   if (entrees.length === 0) {
     return (
       <div className="flex flex-col gap-4">
-        <p className="text-neutral-600 dark:text-neutral-400">
+        <p>
           Aucune session pour l&apos;instant. Terminez votre première restitution : elle
           apparaîtra ici avec son score.
         </p>
         <Link href="/session" className={`${boutonPrincipal} self-start`}>
-          Commencer une session
+          Lancer la roue <Fleche />
         </Link>
       </div>
     );
@@ -99,14 +101,14 @@ function Contenu({
   const resume = resumer(entrees);
   return (
     <>
-      <section className={`${carte} flex flex-wrap gap-x-8 gap-y-2`}>
+      <section className="grid grid-cols-3 gap-px border border-encre bg-encre">
         <Stat libelle="Sessions" valeur={String(resume.nombre)} />
         <Stat libelle="Score moyen" valeur={`${resume.moyenne?.toLocaleString("fr-FR")} / 20`} />
         <Stat libelle="Meilleur score" valeur={`${resume.meilleur} / 20`} />
       </section>
 
       <Link href="/session" className={`${boutonPrincipal} self-start`}>
-        Nouvelle session
+        Nouvelle session <Fleche />
       </Link>
 
       <ul className="flex flex-col gap-3">
@@ -126,9 +128,9 @@ function Contenu({
 
 function Stat({ libelle, valeur }: { libelle: string; valeur: string }) {
   return (
-    <p className="flex flex-col">
-      <span className="text-xs uppercase tracking-wide text-neutral-500">{libelle}</span>
-      <span className="text-2xl font-semibold tabular-nums">{valeur}</span>
+    <p className="flex flex-col gap-1 bg-papier-clair p-4">
+      <span className="meta">{libelle}</span>
+      <span className="font-mono text-2xl font-semibold tabular-nums sm:text-3xl">{valeur}</span>
     </p>
   );
 }

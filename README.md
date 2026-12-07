@@ -1,4 +1,4 @@
-# Restitution: learn by researching, without AI
+# Culturizz: research it yourself, then tell it out loud
 
 **Live app: https://app-restitution-tau.vercel.app** (the interface is in French)
 
@@ -11,8 +11,8 @@ AI hands you.
 
 ## How a session works
 
-1. **Draw.** Pick a random topic, optionally filtered by domain (physics, history,
-   economics…) and format (question, concept, how it works, person, event). Redraw as
+1. **Spin the wheel.** Choose the domains you want (physics, history, economics…): the
+   wheel holds every topic from those domains, one colour per domain. Spin again as
    often as you like before the clock starts.
 2. **Research (30 min).** Sources are suggested for each topic, and you are free to
    look elsewhere, on your honour: no AI. A notepad is available, but notes on paper
@@ -57,6 +57,14 @@ session in `localStorage`, and recordings and history in IndexedDB.
 - **The clock stores an end time, never a counter.** A timer only says *when* to look
   at the clock; the end time says *where we are*. A reload or a throttled background tab
   cannot make the clock drift.
+- **The wheel is just a view.** The topic is drawn in `tirage.ts`; the wheel then
+  computes the rotation that brings that topic under the pointer
+  ([`src/lib/roue.ts`](src/lib/roue.ts), pure geometry with tests) and a CSS transition
+  does the rest. With reduced motion turned on, it jumps straight to the result.
+- **Design system.** Paper-and-ink palette, Space Grotesk / Cormorant Garamond /
+  IBM Plex Mono, defined once as Tailwind theme tokens in
+  [`globals.css`](src/app/globals.css). Each domain gets a colour derived from the
+  palette, and a test checks that every domain label has a WCAG contrast of at least 4.5:1.
 - **Topics are validated at build time.** The Zod schema in
   [`src/lib/sujet.ts`](src/lib/sujet.ts) is the single source of truth for the topic
   format, and the TypeScript type is inferred from it. Any invalid file fails the build
@@ -100,6 +108,7 @@ match `domaine`. The format is defined by the schema in
 - [x] Research → explanation → model answer loop, with the state machine and tests
 - [x] Audio recording, listening back, up to 3 attempts
 - [x] Topic catalogue, random draw with filters, topic switch
+- [x] Visual identity (Culturizz) and the topic wheel
 - [x] History with frozen scores
 - [ ] Testing with real users, then about 50 topics across 10 domains
 - [ ] V2: AI-assisted feedback on the explanation (the research itself stays AI-free)

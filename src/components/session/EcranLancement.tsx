@@ -5,15 +5,18 @@ import { effacerAudios } from "@/lib/audio";
 import { couperMicro, demanderMicro, type StatutMicro } from "@/lib/micro";
 import type { DureeRestitution, Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import Jauge from "./Jauge";
 import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
 import {
+  Alerte,
   BadgesSujet,
   boutonPrincipal,
   boutonSecondaire,
-  carte,
   ConseilPapier,
+  Ecran,
   EnTeteSujet,
+  TitreSection,
 } from "./ui";
 
 const DUREES: DureeRestitution[] = [2, 5];
@@ -48,45 +51,48 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
   }
 
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-col gap-8 px-4 py-10">
-      <header className="flex flex-col gap-3">
+    <Ecran>
+      <header className="flex flex-col gap-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="surtitre">02 — Avant de commencer</p>
+          <button
+            type="button"
+            className="lien text-sm"
+            onClick={() => envoyer({ type: "RETOUR_AU_TIRAGE" })}
+          >
+            ← Revenir à la roue
+          </button>
+        </div>
         <BadgesSujet sujet={sujet} />
         <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
-        <button
-          type="button"
-          className="self-start text-sm text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-400"
-          onClick={() => envoyer({ type: "RETOUR_AU_TIRAGE" })}
-        >
-          ← Tirer un autre sujet
-        </button>
       </header>
 
-      <fieldset className={`${carte} flex flex-col gap-3`}>
-        <legend className="px-1 font-medium">Durée de votre restitution orale</legend>
-        <div className="flex gap-3">
+      <fieldset className="flex flex-col gap-3">
+        <legend className="w-full">
+          <TitreSection numero="A">Durée de votre restitution orale</TitreSection>
+        </legend>
+        <div className="mt-3 grid grid-cols-2 gap-3">
           {DUREES.map((duree) => (
-            <label
-              key={duree}
-              className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg border border-neutral-300 px-4 py-3 has-[:checked]:border-indigo-600 has-[:checked]:bg-indigo-50 dark:border-neutral-700 dark:has-[:checked]:bg-indigo-950"
-            >
+            <label key={duree} className="option papier-survol flex-col items-start gap-1 p-4">
               <input
                 type="radio"
                 name="duree"
-                className="accent-indigo-600"
+                className="sr-only"
                 checked={session.dureeRestitution === duree}
                 onChange={() => envoyer({ type: "CHOISIR_DUREE", duree })}
               />
-              {duree} minutes
+              <span className="font-mono text-4xl font-semibold tabular-nums">{duree}:00</span>
+              <span className="text-sm">minutes pour raconter</span>
             </label>
           ))}
         </div>
       </fieldset>
 
-      <section className={`${carte} flex flex-col gap-3`}>
-        <h2 className="font-medium">Micro</h2>
+      <section className="flex flex-col gap-3">
+        <TitreSection numero="B">Micro</TitreSection>
         {statut === "inconnu" && (
           <>
-            <p className="text-sm text-neutral-600 dark:text-neutral-400">
+            <p>
               Votre restitution sera enregistrée pour que vous puissiez la réécouter. Elle reste
               sur votre appareil.
             </p>
@@ -102,7 +108,10 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         )}
         {statut === "autorise" && (
           <>
-            <p className="text-sm text-emerald-700 dark:text-emerald-400">
+            <p className="flex items-center gap-2 font-medium">
+              <span className="font-mono text-document-fonce" aria-hidden>
+                ✓
+              </span>
               Micro activé. Parlez : la barre doit bouger.
             </p>
             <Jauge flux={flux} />
@@ -110,11 +119,11 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         )}
         {statut === "refuse" && (
           <>
-            <p className="text-sm text-amber-700 dark:text-amber-400">
+            <Alerte>
               L&apos;accès au micro est bloqué. Pour l&apos;autoriser, cliquez sur l&apos;icône à
               gauche de l&apos;adresse du site, puis réessayez. Sinon, vous ferez votre restitution
               à l&apos;écrit.
-            </p>
+            </Alerte>
             <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
               Réessayer
             </button>
@@ -122,10 +131,10 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         )}
         {statut === "absent" && (
           <>
-            <p className="text-sm text-amber-700 dark:text-amber-400">
+            <Alerte>
               Aucun micro utilisable n&apos;a été trouvé. Vous ferez votre restitution à
               l&apos;écrit.
-            </p>
+            </Alerte>
             <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
               Réessayer
             </button>
@@ -133,21 +142,22 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         )}
       </section>
 
-      <div className="flex flex-col gap-2 text-sm text-neutral-600 dark:text-neutral-400">
+      <div className="flex flex-col gap-3">
         <p>Vous avez ensuite 30 minutes pour chercher, sans IA. Vous pouvez finir plus tôt.</p>
         <ConseilPapier />
       </div>
 
       <button
         type="button"
-        className={`${boutonPrincipal} self-start`}
+        className={`${boutonPrincipal} self-start px-8 py-4 text-lg`}
         onClick={demarrer}
         disabled={statut === "inconnu"}
       >
         {statut === "inconnu" || statut === "autorise"
-          ? "Démarrer les 30 minutes de recherche"
-          : "Démarrer (restitution à l'écrit)"}
+          ? "Démarrer les 30 minutes"
+          : "Démarrer (restitution à l'écrit)"}{" "}
+        <Fleche />
       </button>
-    </main>
+    </Ecran>
   );
 }

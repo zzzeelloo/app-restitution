@@ -4,8 +4,8 @@
 
 import type { Session } from "./session";
 
-// v4 : étape 6 (heure de début, qui identifie la session dans l'historique).
-const CLE = "restitution:session:v4";
+// v5 : étape 7 (filtre par plusieurs domaines, plus de filtre par format).
+const CLE = "restitution:session:v5";
 const PHASES = ["tirage", "lancement", "recherche", "preparation", "restitution", "reecoute", "bilan"];
 const MODES = ["oral", "ecrit"];
 
@@ -23,7 +23,7 @@ export function decoderSession(
     if (!PHASES.includes(session.phase)) return null;
     if (!MODES.includes(session.mode)) return null;
     if (typeof session.changementUtilise !== "boolean") return null;
-    if (typeof session.filtres !== "object" || session.filtres === null) return null;
+    if (!Array.isArray(session.filtres?.domaines)) return null;
     if (session.sujetId === null) {
       // Sans sujet, on ne peut être qu'au tirage.
       if (session.phase !== "tirage") return null;

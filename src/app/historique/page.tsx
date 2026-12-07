@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import HistoriqueApp from "@/components/historique/HistoriqueApp";
 
 export const metadata: Metadata = {
-  title: "Historique · Restitution",
+  title: "Historique · Culturizz",
 };
 
 // L'historique est dans IndexedDB, sur l'appareil : le HTML statique contient

@@ -1,26 +1,380 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Charte Culturizz : papier d'archive, encre, et deux couleurs pour signaler
+ * (rouge) et interagir (bleu). Les polices sont chargées par next/font dans
+ * layout.tsx, qui définit les variables --police-*.
+ */
+@theme {
+  --color-encre: #20201e;
+  --color-papier: #f1eee5;
+  --color-papier-clair: #f8f6f0;
+  --color-signal: #e64b35;
+  --color-signal-fonce: #b8321f;
+  --color-electrique: #3155d9;
+  --color-document: #9ba98c;
+  --color-document-fonce: #56634b;
+  --color-photocopie: #b8b5ac;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--police-grotesk), system-ui, sans-serif;
+  --font-serif: var(--police-garamond), Georgia, serif;
+  --font-mono: var(--police-mono), ui-monospace, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --animate-entree: entree 0.35s ease-out both;
+  --animate-tampon: tampon 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  --animate-monte: monte 0.7s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
+  --animate-tremble: tremble 0.5s ease-in-out infinite;
+
+  /* Un mot qui sort de sous la ligne, comme un titre de une qu'on dévoile. */
+  @keyframes monte {
+    from {
+      transform: translateY(105%);
+    }
+    to {
+      transform: none;
+    }
+  }
+
+  @keyframes pop {
+    0% {
+      transform: scale(1);
+    }
+    40% {
+      transform: scale(1.12) rotate(-2deg);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes tremble {
+    0%,
+    100% {
+      transform: none;
+    }
+    25% {
+      transform: rotate(-1.5deg);
+    }
+    75% {
+      transform: rotate(1.5deg);
+    }
+  }
+
+  @keyframes entree {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* Le sujet tiré « tombe » sur la page comme un coup de tampon. */
+  @keyframes tampon {
+    from {
+      opacity: 0;
+      transform: scale(1.08) rotate(-1.5deg);
+    }
+    to {
+      opacity: 1;
+      transform: rotate(-0.4deg);
+    }
   }
 }
 
+html {
+  background: var(--color-papier);
+  color: var(--color-encre);
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  position: relative;
+}
+
+/* Conteneur des pages (layout.tsx). Un carré qui tourne déborde en diagonale, et
+   les éclats volent sur les côtés : on coupe ce qui dépasse, sans barre de
+   défilement. `clip` (et non `hidden`) ne crée pas de zone de défilement, donc
+   `position: sticky` marche encore. (Sur <body>, la règle serait transmise à
+   la fenêtre, où `clip` ne fait rien.) */
+.contenu {
+  overflow-x: clip;
+}
+
+/* Grain de papier : un bruit très léger posé sur toute la page. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-encre);
+}
+
+/* Focus clavier toujours visible, en bleu « interaction ». */
+:focus-visible {
+  outline: 3px solid var(--color-electrique);
+  outline-offset: 3px;
+}
+
+@layer components {
+  /* Boutons rectangulaires : encre, et un décalage « imprimé » au survol. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 2px solid var(--color-encre);
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    transition:
+      transform 0.15s ease,
+      box-shadow 0.15s ease,
+      background-color 0.15s ease,
+      color 0.15s ease;
+  }
+  .btn:not(:disabled):hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 4px 4px 0 var(--color-encre);
+  }
+  .btn:not(:disabled):active {
+    transform: none;
+    box-shadow: none;
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+  }
+  .btn-principal {
+    background: var(--color-encre);
+    color: var(--color-papier);
+  }
+  .btn-principal:not(:disabled):hover {
+    background: var(--color-signal);
+    color: var(--color-encre);
+  }
+  .btn-secondaire {
+    background: transparent;
+    color: var(--color-encre);
+  }
+  .btn-secondaire:not(:disabled):hover {
+    background: var(--color-papier-clair);
+  }
+
+  /* Fiche d'archive : fond clair, bordure fine. */
+  .carte {
+    background: var(--color-papier-clair);
+    border: 1px solid var(--color-encre);
+    padding: 1rem;
+  }
+
+  /* Surtitre façon métadonnée de dossier : mono, capitales espacées, rouge. */
+  .surtitre {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-signal-fonce);
+  }
+
+  .meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--color-encre) 70%, transparent);
+  }
+
+  .lien {
+    color: var(--color-electrique);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: text-decoration-thickness 0.15s;
+  }
+  .lien:hover {
+    text-decoration-thickness: 3px;
+  }
+
+  .champ {
+    background: var(--color-papier-clair);
+    border: 1px solid var(--color-encre);
+    padding: 0.75rem;
+    outline: none;
+  }
+  .champ:focus {
+    border-color: var(--color-electrique);
+    box-shadow: inset 0 0 0 1px var(--color-electrique);
+  }
+
+  /* Option cochable (durée, notes de la grille) : l'état coché est encré. */
+  .option {
+    display: flex;
+    cursor: pointer;
+    border: 1px solid var(--color-encre);
+    background: var(--color-papier-clair);
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .option:hover {
+    background: var(--color-papier);
+  }
+  .option:has(:checked) {
+    background: var(--color-encre);
+    color: var(--color-papier);
+  }
+  .option:has(:focus-visible) {
+    outline: 3px solid var(--color-electrique);
+    outline-offset: 2px;
+  }
+}
+
+/* ─── Micro-interactions ─────────────────────────────────────────────────── */
+
+/* Tache d'encre au clic sur un bouton : elle part de l'endroit cliqué
+   (--x, --y posés par EffetsEncre.tsx) et s'étale. */
+.btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn.tache::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: var(--x);
+  top: var(--y);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.3;
+  transform: translate(-50%, -50%) scale(0);
+  animation: tache 0.55s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes tache {
+  to {
+    transform: translate(-50%, -50%) scale(40);
+    opacity: 0;
+  }
+}
+/* La flèche des boutons glisse vers la droite au survol. */
+.fleche {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.btn:not(:disabled):hover .fleche,
+a:hover > .fleche {
+  transform: translateX(5px);
+}
+
+/* Trait de surligneur rouge qui se trace tout seul (Souligne.tsx). */
+.trace {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: trace 0.8s cubic-bezier(0.6, 0, 0.3, 1) var(--delai, 0.3s) forwards;
+}
+@keyframes trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Fiche de papier : au survol, elle se soulève et pivote un peu, comme épinglée. */
+.papier-survol {
+  transition:
+    transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1),
+    box-shadow 0.25s;
+}
+.papier-survol:hover {
+  transform: translateY(-4px) rotate(-0.8deg);
+  box-shadow: 5px 6px 0 var(--color-encre);
+}
+.papier-survol:nth-child(even):hover {
+  transform: translateY(-4px) rotate(0.8deg);
+}
+
+/* Étiquette de domaine : petit rebond quand on la coche. */
+.puce[aria-pressed="true"] {
+  animation: var(--animate-pop);
+}
+
+/* Roue : la part survolée s'avance ; à l'arrêt, la part tirée sort de la roue. */
+.roue-part {
+  transition:
+    transform 0.3s cubic-bezier(0.3, 1.5, 0.5, 1),
+    opacity 0.4s;
+}
+.roue:not([data-occupee]) .roue-part:hover {
+  transform: translate(var(--dx), var(--dy));
+}
+.roue .roue-part-choisie {
+  transform: translate(calc(var(--dx) * 2), calc(var(--dy) * 2));
+}
+.roue .roue-part-eteinte {
+  opacity: 0.35;
+}
+
+/* Éclats de papier lancés à l'arrivée de la roue. */
+.eclat {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 1px solid var(--color-encre);
+  animation: eclat 1.4s cubic-bezier(0.2, 0.6, 0.35, 1) var(--delai) both;
+}
+@keyframes eclat {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3);
+    opacity: 1;
+  }
+  35% {
+    transform: translate(calc(-50% + var(--dx) * 0.6), var(--monte)) rotate(calc(var(--r) * 0.4));
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--dx)), var(--tombe)) rotate(var(--r));
+    opacity: 0;
+  }
+}
+
+/* Case à cocher dessinée à la main : la coche se trace quand on coche. */
+.coche path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.35s cubic-bezier(0.6, 0, 0.3, 1);
+}
+:has(> input:checked) > .coche path {
+  stroke-dashoffset: 0;
+}
+
+/* Apparition au défilement, là où le navigateur sait le faire (sinon : visible tout de suite). */
+@supports (animation-timeline: view()) {
+  .apparait {
+    animation: entree linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+/* Moins de mouvement si l'utilisateur l'a demandé à son système. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
