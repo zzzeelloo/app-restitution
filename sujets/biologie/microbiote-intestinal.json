@@ -1,0 +1,40 @@
+{
+  "id": "microbiote-intestinal",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "Le microbiote intestinal",
+  "consigne": "Expliquez ce qu'est le microbiote intestinal et quels rôles on lui connaît aujourd'hui.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Microbiote intestinal humain – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Microbiote_intestinal_humain",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et fonctions"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le microbiote intestinal est l'ensemble des micro-organismes (surtout des bactéries) qui vivent dans notre intestin",
+      "Il compte autant ou un peu plus de bactéries que le corps n'a de cellules (des dizaines de milliers de milliards)",
+      "Il aide à digérer certaines fibres et produit des vitamines",
+      "Il participe à l'éducation du système immunitaire et protège contre des microbes pathogènes",
+      "Il se constitue dès la naissance et dépend de l'alimentation ; les antibiotiques peuvent le perturber",
+      "Ses liens avec d'autres maladies (obésité, humeur) sont un sujet de recherche actif, pas encore tranché"
+    ],
+    "notions": [
+      "bactérie",
+      "symbiose",
+      "fibres",
+      "flore intestinale"
+    ],
+    "pieges": [
+      "Croire que toutes les bactéries sont dangereuses",
+      "Présenter les liens avec le cerveau comme établis : la recherche est en cours"
+    ],
+    "pour_aller_plus_loin": [
+      "La transplantation fécale"
+    ]
+  }
+}

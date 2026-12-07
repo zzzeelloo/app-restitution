@@ -1,0 +1,39 @@
+{
+  "id": "prison-de-stanford",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "evenement",
+  "titre": "L'expérience de la prison de Stanford (1971) et ses critiques",
+  "consigne": "Racontez l'expérience de Stanford et expliquez pourquoi elle est aujourd'hui très critiquée.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Expérience de Stanford – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Stanford",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement et critiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Menée par Philip Zimbardo à l'université Stanford en août 1971",
+      "Des étudiants volontaires sont répartis au hasard entre gardiens et prisonniers dans une fausse prison",
+      "Prévue pour deux semaines, elle est arrêtée après six jours à cause de mauvais traitements",
+      "Zimbardo en conclut que la situation, plus que la personnalité, peut rendre cruel",
+      "Critiques : les gardiens ont été encouragés à être durs, l'échantillon était petit, Zimbardo jouait lui-même un rôle",
+      "Elle est aujourd'hui un exemple de méthode non rigoureuse plutôt qu'une preuve scientifique"
+    ],
+    "notions": [
+      "situation",
+      "rôle social",
+      "biais de l'expérimentateur",
+      "éthique"
+    ],
+    "pieges": [
+      "La présenter comme une démonstration scientifique solide"
+    ],
+    "pour_aller_plus_loin": [
+      "L'étude de la prison de la BBC (2002), qui n'a pas reproduit les résultats"
+    ]
+  }
+}

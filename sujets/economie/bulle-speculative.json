@@ -1,0 +1,45 @@
+{
+  "id": "bulle-speculative",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "comment-ca-marche",
+  "titre": "Comment se forme une bulle spéculative",
+  "consigne": "Expliquez ce qu'est une bulle spéculative, comment elle gonfle puis éclate, avec un exemple historique.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Bulle spéculative – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bulle_sp%C3%A9culative",
+      "licence": "CC BY-SA",
+      "a_lire": "Mécanisme et exemples"
+    },
+    {
+      "titre": "Tulipomanie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Tulipomanie",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une bulle se forme quand le prix d'un actif monte bien au-delà de sa valeur fondamentale",
+      "On achète parce qu'on pense pouvoir revendre plus cher, pas pour ce que l'actif rapporte",
+      "La hausse attire de nouveaux acheteurs, ce qui renforce la hausse (comportement mimétique)",
+      "Quand la confiance flanche, tout le monde vend en même temps : le prix s'effondre (krach)",
+      "Exemples : tulipes en Hollande (1637), bulle Internet (2000), immobilier américain (2007)",
+      "L'éclatement peut provoquer une crise économique quand la bulle a été financée à crédit"
+    ],
+    "notions": [
+      "spéculation",
+      "valeur fondamentale",
+      "krach",
+      "mimétisme"
+    ],
+    "pieges": [
+      "Croire qu'on reconnaît facilement une bulle avant qu'elle n'éclate"
+    ],
+    "pour_aller_plus_loin": [
+      "Le livre de Charles Kindleberger sur les crises financières"
+    ]
+  }
+}

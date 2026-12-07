@@ -1,0 +1,39 @@
+{
+  "id": "mozart",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "personnage",
+  "titre": "Wolfgang Amadeus Mozart",
+  "consigne": "Présentez Mozart, sa vie et son œuvre.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Wolfgang Amadeus Mozart – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvre"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Compositeur autrichien (1756-1791), né à Salzbourg",
+      "Enfant prodige, il donne des concerts dans toute l'Europe dès 6 ans avec son père et sa sœur",
+      "Figure du classicisme musical, avec Haydn",
+      "Il compose plus de 600 œuvres : symphonies, concertos, musique de chambre, opéras",
+      "Opéras célèbres : Les Noces de Figaro, Don Giovanni, La Flûte enchantée",
+      "Il meurt à 35 ans à Vienne, en laissant son Requiem inachevé"
+    ],
+    "notions": [
+      "classicisme",
+      "enfant prodige",
+      "opéra",
+      "symphonie"
+    ],
+    "pieges": [
+      "Croire à la rivalité meurtrière avec Salieri popularisée par le film Amadeus"
+    ],
+    "pour_aller_plus_loin": [
+      "Le film Amadeus (1984)"
+    ]
+  }
+}

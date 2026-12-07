@@ -1,0 +1,45 @@
+{
+  "id": "utilitarisme",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "L'utilitarisme",
+  "consigne": "Expliquez ce qu'est l'utilitarisme, comment il juge une action et les critiques qu'on lui adresse.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Utilitarisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Utilitarisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Principes et critiques"
+    },
+    {
+      "titre": "Dilemme du tramway – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dilemme_du_tramway",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Théorie morale fondée par Jeremy Bentham et John Stuart Mill (XVIIIe-XIXe siècles)",
+      "Une action est bonne si elle produit le plus grand bonheur pour le plus grand nombre",
+      "On juge l'action par ses conséquences, pas par l'intention ou une règle",
+      "Mill distingue des plaisirs supérieurs (de l'esprit) et inférieurs",
+      "Critique : il pourrait justifier de sacrifier un innocent si cela profite à beaucoup",
+      "Il s'oppose à la morale du devoir de Kant, qui fixe des interdits absolus"
+    ],
+    "notions": [
+      "conséquentialisme",
+      "bien-être",
+      "calcul des plaisirs",
+      "déontologie"
+    ],
+    "pieges": [
+      "Le confondre avec l'égoïsme : chacun compte, y compris les autres"
+    ],
+    "pour_aller_plus_loin": [
+      "Le dilemme du tramway"
+    ]
+  }
+}

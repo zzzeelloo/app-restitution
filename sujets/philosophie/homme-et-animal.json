@@ -1,0 +1,45 @@
+{
+  "id": "homme-et-animal",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "question",
+  "titre": "Qu'est-ce qui distingue l'être humain de l'animal ?",
+  "consigne": "Présentez les principaux critères proposés pour distinguer l'humain de l'animal, et leurs limites.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Propre de l'homme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Propre_de_l'homme",
+      "licence": "CC BY-SA",
+      "a_lire": "Les critères proposés"
+    },
+    {
+      "titre": "Intelligence animale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Intelligence_animale",
+      "licence": "CC BY-SA",
+      "a_lire": "Ce que montre l'éthologie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Critères proposés : le langage articulé, la raison, la conscience de soi, la culture, la technique, la morale",
+      "Aristote définit l'homme comme un « animal politique » doué de langage",
+      "Descartes voit les animaux comme des machines (« animaux-machines »)",
+      "L'éthologie montre que des animaux utilisent des outils, communiquent, ont des traditions (chimpanzés, corbeaux)",
+      "La différence semble plus de degré que de nature, pour beaucoup de chercheurs",
+      "La question a des conséquences morales : droits et bien-être des animaux"
+    ],
+    "notions": [
+      "propre de l'homme",
+      "éthologie",
+      "conscience de soi",
+      "culture"
+    ],
+    "pieges": [
+      "Affirmer qu'aucun animal n'a de culture ou n'utilise d'outils"
+    ],
+    "pour_aller_plus_loin": [
+      "Le statut juridique de l'animal (« être vivant doué de sensibilité » en France depuis 2015)"
+    ]
+  }
+}

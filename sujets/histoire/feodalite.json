@@ -1,0 +1,46 @@
+{
+  "id": "feodalite",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "notion",
+  "titre": "La féodalité",
+  "consigne": "Expliquez ce qu'est la féodalité au Moyen Âge : qui la compose et quels liens unissent ses membres.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Féodalité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et organisation"
+    },
+    {
+      "titre": "Vassalité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Vassalit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Hommage et fief"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La féodalité organise la société d'Europe occidentale au Moyen Âge, surtout du Xe au XIIIe siècle",
+      "Un seigneur (le suzerain) accorde une terre, le fief, à un autre noble, son vassal",
+      "En échange, le vassal lui jure fidélité lors de la cérémonie de l'hommage et lui doit aide militaire et conseil",
+      "Le pouvoir royal est alors faible : les seigneurs exercent localement justice et défense depuis leur château",
+      "Les paysans travaillent la terre du seigneur et lui doivent des redevances (la seigneurie)",
+      "La société est pensée en trois ordres : ceux qui prient, ceux qui combattent, ceux qui travaillent"
+    ],
+    "notions": [
+      "suzerain",
+      "vassal",
+      "fief",
+      "hommage",
+      "seigneurie"
+    ],
+    "pieges": [
+      "Confondre vassalité (lien entre nobles) et servage (condition de certains paysans)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le renforcement progressif du pouvoir royal en France"
+    ]
+  }
+}

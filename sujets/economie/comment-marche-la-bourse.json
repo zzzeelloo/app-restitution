@@ -1,0 +1,46 @@
+{
+  "id": "comment-marche-la-bourse",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche la Bourse",
+  "consigne": "Expliquez ce qu'est la Bourse, ce qu'on y échange et comment se forment les prix.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Bourse (économie) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bourse_(%C3%A9conomie)",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctionnement"
+    },
+    {
+      "titre": "Action (finance) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Action_(finance)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La Bourse est un marché où s'échangent des titres financiers, notamment des actions",
+      "Une action est une part du capital d'une entreprise ; elle donne droit à une partie des bénéfices (dividendes) et à voter",
+      "Les entreprises s'y financent en émettant des actions (marché primaire) ; ensuite, les investisseurs les revendent entre eux (marché secondaire)",
+      "Le prix d'une action dépend de l'offre et de la demande, donc des anticipations sur l'avenir de l'entreprise",
+      "Des indices résument l'évolution du marché (CAC 40 à Paris)",
+      "Les cours peuvent être très volatils"
+    ],
+    "notions": [
+      "action",
+      "dividende",
+      "indice boursier",
+      "CAC 40",
+      "volatilité"
+    ],
+    "pieges": [
+      "Croire que l'argent de la Bourse finance directement l'entreprise à chaque achat d'action"
+    ],
+    "pour_aller_plus_loin": [
+      "Le trading à haute fréquence"
+    ]
+  }
+}

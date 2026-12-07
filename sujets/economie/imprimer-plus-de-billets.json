@@ -1,0 +1,45 @@
+{
+  "id": "imprimer-plus-de-billets",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "question",
+  "titre": "Pourquoi ne pas imprimer plus de billets ?",
+  "consigne": "Expliquez pourquoi un pays ne peut pas devenir riche simplement en créant plus de monnaie.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Création monétaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9ation_mon%C3%A9taire",
+      "licence": "CC BY-SA",
+      "a_lire": "Effets"
+    },
+    {
+      "titre": "Hyperinflation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Hyperinflation",
+      "licence": "CC BY-SA",
+      "a_lire": "Exemples historiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La richesse d'un pays, ce sont les biens et services qu'il produit, pas la quantité de billets",
+      "Si la quantité de monnaie augmente beaucoup plus vite que la production, les prix montent : c'est l'inflation",
+      "Chacun a plus de billets, mais chaque billet achète moins",
+      "Dans les cas extrêmes, c'est l'hyperinflation : Allemagne 1923, Zimbabwe dans les années 2000, Venezuela",
+      "La confiance dans la monnaie s'effondre et l'économie est désorganisée",
+      "Les banques centrales créent pourtant de la monnaie, mais de façon contrôlée, pour accompagner l'économie"
+    ],
+    "notions": [
+      "inflation",
+      "hyperinflation",
+      "masse monétaire",
+      "pouvoir d'achat"
+    ],
+    "pieges": [
+      "Croire que toute création de monnaie provoque forcément de l'inflation"
+    ],
+    "pour_aller_plus_loin": [
+      "L'assouplissement quantitatif après 2008"
+    ]
+  }
+}

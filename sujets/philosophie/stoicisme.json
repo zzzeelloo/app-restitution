@@ -1,0 +1,45 @@
+{
+  "id": "stoicisme",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "Le stoïcisme",
+  "consigne": "Expliquez les grandes idées du stoïcisme et pourquoi il séduit encore aujourd'hui.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Stoïcisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sto%C3%AFcisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Doctrine et auteurs"
+    },
+    {
+      "titre": "Épictète – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89pict%C3%A8te",
+      "licence": "CC BY-SA",
+      "a_lire": "Le Manuel"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "École philosophique fondée à Athènes vers 300 av. J.-C. par Zénon de Citium",
+      "Idée centrale : distinguer ce qui dépend de nous (nos jugements, nos actions) de ce qui n'en dépend pas (le corps, la réputation, les événements)",
+      "Le bonheur consiste à ne s'attacher qu'à ce qui dépend de nous et à accepter le reste",
+      "Vivre selon la raison et la nature ; la vertu est le seul bien",
+      "Grands auteurs romains : Sénèque, Épictète (un ancien esclave), Marc Aurèle (un empereur)",
+      "Il inspire aujourd'hui des méthodes de gestion du stress"
+    ],
+    "notions": [
+      "ce qui dépend de nous",
+      "vertu",
+      "raison",
+      "ataraxie"
+    ],
+    "pieges": [
+      "Croire qu'être stoïque, c'est ne rien ressentir"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Pensées pour moi-même de Marc Aurèle"
+    ]
+  }
+}

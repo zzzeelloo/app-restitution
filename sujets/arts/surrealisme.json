@@ -1,0 +1,45 @@
+{
+  "id": "surrealisme",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "Le surréalisme",
+  "consigne": "Expliquez ce qu'est le surréalisme, ses origines et ses méthodes.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Surréalisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Surr%C3%A9alisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et artistes"
+    },
+    {
+      "titre": "Écriture automatique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89criture_automatique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mouvement artistique et littéraire fondé à Paris par André Breton (Manifeste du surréalisme, 1924)",
+      "Influencé par Freud, il veut libérer l'inconscient, le rêve et le désir",
+      "Méthodes : écriture automatique, cadavre exquis, associations d'images inattendues",
+      "Peintres : Salvador Dalí, René Magritte, Max Ernst, Joan Miró",
+      "Il naît après le traumatisme de la Première Guerre mondiale, dans le sillage du mouvement dada",
+      "Il touche aussi le cinéma (Buñuel) et la photographie"
+    ],
+    "notions": [
+      "inconscient",
+      "rêve",
+      "écriture automatique",
+      "cadavre exquis"
+    ],
+    "pieges": [
+      "Réduire le surréalisme à Dalí"
+    ],
+    "pour_aller_plus_loin": [
+      "La Trahison des images de Magritte (« Ceci n'est pas une pipe »)"
+    ]
+  }
+}

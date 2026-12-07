@@ -1,0 +1,46 @@
+{
+  "id": "louis-pasteur",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "personnage",
+  "titre": "Louis Pasteur",
+  "consigne": "Présentez Louis Pasteur et ses apports à la biologie et à la médecine.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Louis Pasteur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Pasteurisation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pasteurisation",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Scientifique français (1822-1895), chimiste de formation",
+      "Il montre que les fermentations sont dues à des micro-organismes",
+      "Il réfute la génération spontanée (expériences des ballons à col de cygne)",
+      "Il invente la pasteurisation : chauffer un aliment pour tuer les microbes",
+      "Il met au point le vaccin contre la rage (1885)",
+      "Il fonde l'Institut Pasteur (1887)"
+    ],
+    "notions": [
+      "microbe",
+      "pasteurisation",
+      "génération spontanée",
+      "vaccin",
+      "rage"
+    ],
+    "pieges": [
+      "Croire qu'il a inventé le premier vaccin : c'est Jenner, contre la variole"
+    ],
+    "pour_aller_plus_loin": [
+      "Sa rivalité avec Robert Koch"
+    ]
+  }
+}

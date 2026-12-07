@@ -1,0 +1,45 @@
+{
+  "id": "les-reves-ont-ils-un-sens",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "question",
+  "titre": "Les rêves ont-ils un sens ?",
+  "consigne": "Présentez les grandes explications du rêve, de Freud aux neurosciences.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Rêve – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%AAve",
+      "licence": "CC BY-SA",
+      "a_lire": "Théories"
+    },
+    {
+      "titre": "Sommeil paradoxal – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sommeil_paradoxal",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "On rêve surtout pendant le sommeil paradoxal, plusieurs fois par nuit",
+      "Pour Freud (1900), le rêve est la réalisation déguisée d'un désir refoulé ; il a donc un sens à interpréter",
+      "Certains chercheurs ont vu le rêve comme une activité aléatoire du cerveau, à laquelle on donne ensuite un sens",
+      "D'autres pensent qu'il aide à consolider la mémoire et à traiter les émotions",
+      "Une hypothèse y voit une simulation des menaces pour s'y préparer",
+      "La question reste ouverte"
+    ],
+    "notions": [
+      "sommeil paradoxal",
+      "inconscient",
+      "consolidation",
+      "rêve lucide"
+    ],
+    "pieges": [
+      "Présenter l'interprétation freudienne comme un fait établi"
+    ],
+    "pour_aller_plus_loin": [
+      "Les rêves lucides"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "nombre-pi",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Le nombre π",
+  "consigne": "Expliquez ce qu'est π, d'où il vient et pourquoi il fascine les mathématiciens.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Pi – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pi",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, propriétés et histoire"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "π est le rapport entre le périmètre d'un cercle et son diamètre, le même pour tous les cercles",
+      "Il vaut environ 3,14159",
+      "Il sert à calculer le périmètre (2πr) et l'aire (πr²) d'un disque",
+      "C'est un nombre irrationnel : son écriture décimale est infinie et ne se répète jamais",
+      "Archimède l'avait encadré entre 3 + 10/71 et 3 + 1/7 avec des polygones",
+      "On en connaît aujourd'hui des milliers de milliards de décimales, bien plus que nécessaire en pratique"
+    ],
+    "notions": [
+      "cercle",
+      "diamètre",
+      "irrationnel",
+      "Archimède"
+    ],
+    "pieges": [
+      "Croire que π vaut exactement 3,14 ou 22/7"
+    ],
+    "pour_aller_plus_loin": [
+      "Le jour de π, le 14 mars"
+    ]
+  }
+}

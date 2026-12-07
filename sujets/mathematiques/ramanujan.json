@@ -1,0 +1,39 @@
+{
+  "id": "ramanujan",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "personnage",
+  "titre": "Srinivasa Ramanujan",
+  "consigne": "Présentez Ramanujan, son parcours exceptionnel et son œuvre.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Srinivasa Ramanujan – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Srinivasa_Ramanujan",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicien indien (1887-1920), largement autodidacte",
+      "Il découvre seul des milliers de formules, souvent sans démonstration",
+      "En 1913, il écrit au mathématicien anglais G. H. Hardy, qui reconnaît son génie et le fait venir à Cambridge",
+      "Travaux sur les partitions d'entiers, les séries infinies, les fractions continues",
+      "Malade, il rentre en Inde et meurt à 32 ans",
+      "Ses carnets étudiés depuis contiennent encore des résultats exploités aujourd'hui"
+    ],
+    "notions": [
+      "autodidacte",
+      "série infinie",
+      "partition",
+      "Hardy"
+    ],
+    "pieges": [
+      "Dire que ses formules étaient toutes justes : quelques-unes étaient fausses"
+    ],
+    "pour_aller_plus_loin": [
+      "L'anecdote du nombre 1729, « nombre de Hardy-Ramanujan »"
+    ]
+  }
+}

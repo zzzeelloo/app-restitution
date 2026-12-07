@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-vieillit-on",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "question",
+  "titre": "Pourquoi vieillit-on ?",
+  "consigne": "Expliquez les principales causes du vieillissement selon la biologie actuelle.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Vieillissement – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Vieillissement",
+      "licence": "CC BY-SA",
+      "a_lire": "Mécanismes biologiques"
+    },
+    {
+      "titre": "Télomère – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/T%C3%A9lom%C3%A8re",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le vieillissement est l'accumulation progressive de dommages dans les cellules et les tissus",
+      "L'ADN subit des erreurs et des lésions, pas toujours réparées",
+      "Les télomères, au bout des chromosomes, raccourcissent à chaque division cellulaire",
+      "Des molécules réactives (radicaux libres) abîment les composants des cellules",
+      "Les cellules souches qui renouvellent les tissus deviennent moins efficaces",
+      "Pour l'évolution, la sélection naturelle agit peu après l'âge de la reproduction, ce qui explique en partie que le vieillissement n'ait pas été éliminé"
+    ],
+    "notions": [
+      "télomère",
+      "cellule souche",
+      "radicaux libres",
+      "longévité"
+    ],
+    "pieges": [
+      "Présenter une seule cause comme « la » cause : plusieurs mécanismes se combinent"
+    ],
+    "pour_aller_plus_loin": [
+      "Les espèces qui vieillissent très peu, comme le rat-taupe nu"
+    ]
+  }
+}

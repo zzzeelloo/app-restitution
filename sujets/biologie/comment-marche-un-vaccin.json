@@ -1,0 +1,46 @@
+{
+  "id": "comment-marche-un-vaccin",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche un vaccin",
+  "consigne": "Expliquez comment un vaccin entraîne le corps à se défendre, et pourquoi on parle d'immunité collective.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Vaccin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Vaccin",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe et types de vaccins"
+    },
+    {
+      "titre": "Immunité de groupe – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_de_groupe",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un vaccin présente au système immunitaire un élément du microbe, rendu inoffensif (microbe tué ou atténué, fragment, ou ARN messager)",
+      "Le corps produit des anticorps et des cellules mémoire, sans avoir à subir la maladie",
+      "Si le vrai microbe arrive plus tard, la réponse est rapide et forte",
+      "Certains vaccins demandent des rappels",
+      "Quand une grande partie de la population est vaccinée, le microbe circule moins : cela protège aussi ceux qui ne peuvent pas l'être (immunité collective)",
+      "Le premier vaccin : Jenner contre la variole, 1796 ; la variole a été éradiquée en 1980"
+    ],
+    "notions": [
+      "anticorps",
+      "mémoire immunitaire",
+      "rappel",
+      "immunité collective",
+      "ARN messager"
+    ],
+    "pieges": [
+      "Croire qu'un vaccin à ARN modifie notre ADN"
+    ],
+    "pour_aller_plus_loin": [
+      "L'éradication de la variole"
+    ]
+  }
+}

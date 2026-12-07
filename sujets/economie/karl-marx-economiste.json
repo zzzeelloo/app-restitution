@@ -1,0 +1,45 @@
+{
+  "id": "karl-marx-economiste",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "personnage",
+  "titre": "Karl Marx, l'économiste",
+  "consigne": "Présentez l'analyse économique du capitalisme par Karl Marx.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Karl Marx – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Karl_Marx",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvre"
+    },
+    {
+      "titre": "Le Capital – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Le_Capital",
+      "licence": "CC BY-SA",
+      "a_lire": "Contenu"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe et économiste allemand (1818-1883)",
+      "Avec Engels, il publie le Manifeste du parti communiste (1848)",
+      "Le Capital (1867) analyse le fonctionnement du capitalisme",
+      "Selon lui, le profit vient de la plus-value : la valeur produite par les ouvriers au-delà de ce qu'ils reçoivent en salaire",
+      "Il voit l'histoire comme une lutte des classes, ici entre bourgeoisie et prolétariat",
+      "Il prédit des crises de plus en plus fortes et le dépassement du capitalisme ; ses idées ont inspiré des mouvements et des régimes très divers"
+    ],
+    "notions": [
+      "plus-value",
+      "lutte des classes",
+      "capital",
+      "prolétariat"
+    ],
+    "pieges": [
+      "Le confondre avec les régimes communistes du XXe siècle, apparus après sa mort"
+    ],
+    "pour_aller_plus_loin": [
+      "L'actualité de ses analyses sur les crises"
+    ]
+  }
+}

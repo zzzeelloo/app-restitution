@@ -1,0 +1,45 @@
+{
+  "id": "les-emotions",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "Les émotions",
+  "consigne": "Expliquez ce que sont les émotions, à quoi elles servent et comment elles se manifestent.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Émotion – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89motion",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et théories"
+    },
+    {
+      "titre": "Système limbique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_limbique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une émotion est une réaction brève à un événement, qui combine un ressenti, des changements dans le corps et une tendance à agir",
+      "Paul Ekman a proposé des émotions de base reconnues dans toutes les cultures : joie, tristesse, peur, colère, dégoût, surprise",
+      "Elles ont une fonction d'adaptation : la peur prépare à fuir, le dégoût protège des aliments dangereux",
+      "L'amygdale, dans le cerveau, joue un rôle important, notamment pour la peur",
+      "Darwin avait déjà étudié l'expression des émotions chez l'homme et l'animal",
+      "On peut apprendre à réguler ses émotions, pas à les supprimer"
+    ],
+    "notions": [
+      "émotions de base",
+      "amygdale",
+      "régulation émotionnelle",
+      "adaptation"
+    ],
+    "pieges": [
+      "Opposer systématiquement émotion et raison : les émotions aident aussi à décider"
+    ],
+    "pour_aller_plus_loin": [
+      "Le film Vice-Versa (Pixar) et ses conseillers scientifiques"
+    ]
+  }
+}

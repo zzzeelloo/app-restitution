@@ -1,0 +1,39 @@
+{
+  "id": "comment-se-forme-une-habitude",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment se forme une habitude",
+  "consigne": "Expliquez les mécanismes de formation d'une habitude et comment en changer.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Habitude – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Habitude",
+      "licence": "CC BY-SA",
+      "a_lire": "Psychologie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une habitude est un comportement devenu automatique, déclenché par un contexte",
+      "Boucle de l'habitude : un signal, une routine, une récompense",
+      "Le cerveau automatise les actions répétées pour économiser de l'énergie (rôle des ganglions de la base)",
+      "Une étude (2009) montre qu'il faut en moyenne environ deux mois pour qu'un comportement devienne automatique, avec de grandes variations",
+      "Pour changer : garder le signal et la récompense, remplacer la routine",
+      "Faciliter le bon comportement et compliquer le mauvais"
+    ],
+    "notions": [
+      "automatisme",
+      "signal",
+      "récompense",
+      "routine"
+    ],
+    "pieges": [
+      "Retenir le mythe des « 21 jours » pour créer une habitude"
+    ],
+    "pour_aller_plus_loin": [
+      "Le livre Atomic Habits de James Clear"
+    ]
+  }
+}

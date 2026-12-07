@@ -1,0 +1,39 @@
+{
+  "id": "bugs",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "question",
+  "titre": "Qu'est-ce qu'un bug, et pourquoi y en a-t-il toujours ?",
+  "consigne": "Expliquez ce qu'est un bug informatique, d'où viennent les bugs et comment on essaie de les limiter.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Bug (informatique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bug_(informatique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, histoire et exemples"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un bug est un défaut dans un programme qui produit un comportement imprévu",
+      "Il vient souvent d'une erreur humaine : cas oublié, mauvaise compréhension du besoin, faute de logique",
+      "Les logiciels comptent des millions de lignes et des interactions complexes : on ne peut pas tester tous les cas",
+      "On les limite avec des tests automatiques, la relecture du code, des méthodes formelles",
+      "Certains bugs ont eu des conséquences graves (explosion du premier vol d'Ariane 5 en 1996)",
+      "L'anecdote du papillon de nuit trouvé dans un ordinateur en 1947 a popularisé le mot, déjà utilisé avant"
+    ],
+    "notions": [
+      "test logiciel",
+      "débogage",
+      "cas limite",
+      "correctif"
+    ],
+    "pieges": [
+      "Croire que le terme vient de cet insecte : il était déjà employé par les ingénieurs"
+    ],
+    "pour_aller_plus_loin": [
+      "Le bug du vol 501 d'Ariane 5"
+    ]
+  }
+}

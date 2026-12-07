@@ -1,0 +1,45 @@
+{
+  "id": "croire-aux-fausses-informations",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "question",
+  "titre": "Pourquoi croit-on aux fausses informations ?",
+  "consigne": "Expliquez les mécanismes psychologiques qui nous font croire et partager de fausses informations.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Biais de confirmation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Biais_de_confirmation",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Fake news – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fake_news",
+      "licence": "CC BY-SA",
+      "a_lire": "Diffusion"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Biais de confirmation : on accepte plus facilement ce qui confirme ce qu'on pense déjà",
+      "Effet de vérité illusoire : une information répétée paraît plus vraie",
+      "Les fausses informations sont souvent plus surprenantes et émotionnelles, donc plus partagées",
+      "On fait confiance à son groupe et à ses proches",
+      "On partage parfois sans lire, par manque d'attention plus que par conviction",
+      "Remèdes : vérifier la source, prendre un temps de recul, comparer plusieurs médias"
+    ],
+    "notions": [
+      "biais de confirmation",
+      "vérité illusoire",
+      "désinformation",
+      "esprit critique"
+    ],
+    "pieges": [
+      "Penser que seuls les gens « peu intelligents » y croient"
+    ],
+    "pour_aller_plus_loin": [
+      "L'étude du MIT (2018) sur la vitesse de diffusion des fausses nouvelles"
+    ]
+  }
+}

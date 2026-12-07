@@ -1,0 +1,45 @@
+{
+  "id": "conditionnement",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "Le conditionnement (Pavlov)",
+  "consigne": "Expliquez ce qu'est le conditionnement et ses deux grandes formes.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Conditionnement classique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conditionnement_classique",
+      "licence": "CC BY-SA",
+      "a_lire": "L'expérience de Pavlov"
+    },
+    {
+      "titre": "Conditionnement opérant – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conditionnement_op%C3%A9rant",
+      "licence": "CC BY-SA",
+      "a_lire": "Skinner"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le conditionnement est un apprentissage par association",
+      "Conditionnement classique : Pavlov (fin du XIXe siècle) associe un son à la nourriture ; le chien finit par saliver au seul son",
+      "On apprend ainsi à réagir à un signal qui annonce un événement",
+      "Conditionnement opérant (Skinner) : un comportement suivi d'une récompense devient plus fréquent, suivi d'une punition moins fréquent",
+      "Ces mécanismes expliquent des phobies, des habitudes, le dressage des animaux",
+      "Ils sont utilisés en thérapie comportementale, mais aussi dans le design des applications"
+    ],
+    "notions": [
+      "stimulus",
+      "réflexe conditionné",
+      "renforcement",
+      "extinction"
+    ],
+    "pieges": [
+      "Confondre les deux formes de conditionnement"
+    ],
+    "pour_aller_plus_loin": [
+      "L'expérience du petit Albert (Watson, 1920) et ses problèmes éthiques"
+    ]
+  }
+}

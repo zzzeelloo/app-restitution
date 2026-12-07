@@ -1,0 +1,45 @@
+{
+  "id": "fernand-de-magellan",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "personnage",
+  "titre": "Fernand de Magellan",
+  "consigne": "Présentez Magellan et le premier tour du monde.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Fernand de Magellan – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    },
+    {
+      "titre": "Circumnavigation Magellan-Elcano – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Circumnavigation_Magellan-Elcano",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Navigateur portugais (vers 1480-1521) au service du roi d'Espagne",
+      "Il part en 1519 avec cinq navires et environ 240 hommes pour atteindre les îles aux épices par l'ouest",
+      "Il découvre le passage au sud de l'Amérique, aujourd'hui détroit de Magellan, et nomme l'océan Pacifique",
+      "Il est tué aux Philippines en 1521",
+      "Juan Sebastián Elcano ramène un seul navire en Espagne en 1522, avec 18 survivants",
+      "C'est le premier tour du monde : la preuve concrète que la Terre est ronde et que les océans communiquent"
+    ],
+    "notions": [
+      "circumnavigation",
+      "détroit de Magellan",
+      "Pacifique",
+      "épices"
+    ],
+    "pieges": [
+      "Dire que Magellan a fait le tour du monde : il est mort en route"
+    ],
+    "pour_aller_plus_loin": [
+      "Le récit d'Antonio Pigafetta, chroniqueur de l'expédition"
+    ]
+  }
+}

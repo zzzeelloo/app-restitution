@@ -1,0 +1,45 @@
+{
+  "id": "decouverte-penicilline",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "evenement",
+  "titre": "La découverte de la pénicilline (1928)",
+  "consigne": "Racontez la découverte de la pénicilline et comment elle est devenue un médicament.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Pénicilline – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire"
+    },
+    {
+      "titre": "Alexander Fleming – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Alexander_Fleming",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "En 1928, Alexander Fleming remarque qu'une moisissure (Penicillium) a tué les bactéries d'une de ses boîtes de culture",
+      "Il en déduit qu'elle produit une substance antibactérienne, qu'il appelle pénicilline",
+      "Il n'arrive pas à la purifier en quantité",
+      "Vers 1940, Howard Florey et Ernst Chain parviennent à la produire et la testent sur l'homme",
+      "Produite en masse pendant la Seconde Guerre mondiale, elle sauve de nombreux blessés",
+      "Nobel de médecine 1945 pour Fleming, Florey et Chain ; c'est le début de l'ère des antibiotiques"
+    ],
+    "notions": [
+      "antibiotique",
+      "moisissure",
+      "sérendipité",
+      "production industrielle"
+    ],
+    "pieges": [
+      "Attribuer tout le mérite à Fleming : sans Florey et Chain, pas de médicament"
+    ],
+    "pour_aller_plus_loin": [
+      "Le premier avertissement de Fleming sur la résistance"
+    ]
+  }
+}

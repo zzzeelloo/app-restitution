@@ -1,0 +1,45 @@
+{
+  "id": "systeme-immunitaire",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "Le système immunitaire",
+  "consigne": "Expliquez comment le corps se défend contre les microbes, avec ses deux grandes lignes de défense.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Système immunitaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et organisation"
+    },
+    {
+      "titre": "Lymphocyte – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lymphocyte",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le système immunitaire protège l'organisme contre les microbes (bactéries, virus…) et certaines cellules anormales",
+      "Premières barrières : la peau et les muqueuses",
+      "L'immunité innée réagit vite et de façon générale : inflammation, cellules qui mangent les microbes (phagocytose)",
+      "L'immunité adaptative est plus lente mais ciblée : les lymphocytes B produisent des anticorps, les lymphocytes T détruisent les cellules infectées",
+      "Elle garde la mémoire d'un microbe déjà rencontré, ce qui permet une réponse plus rapide la fois suivante : c'est le principe des vaccins"
+    ],
+    "notions": [
+      "anticorps",
+      "lymphocyte",
+      "inflammation",
+      "immunité innée",
+      "mémoire immunitaire"
+    ],
+    "pieges": [
+      "Croire que la fièvre est le problème : c'est souvent une réaction de défense"
+    ],
+    "pour_aller_plus_loin": [
+      "Les maladies auto-immunes : quand le système attaque le corps"
+    ]
+  }
+}

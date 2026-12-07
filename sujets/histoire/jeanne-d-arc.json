@@ -1,0 +1,45 @@
+{
+  "id": "jeanne-d-arc",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "personnage",
+  "titre": "Jeanne d'Arc",
+  "consigne": "Présentez Jeanne d'Arc, son rôle dans la guerre de Cent Ans et ce qu'elle est devenue dans la mémoire collective.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Jeanne d'Arc – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et postérité"
+    },
+    {
+      "titre": "Guerre de Cent Ans – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+      "licence": "CC BY-SA",
+      "a_lire": "Contexte"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Jeune paysanne lorraine née vers 1412, pendant la guerre de Cent Ans entre la France et l'Angleterre",
+      "Elle dit entendre des voix qui lui demandent de libérer le royaume et de faire sacrer le dauphin Charles",
+      "En 1429, elle contribue à lever le siège d'Orléans, puis Charles VII est sacré à Reims",
+      "Capturée en 1430, livrée aux Anglais, elle est jugée pour hérésie et brûlée à Rouen en 1431",
+      "Réhabilitée en 1456, canonisée en 1920",
+      "Elle est devenue un symbole national, revendiqué par des courants politiques très différents"
+    ],
+    "notions": [
+      "guerre de Cent Ans",
+      "Charles VII",
+      "sacre",
+      "hérésie"
+    ],
+    "pieges": [
+      "Croire qu'elle commandait seule l'armée"
+    ],
+    "pour_aller_plus_loin": [
+      "Son procès, dont les minutes sont conservées"
+    ]
+  }
+}

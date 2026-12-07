@@ -1,0 +1,45 @@
+{
+  "id": "mondialisation",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "La mondialisation",
+  "consigne": "Expliquez ce qu'est la mondialisation, ses moteurs et ses effets.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Mondialisation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mondialisation",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, histoire et effets"
+    },
+    {
+      "titre": "Conteneur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conteneur",
+      "licence": "CC BY-SA",
+      "a_lire": "Le rôle du transport maritime"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La mondialisation est l'intensification des échanges entre pays : marchandises, capitaux, informations, personnes",
+      "Moteurs : baisse des coûts de transport (conteneur), révolution numérique, ouverture commerciale",
+      "Les entreprises répartissent leur production dans plusieurs pays (chaînes de valeur mondiales)",
+      "Effets positifs : croissance, sortie de la pauvreté de centaines de millions de personnes en Asie, produits moins chers",
+      "Effets négatifs : délocalisations, concurrence entre territoires, dépendances (révélées par la Covid), impact environnemental",
+      "Elle n'est pas nouvelle : il y a eu une première mondialisation à la fin du XIXe siècle"
+    ],
+    "notions": [
+      "échanges internationaux",
+      "délocalisation",
+      "chaîne de valeur",
+      "firme multinationale"
+    ],
+    "pieges": [
+      "Croire que tous gagnent ou que tous perdent : les effets sont inégaux selon les pays et les métiers"
+    ],
+    "pour_aller_plus_loin": [
+      "La démondialisation et la relocalisation"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "offre-et-demande",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "L'offre et la demande",
+  "consigne": "Expliquez comment l'offre et la demande fixent le prix sur un marché, avec un exemple.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Offre et demande – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Offre_et_demande",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe et équilibre"
+    },
+    {
+      "titre": "Prix d'équilibre – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Prix_d'%C3%A9quilibre",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La demande est la quantité qu'acheteurs veulent acheter à chaque prix ; elle baisse quand le prix monte",
+      "L'offre est la quantité que les vendeurs veulent vendre ; elle augmente quand le prix monte",
+      "Le prix d'équilibre est celui où les deux quantités sont égales",
+      "Si la demande augmente (mode, pénurie), le prix monte ; si l'offre augmente (bonne récolte), le prix baisse",
+      "Exemple : billets de concert, fraises en saison",
+      "Le modèle suppose une concurrence réelle ; monopoles et réglementations le modifient"
+    ],
+    "notions": [
+      "marché",
+      "prix d'équilibre",
+      "pénurie",
+      "excédent",
+      "concurrence"
+    ],
+    "pieges": [
+      "Confondre « la demande augmente » (toute la courbe bouge) et « la quantité demandée augmente » (à cause d'une baisse du prix)"
+    ],
+    "pour_aller_plus_loin": [
+      "L'élasticité-prix : pourquoi le prix de l'essence change peu la consommation à court terme"
+    ]
+  }
+}

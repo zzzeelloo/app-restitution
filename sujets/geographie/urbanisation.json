@@ -1,0 +1,45 @@
+{
+  "id": "urbanisation",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "L'urbanisation",
+  "consigne": "Expliquez ce qu'est l'urbanisation, son évolution dans le monde et ses conséquences.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Urbanisation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Urbanisation",
+      "licence": "CC BY-SA",
+      "a_lire": "Évolution mondiale"
+    },
+    {
+      "titre": "Exode rural – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Exode_rural",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'urbanisation est l'augmentation de la part de la population qui vit en ville",
+      "Depuis 2007 environ, plus de la moitié de l'humanité vit en ville",
+      "Elle a commencé avec la révolution industrielle en Europe, et elle est aujourd'hui la plus rapide en Afrique et en Asie",
+      "Causes : exode rural, recherche d'emplois et de services, croissance naturelle de la population",
+      "Conséquences : étalement urbain, pollution, mais aussi accès plus facile à l'éducation et à la santé",
+      "Une partie importante des citadins des pays pauvres vit dans des quartiers informels (bidonvilles)"
+    ],
+    "notions": [
+      "exode rural",
+      "étalement urbain",
+      "bidonville",
+      "taux d'urbanisation"
+    ],
+    "pieges": [
+      "Confondre urbanisation et métropolisation"
+    ],
+    "pour_aller_plus_loin": [
+      "Lagos, l'une des villes à la croissance la plus rapide"
+    ]
+  }
+}

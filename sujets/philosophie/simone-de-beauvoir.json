@@ -1,0 +1,45 @@
+{
+  "id": "simone-de-beauvoir",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "personnage",
+  "titre": "Simone de Beauvoir",
+  "consigne": "Présentez Simone de Beauvoir et l'apport du Deuxième Sexe.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Simone de Beauvoir – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Simone_de_Beauvoir",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvre"
+    },
+    {
+      "titre": "Le Deuxième Sexe – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe",
+      "licence": "CC BY-SA",
+      "a_lire": "Contenu et réception"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe et écrivaine française (1908-1986), figure de l'existentialisme, compagne de Sartre",
+      "Le Deuxième Sexe (1949) analyse la condition des femmes",
+      "Formule célèbre : « On ne naît pas femme, on le devient »",
+      "Elle montre que la féminité est en grande partie une construction sociale et que la femme a été définie comme « l'Autre » de l'homme",
+      "Le livre fait scandale, puis devient une référence du féminisme",
+      "Prix Goncourt en 1954 pour Les Mandarins"
+    ],
+    "notions": [
+      "existentialisme",
+      "féminisme",
+      "construction sociale",
+      "altérité"
+    ],
+    "pieges": [
+      "Réduire son œuvre à sa relation avec Sartre"
+    ],
+    "pour_aller_plus_loin": [
+      "Son engagement pour le droit à l'avortement (Manifeste des 343, 1971)"
+    ]
+  }
+}

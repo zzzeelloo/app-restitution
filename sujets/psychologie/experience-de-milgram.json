@@ -1,0 +1,39 @@
+{
+  "id": "experience-de-milgram",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "evenement",
+  "titre": "L'expérience de Milgram (1961)",
+  "consigne": "Racontez l'expérience de Milgram, ses résultats et ce qu'elle dit de l'obéissance.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Expérience de Milgram – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Milgram",
+      "licence": "CC BY-SA",
+      "a_lire": "Protocole et résultats"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Menée par Stanley Milgram à l'université Yale à partir de 1961, peu après le procès du nazi Adolf Eichmann",
+      "Des participants croient punir un « élève » par des chocs électriques croissants à chaque erreur ; l'élève est un acteur et ne reçoit rien",
+      "Un expérimentateur en blouse les pousse à continuer",
+      "Dans la version de base, environ 65 % vont jusqu'au choc maximal de 450 volts",
+      "L'obéissance diminue quand l'autorité est éloignée ou que la victime est proche",
+      "Elle a suscité un débat sur l'éthique des expériences et sur la soumission à l'autorité"
+    ],
+    "notions": [
+      "obéissance",
+      "autorité",
+      "état agentique",
+      "éthique"
+    ],
+    "pieges": [
+      "Croire que les participants étaient sadiques : beaucoup étaient très stressés"
+    ],
+    "pour_aller_plus_loin": [
+      "Le film I comme Icare (1979)"
+    ]
+  }
+}

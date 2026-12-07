@@ -1,0 +1,45 @@
+{
+  "id": "boson-de-higgs",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "evenement",
+  "titre": "La découverte du boson de Higgs (2012)",
+  "consigne": "Racontez la découverte du boson de Higgs : ce qu'on cherchait, comment on l'a trouvé et pourquoi c'était important.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Boson de Higgs – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Boson_de_Higgs",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et découverte"
+    },
+    {
+      "titre": "Grand collisionneur de hadrons – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Prédit dès 1964 par plusieurs physiciens, dont Peter Higgs, François Englert et Robert Brout",
+      "Il est lié au mécanisme qui donne leur masse aux particules élémentaires",
+      "Découverte annoncée le 4 juillet 2012 au CERN, près de Genève",
+      "Obtenu grâce au LHC, un accélérateur circulaire de 27 km qui fait se percuter des protons",
+      "Il manquait au « modèle standard » de la physique des particules ; prix Nobel 2013 pour Higgs et Englert"
+    ],
+    "notions": [
+      "CERN",
+      "LHC",
+      "modèle standard",
+      "particule élémentaire",
+      "masse"
+    ],
+    "pieges": [
+      "L'appeler « particule de Dieu » comme si c'était un terme scientifique : c'est un surnom médiatique"
+    ],
+    "pour_aller_plus_loin": [
+      "Ce que le modèle standard n'explique toujours pas (matière noire)"
+    ]
+  }
+}

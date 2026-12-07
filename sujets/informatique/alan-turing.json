@@ -1,0 +1,45 @@
+{
+  "id": "alan-turing",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "personnage",
+  "titre": "Alan Turing",
+  "consigne": "Présentez Alan Turing et son rôle dans la naissance de l'informatique.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Alan Turing – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Machine de Turing – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Machine_de_Turing",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicien britannique (1912-1954)",
+      "En 1936, il imagine la « machine de Turing », un modèle abstrait de tout calcul : la base théorique de l'informatique",
+      "Pendant la Seconde Guerre mondiale, à Bletchley Park, il contribue à casser le chiffrement allemand Enigma",
+      "Il s'interroge sur l'intelligence des machines (« test de Turing », 1950)",
+      "Condamné en 1952 pour homosexualité, il subit une castration chimique ; il meurt en 1954",
+      "Il est réhabilité en 2013 ; le prix Turing est l'équivalent du Nobel en informatique"
+    ],
+    "notions": [
+      "machine de Turing",
+      "calculabilité",
+      "Enigma",
+      "test de Turing"
+    ],
+    "pieges": [
+      "Lui attribuer seul le décryptage d'Enigma : c'était un travail collectif, aidé par les mathématiciens polonais"
+    ],
+    "pour_aller_plus_loin": [
+      "Le film Imitation Game et ses libertés historiques"
+    ]
+  }
+}

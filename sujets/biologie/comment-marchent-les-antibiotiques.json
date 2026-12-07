@@ -1,0 +1,45 @@
+{
+  "id": "comment-marchent-les-antibiotiques",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment marchent les antibiotiques (et pourquoi les bactéries y résistent)",
+  "consigne": "Expliquez comment un antibiotique tue les bactéries et pourquoi la résistance aux antibiotiques est un problème majeur.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Antibiotique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Antibiotique",
+      "licence": "CC BY-SA",
+      "a_lire": "Mode d'action"
+    },
+    {
+      "titre": "Résistance aux antibiotiques – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_aux_antibiotiques",
+      "licence": "CC BY-SA",
+      "a_lire": "Mécanismes et enjeux"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un antibiotique tue les bactéries ou bloque leur multiplication, en visant ce qui leur est propre (paroi, fabrication de protéines…)",
+      "Il n'a aucun effet sur les virus (rhume, grippe)",
+      "Parmi des milliards de bactéries, quelques-unes peuvent porter une mutation qui les rend résistantes",
+      "L'antibiotique élimine les autres : les résistantes survivent et se multiplient (sélection naturelle)",
+      "Les bactéries peuvent aussi s'échanger des gènes de résistance",
+      "L'usage excessif (en médecine et en élevage) accélère le phénomène ; l'OMS le classe parmi les grandes menaces sanitaires"
+    ],
+    "notions": [
+      "bactérie",
+      "résistance",
+      "sélection naturelle",
+      "pénicilline"
+    ],
+    "pieges": [
+      "Croire que c'est le patient qui devient résistant : ce sont les bactéries"
+    ],
+    "pour_aller_plus_loin": [
+      "Les phages, des virus qui tuent les bactéries"
+    ]
+  }
+}

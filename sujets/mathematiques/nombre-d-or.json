@@ -1,0 +1,44 @@
+{
+  "id": "nombre-d-or",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Le nombre d'or",
+  "consigne": "Expliquez ce qu'est le nombre d'or, ses propriétés et la part de mythe qui l'entoure.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Nombre d'or – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Nombre_d'or",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, propriétés et mythes"
+    },
+    {
+      "titre": "Suite de Fibonacci – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Suite_de_Fibonacci",
+      "licence": "CC BY-SA",
+      "a_lire": "Lien avec le nombre d'or"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le nombre d'or vaut (1 + √5) / 2, environ 1,618",
+      "Il apparaît quand on coupe un segment en deux parts telles que le tout est à la grande part ce que la grande part est à la petite",
+      "Le rapport entre deux termes successifs de la suite de Fibonacci (1, 1, 2, 3, 5, 8…) s'en approche",
+      "On le retrouve dans certaines spirales végétales (tournesol, pomme de pin)",
+      "Sa présence systématique dans l'art et l'architecture (Parthénon, Joconde) relève largement du mythe"
+    ],
+    "notions": [
+      "proportion",
+      "suite de Fibonacci",
+      "rectangle d'or",
+      "irrationnel"
+    ],
+    "pieges": [
+      "Présenter le nombre d'or comme une « loi de la beauté » prouvée"
+    ],
+    "pour_aller_plus_loin": [
+      "La phyllotaxie : l'arrangement des feuilles"
+    ]
+  }
+}

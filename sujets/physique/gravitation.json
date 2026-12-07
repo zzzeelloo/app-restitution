@@ -1,0 +1,46 @@
+{
+  "id": "gravitation",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "La gravitation",
+  "consigne": "Expliquez ce qu'est la gravitation, ce qu'elle fait tomber et tourner, et comment Newton puis Einstein l'ont décrite.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Gravitation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gravitation",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et loi universelle de la gravitation"
+    },
+    {
+      "titre": "Loi universelle de la gravitation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Loi_universelle_de_la_gravitation",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé de la loi"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Deux masses s'attirent toujours : c'est la gravitation, la force la plus faible mais à portée infinie",
+      "Selon Newton (1687), l'attraction augmente avec les masses et diminue avec le carré de la distance",
+      "La même force fait tomber une pomme et maintient la Lune en orbite autour de la Terre",
+      "Le poids d'un objet est la force de gravitation exercée par la Terre sur lui",
+      "Pour Einstein (relativité générale, 1915), la gravitation est une courbure de l'espace-temps causée par la masse"
+    ],
+    "notions": [
+      "masse",
+      "poids",
+      "orbite",
+      "espace-temps",
+      "loi en carré inverse"
+    ],
+    "pieges": [
+      "Confondre masse (en kg, la même partout) et poids (une force, plus faible sur la Lune)",
+      "Croire qu'il n'y a pas de gravité dans l'espace : les astronautes sont en chute libre permanente"
+    ],
+    "pour_aller_plus_loin": [
+      "Les ondes gravitationnelles, détectées pour la première fois en 2015"
+    ]
+  }
+}

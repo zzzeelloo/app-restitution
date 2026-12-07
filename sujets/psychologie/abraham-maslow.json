@@ -1,0 +1,45 @@
+{
+  "id": "abraham-maslow",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "personnage",
+  "titre": "Abraham Maslow",
+  "consigne": "Présentez Abraham Maslow et sa théorie des besoins.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Abraham Maslow – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Abraham_Maslow",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    },
+    {
+      "titre": "Pyramide des besoins – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pyramide_des_besoins",
+      "licence": "CC BY-SA",
+      "a_lire": "Présentation et critiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Psychologue américain (1908-1970), figure de la psychologie humaniste",
+      "Il propose en 1943 une hiérarchie des besoins humains",
+      "Besoins physiologiques, sécurité, appartenance, estime, puis accomplissement de soi",
+      "Les besoins de base doivent être en partie satisfaits avant que les suivants deviennent motivants",
+      "La forme de « pyramide » a été popularisée par d'autres auteurs",
+      "Critiques : l'ordre n'est pas universel et a peu été validé par les études"
+    ],
+    "notions": [
+      "hiérarchie des besoins",
+      "accomplissement de soi",
+      "psychologie humaniste",
+      "motivation"
+    ],
+    "pieges": [
+      "Croire que Maslow a lui-même dessiné la pyramide"
+    ],
+    "pour_aller_plus_loin": [
+      "L'utilisation de la pyramide en marketing et en management"
+    ]
+  }
+}

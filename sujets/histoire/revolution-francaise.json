@@ -1,0 +1,46 @@
+{
+  "id": "revolution-francaise",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "La Révolution française (1789)",
+  "consigne": "Racontez les débuts de la Révolution française en 1789 et expliquez ce qu'elle a changé.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Révolution française – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et déroulement"
+    },
+    {
+      "titre": "Déclaration des droits de l'homme et du citoyen de 1789 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_droits_de_l'homme_et_du_citoyen_de_1789",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Causes : crise financière de la monarchie, inégalités entre les ordres, idées des Lumières, mauvaises récoltes",
+      "Mai 1789 : Louis XVI réunit les États généraux ; en juin, les députés du tiers état se proclament Assemblée nationale",
+      "14 juillet 1789 : prise de la Bastille",
+      "Nuit du 4 août : abolition des privilèges",
+      "26 août : Déclaration des droits de l'homme et du citoyen",
+      "La monarchie est abolie en 1792 ; Louis XVI est exécuté en 1793"
+    ],
+    "notions": [
+      "tiers état",
+      "États généraux",
+      "privilèges",
+      "souveraineté nationale",
+      "Lumières"
+    ],
+    "pieges": [
+      "Croire que la Révolution voulait dès 1789 supprimer le roi : on cherchait d'abord une monarchie constitutionnelle"
+    ],
+    "pour_aller_plus_loin": [
+      "La Terreur (1793-1794)"
+    ]
+  }
+}

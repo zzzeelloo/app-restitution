@@ -1,0 +1,46 @@
+{
+  "id": "moteur-de-recherche",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche un moteur de recherche",
+  "consigne": "Expliquez les grandes étapes qui permettent à un moteur de recherche de répondre en une fraction de seconde.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Moteur de recherche – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Moteur_de_recherche",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctionnement"
+    },
+    {
+      "titre": "PageRank – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/PageRank",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Des robots (crawlers) parcourent le Web en suivant les liens et récupèrent les pages",
+      "Les pages sont analysées et rangées dans un index géant, comme l'index d'un livre : pour chaque mot, la liste des pages qui le contiennent",
+      "À chaque recherche, le moteur consulte l'index (et non le Web en direct), d'où la rapidité",
+      "Il classe ensuite les résultats selon des centaines de critères : pertinence, fraîcheur, popularité…",
+      "L'idée fondatrice de Google (PageRank, 1998) : une page est importante si des pages importantes pointent vers elle",
+      "Le classement est un enjeu économique (référencement) et de pouvoir"
+    ],
+    "notions": [
+      "robot d'indexation",
+      "index",
+      "classement",
+      "PageRank",
+      "référencement"
+    ],
+    "pieges": [
+      "Croire que le moteur cherche sur tout Internet au moment de la question"
+    ],
+    "pour_aller_plus_loin": [
+      "La part de marché dominante de Google et ses alternatives"
+    ]
+  }
+}

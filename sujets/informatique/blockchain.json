@@ -1,0 +1,46 @@
+{
+  "id": "blockchain",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche une blockchain",
+  "consigne": "Expliquez ce qu'est une blockchain, comment elle reste infalsifiable sans autorité centrale, et ses limites.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Blockchain – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Blockchain",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctionnement et usages"
+    },
+    {
+      "titre": "Bitcoin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bitcoin",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une blockchain est un registre de transactions partagé entre de nombreux ordinateurs, sans autorité centrale",
+      "Les transactions sont regroupées en blocs, chaque bloc contenant une empreinte (hachage) du précédent : modifier un ancien bloc casse toute la chaîne",
+      "Les participants se mettent d'accord sur l'état du registre par un mécanisme de consensus (preuve de travail, preuve d'enjeu…)",
+      "La première application est le bitcoin (2009)",
+      "Limites : lenteur, consommation d'énergie élevée pour la preuve de travail, volatilité des cryptomonnaies",
+      "Beaucoup d'usages annoncés n'ont pas besoin d'une blockchain"
+    ],
+    "notions": [
+      "registre distribué",
+      "hachage",
+      "consensus",
+      "preuve de travail",
+      "cryptomonnaie"
+    ],
+    "pieges": [
+      "Croire que « blockchain » veut dire « bitcoin »"
+    ],
+    "pour_aller_plus_loin": [
+      "La consommation électrique du réseau Bitcoin"
+    ]
+  }
+}

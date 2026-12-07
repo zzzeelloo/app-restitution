@@ -1,0 +1,45 @@
+{
+  "id": "nombres-premiers",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Les nombres premiers",
+  "consigne": "Expliquez ce qu'est un nombre premier, pourquoi on dit que ce sont les « briques » des nombres, et à quoi ils servent aujourd'hui.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Nombre premier – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Nombre_premier",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et propriétés"
+    },
+    {
+      "titre": "Théorème fondamental de l'arithmétique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_fondamental_de_l'arithm%C3%A9tique",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un nombre premier a exactement deux diviseurs : 1 et lui-même (2, 3, 5, 7, 11…) ; 1 n'est pas premier",
+      "Tout entier supérieur à 1 se décompose de façon unique en produit de nombres premiers (12 = 2 × 2 × 3)",
+      "Il y a une infinité de nombres premiers (démonstration d'Euclide)",
+      "Ils se raréfient mais sans régularité simple : leur répartition reste un grand mystère (hypothèse de Riemann)",
+      "Ils sont au cœur de la cryptographie : il est facile de multiplier deux grands premiers, très difficile de retrouver les facteurs"
+    ],
+    "notions": [
+      "diviseur",
+      "décomposition en facteurs premiers",
+      "crible d'Ératosthène",
+      "cryptographie"
+    ],
+    "pieges": [
+      "Croire que 1 est premier",
+      "Croire que tous les nombres impairs sont premiers (9, 15…)"
+    ],
+    "pour_aller_plus_loin": [
+      "L'hypothèse de Riemann, l'un des problèmes du millénaire"
+    ]
+  }
+}

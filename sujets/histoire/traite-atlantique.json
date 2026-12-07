@@ -1,0 +1,45 @@
+{
+  "id": "traite-atlantique",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "notion",
+  "titre": "La traite atlantique",
+  "consigne": "Expliquez ce qu'a été la traite atlantique, son fonctionnement et son abolition.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Traite atlantique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Traite_atlantique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction, organisation et bilan"
+    },
+    {
+      "titre": "Commerce triangulaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Commerce_triangulaire",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Du XVIe au XIXe siècle, environ 12 millions d'Africains sont déportés de force vers les Amériques pour y être réduits en esclavage",
+      "Commerce triangulaire : des navires européens échangent des marchandises contre des captifs en Afrique, les vendent aux Amériques, puis rapportent sucre, coton, café",
+      "Les esclaves travaillent surtout dans les plantations",
+      "La traversée (le « passage du milieu ») est meurtrière",
+      "Révoltes (Saint-Domingue, 1791) et mouvements abolitionnistes mènent à l'abolition : 1833 au Royaume-Uni, 1848 en France, 1888 au Brésil",
+      "En France, la loi Taubira (2001) la reconnaît comme crime contre l'humanité"
+    ],
+    "notions": [
+      "commerce triangulaire",
+      "esclavage",
+      "plantation",
+      "abolition"
+    ],
+    "pieges": [
+      "Oublier le rôle des captifs eux-mêmes dans leur libération (révoltes, Haïti)"
+    ],
+    "pour_aller_plus_loin": [
+      "La révolution haïtienne et Toussaint Louverture"
+    ]
+  }
+}

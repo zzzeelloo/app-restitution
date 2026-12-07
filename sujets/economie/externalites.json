@@ -1,0 +1,45 @@
+{
+  "id": "externalites",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "Les externalités (quand la pollution n'a pas de prix)",
+  "consigne": "Expliquez ce qu'est une externalité, avec des exemples, et comment on peut la corriger.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Externalité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Externalit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et exemples"
+    },
+    {
+      "titre": "Taxe pigouvienne – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Taxe_pigouvienne",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une externalité est un effet d'une activité sur d'autres personnes, sans que cela passe par un prix",
+      "Négative : une usine qui pollue une rivière ne paie pas les dégâts subis par les riverains",
+      "Positive : un apiculteur dont les abeilles pollinisent les vergers voisins",
+      "Sans correction, le marché produit trop d'activités polluantes et pas assez d'activités bénéfiques",
+      "Solutions : taxe (principe pollueur-payeur, taxe carbone), normes, marché de quotas d'émission, subventions",
+      "Le changement climatique est souvent présenté comme la plus grande externalité négative"
+    ],
+    "notions": [
+      "externalité",
+      "pollueur-payeur",
+      "taxe carbone",
+      "défaillance de marché"
+    ],
+    "pieges": [
+      "Croire que l'externalité est forcément négative"
+    ],
+    "pour_aller_plus_loin": [
+      "Le marché européen du carbone"
+    ]
+  }
+}

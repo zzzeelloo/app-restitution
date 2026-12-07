@@ -1,0 +1,45 @@
+{
+  "id": "comment-vole-un-avion",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "question",
+  "titre": "Comment un avion fait-il pour voler ?",
+  "consigne": "Expliquez les forces qui s'exercent sur un avion et comment l'aile produit la portance.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Portance (aérodynamique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Portance_(a%C3%A9rodynamique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et explications"
+    },
+    {
+      "titre": "Aile (aéronautique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Aile_(a%C3%A9ronautique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Profil et angle d'incidence"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Quatre forces s'exercent sur un avion : le poids, la portance, la poussée des moteurs et la traînée de l'air",
+      "Les moteurs font avancer l'avion ; c'est l'aile, en mouvement dans l'air, qui le porte",
+      "Grâce à sa forme et à son inclinaison (angle d'incidence), l'aile dévie l'air vers le bas : en réaction, l'air pousse l'aile vers le haut",
+      "La pression est plus basse au-dessus de l'aile qu'en dessous",
+      "La portance augmente avec la vitesse : il faut une vitesse minimale pour décoller"
+    ],
+    "notions": [
+      "portance",
+      "traînée",
+      "poussée",
+      "angle d'incidence",
+      "profil d'aile"
+    ],
+    "pieges": [
+      "L'explication répandue des « chemins de même durée » au-dessus et en dessous de l'aile est fausse"
+    ],
+    "pour_aller_plus_loin": [
+      "Le décrochage : quand l'aile ne porte plus"
+    ]
+  }
+}

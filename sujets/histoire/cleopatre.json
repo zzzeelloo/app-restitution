@@ -1,0 +1,45 @@
+{
+  "id": "cleopatre",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "personnage",
+  "titre": "Cléopâtre",
+  "consigne": "Présentez Cléopâtre VII, son règne et ses relations avec Rome.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Cléopâtre VII – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    },
+    {
+      "titre": "Égypte ptolémaïque – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_ptol%C3%A9ma%C3%AFque",
+      "licence": "CC BY-SA",
+      "a_lire": "Contexte"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Dernière reine de l'Égypte ptolémaïque (69-30 av. J.-C.), d'une dynastie d'origine grecque macédonienne",
+      "Cultivée, elle parle plusieurs langues, dont l'égyptien",
+      "Elle s'allie à Jules César, avec qui elle a un fils, Césarion",
+      "Puis à Marc Antoine, contre Octave",
+      "Vaincus à Actium (31 av. J.-C.), Antoine et Cléopâtre se donnent la mort",
+      "L'Égypte devient une province romaine ; son image a été largement façonnée par la propagande romaine"
+    ],
+    "notions": [
+      "Ptolémées",
+      "Rome",
+      "bataille d'Actium",
+      "Octave"
+    ],
+    "pieges": [
+      "La réduire à une séductrice : c'était avant tout une stratège politique"
+    ],
+    "pour_aller_plus_loin": [
+      "Alexandrie et sa bibliothèque"
+    ]
+  }
+}

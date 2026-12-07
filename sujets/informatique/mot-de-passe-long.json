@@ -1,0 +1,46 @@
+{
+  "id": "mot-de-passe-long",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "question",
+  "titre": "Pourquoi un mot de passe long est-il plus sûr qu'un mot de passe compliqué ?",
+  "consigne": "Expliquez comment on attaque un mot de passe et pourquoi la longueur compte plus que la complexité.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Mot de passe – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mot_de_passe",
+      "licence": "CC BY-SA",
+      "a_lire": "Sécurité et recommandations"
+    },
+    {
+      "titre": "Attaque par force brute – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Attaque_par_force_brute",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un attaquant peut essayer automatiquement des milliards de combinaisons (force brute) ou des listes de mots de passe courants (dictionnaire)",
+      "Le nombre de combinaisons possibles augmente beaucoup plus vite en ajoutant des caractères qu'en élargissant l'alphabet",
+      "Une phrase de passe longue, faite de plusieurs mots, est à la fois plus robuste et plus facile à retenir",
+      "Les substitutions prévisibles (« P@ssw0rd ») sont connues des attaquants",
+      "Il faut un mot de passe différent par site : sinon une fuite compromet tous les comptes",
+      "Un gestionnaire de mots de passe et la double authentification renforcent la sécurité"
+    ],
+    "notions": [
+      "force brute",
+      "attaque par dictionnaire",
+      "phrase de passe",
+      "double authentification",
+      "entropie"
+    ],
+    "pieges": [
+      "Croire qu'il suffit d'ajouter un chiffre et un symbole"
+    ],
+    "pour_aller_plus_loin": [
+      "Les recommandations de la CNIL et de l'ANSSI"
+    ]
+  }
+}

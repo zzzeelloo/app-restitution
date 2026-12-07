@@ -1,0 +1,39 @@
+{
+  "id": "nelson-mandela",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "personnage",
+  "titre": "Nelson Mandela",
+  "consigne": "Présentez Nelson Mandela et son rôle dans la fin de l'apartheid.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Nelson Mandela – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Militant sud-africain (1918-2013), avocat, dirigeant du Congrès national africain (ANC)",
+      "Il lutte contre l'apartheid, d'abord pacifiquement, puis par la lutte armée après le massacre de Sharpeville (1960)",
+      "Condamné à la prison à vie en 1964, il passe 27 ans en détention, en grande partie à Robben Island",
+      "Libéré en 1990, il négocie la fin de l'apartheid avec Frederik de Klerk ; prix Nobel de la paix partagé en 1993",
+      "Premier président noir d'Afrique du Sud (1994-1999), il mise sur la réconciliation",
+      "Il devient un symbole mondial de la lutte contre le racisme"
+    ],
+    "notions": [
+      "apartheid",
+      "ANC",
+      "réconciliation",
+      "Robben Island"
+    ],
+    "pieges": [
+      "Effacer la dimension de lutte armée de son parcours"
+    ],
+    "pour_aller_plus_loin": [
+      "La Coupe du monde de rugby 1995 et le film Invictus"
+    ]
+  }
+}

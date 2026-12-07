@@ -1,0 +1,46 @@
+{
+  "id": "relativite-restreinte",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "La relativité restreinte",
+  "consigne": "Expliquez les deux idées de départ de la relativité restreinte d'Einstein et leurs conséquences surprenantes sur le temps et l'espace.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Relativité restreinte – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_restreinte",
+      "licence": "CC BY-SA",
+      "a_lire": "Postulats et conséquences"
+    },
+    {
+      "titre": "Dilatation du temps – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dilatation_du_temps",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et vérifications expérimentales"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Publiée par Einstein en 1905",
+      "Postulat 1 : les lois de la physique sont les mêmes pour tous les observateurs en mouvement uniforme",
+      "Postulat 2 : la vitesse de la lumière dans le vide est la même pour tous (environ 300 000 km/s), et rien ne peut la dépasser",
+      "Conséquence : le temps s'écoule plus lentement pour un objet en mouvement rapide (dilatation du temps)",
+      "Masse et énergie sont équivalentes : E = mc²",
+      "Ces effets sont vérifiés expérimentalement (particules, horloges atomiques embarquées)"
+    ],
+    "notions": [
+      "vitesse de la lumière",
+      "référentiel",
+      "dilatation du temps",
+      "E = mc²"
+    ],
+    "pieges": [
+      "Confondre relativité restreinte (mouvement, 1905) et générale (gravitation, 1915)",
+      "Croire que « tout est relatif » : la vitesse de la lumière, justement, ne l'est pas"
+    ],
+    "pour_aller_plus_loin": [
+      "Le paradoxe des jumeaux"
+    ]
+  }
+}

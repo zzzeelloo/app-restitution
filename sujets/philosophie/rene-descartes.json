@@ -1,0 +1,39 @@
+{
+  "id": "rene-descartes",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "personnage",
+  "titre": "René Descartes",
+  "consigne": "Présentez René Descartes, sa méthode et ses idées principales.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "René Descartes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et pensée"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe, mathématicien et physicien français (1596-1650)",
+      "Discours de la méthode (1637) : règles pour bien conduire sa raison",
+      "Le doute méthodique le conduit au « je pense, donc je suis »",
+      "Dualisme : l'âme (pensée) et le corps (étendue) sont deux substances distinctes",
+      "En mathématiques, il invente la géométrie analytique (repère et coordonnées « cartésiens »)",
+      "Il veut rendre l'homme « comme maître et possesseur de la nature » par la science"
+    ],
+    "notions": [
+      "cogito",
+      "dualisme",
+      "méthode",
+      "rationalisme"
+    ],
+    "pieges": [
+      "Réduire le rationalisme cartésien au rejet de l'expérience"
+    ],
+    "pour_aller_plus_loin": [
+      "Sa correspondance avec Élisabeth de Bohême sur l'union de l'âme et du corps"
+    ]
+  }
+}

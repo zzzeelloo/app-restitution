@@ -1,0 +1,45 @@
+{
+  "id": "comment-se-forme-un-volcan",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "comment-ca-marche",
+  "titre": "Comment se forme un volcan",
+  "consigne": "Expliquez d'où vient le magma, comment se forme un volcan et les différents types d'éruptions.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Volcan – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Volcan",
+      "licence": "CC BY-SA",
+      "a_lire": "Formation et types"
+    },
+    {
+      "titre": "Point chaud (géologie) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Point_chaud_(g%C3%A9ologie)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le magma est de la roche fondue qui se forme en profondeur, dans le manteau ou la croûte",
+      "Plus léger que les roches qui l'entourent, il remonte et s'accumule dans une chambre magmatique",
+      "La plupart des volcans se trouvent aux limites de plaques : zones de subduction (« ceinture de feu » du Pacifique) et dorsales",
+      "D'autres sont au-dessus de points chauds (Hawaï, La Réunion)",
+      "Éruptions effusives : lave fluide qui coule ; éruptions explosives : magma visqueux riche en gaz",
+      "L'accumulation des laves et des cendres construit le relief du volcan"
+    ],
+    "notions": [
+      "magma",
+      "chambre magmatique",
+      "subduction",
+      "point chaud"
+    ],
+    "pieges": [
+      "Croire que le centre de la Terre est rempli de lave liquide qui alimente directement les volcans"
+    ],
+    "pour_aller_plus_loin": [
+      "L'éruption du Vésuve et Pompéi (79)"
+    ]
+  }
+}

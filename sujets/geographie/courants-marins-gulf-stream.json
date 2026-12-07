@@ -1,0 +1,45 @@
+{
+  "id": "courants-marins-gulf-stream",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "comment-ca-marche",
+  "titre": "Comment marchent les courants marins (le Gulf Stream)",
+  "consigne": "Expliquez ce qui fait bouger les courants marins et le rôle du Gulf Stream.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Gulf Stream – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gulf_Stream",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle et fonctionnement"
+    },
+    {
+      "titre": "Circulation thermohaline – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Circulation_thermohaline",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Les courants de surface sont poussés surtout par les vents dominants",
+      "La circulation profonde dépend de la température et du sel : l'eau froide et salée, plus dense, plonge (circulation thermohaline)",
+      "Le Gulf Stream part du golfe du Mexique et remonte l'Atlantique vers l'Europe",
+      "Il transporte de la chaleur et contribue à adoucir le climat de l'Europe de l'Ouest, avec d'autres facteurs",
+      "Les courants redistribuent la chaleur entre l'équateur et les pôles",
+      "Le réchauffement pourrait ralentir la circulation de l'Atlantique (AMOC), une question étudiée"
+    ],
+    "notions": [
+      "circulation thermohaline",
+      "Gulf Stream",
+      "densité",
+      "AMOC"
+    ],
+    "pieges": [
+      "Attribuer au seul Gulf Stream la douceur du climat européen"
+    ],
+    "pour_aller_plus_loin": [
+      "Les canards en plastique perdus en mer en 1992"
+    ]
+  }
+}

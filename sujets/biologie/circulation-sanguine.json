@@ -1,0 +1,46 @@
+{
+  "id": "circulation-sanguine",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment le cœur fait circuler le sang",
+  "consigne": "Expliquez le trajet du sang dans le corps et le rôle du cœur, des artères et des veines.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Circulation sanguine – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Circulation_sanguine",
+      "licence": "CC BY-SA",
+      "a_lire": "Les deux circulations"
+    },
+    {
+      "titre": "Cœur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/C%C5%93ur",
+      "licence": "CC BY-SA",
+      "a_lire": "Anatomie et fonctionnement"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le cœur est un muscle qui fonctionne comme une double pompe",
+      "Le cœur droit envoie le sang vers les poumons, où il se charge en oxygène et se débarrasse du CO2",
+      "Le cœur gauche envoie le sang oxygéné vers tout le corps par les artères",
+      "Le sang distribue l'oxygène et les nutriments aux organes par de très fins capillaires, puis revient par les veines",
+      "Des valves empêchent le sang de refluer",
+      "Au repos, le cœur bat environ 60 à 80 fois par minute"
+    ],
+    "notions": [
+      "artère",
+      "veine",
+      "capillaire",
+      "oxygène",
+      "circulation pulmonaire"
+    ],
+    "pieges": [
+      "Croire que le sang des veines est bleu : il est rouge sombre"
+    ],
+    "pour_aller_plus_loin": [
+      "La découverte de la circulation par William Harvey en 1628"
+    ]
+  }
+}

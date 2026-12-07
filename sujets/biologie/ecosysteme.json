@@ -1,0 +1,46 @@
+{
+  "id": "ecosysteme",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "L'écosystème et la chaîne alimentaire",
+  "consigne": "Expliquez ce qu'est un écosystème et comment la matière et l'énergie y circulent.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Écosystème – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Chaîne alimentaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_alimentaire",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et niveaux trophiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un écosystème est un milieu de vie (biotope) et l'ensemble des êtres vivants qui l'habitent (biocénose), en interaction",
+      "Les producteurs (plantes, algues) fabriquent leur matière grâce à la lumière",
+      "Les consommateurs mangent les producteurs ou d'autres consommateurs : c'est la chaîne alimentaire",
+      "Les décomposeurs (champignons, bactéries) recyclent la matière morte en éléments minéraux",
+      "La matière circule en boucle, alors que l'énergie se perd à chaque niveau : il y a moins de prédateurs que de proies",
+      "En réalité les chaînes s'entrecroisent en réseaux trophiques"
+    ],
+    "notions": [
+      "biotope",
+      "biocénose",
+      "producteur",
+      "décomposeur",
+      "réseau trophique"
+    ],
+    "pieges": [
+      "Oublier les décomposeurs"
+    ],
+    "pour_aller_plus_loin": [
+      "L'effet de la réintroduction des loups à Yellowstone"
+    ]
+  }
+}

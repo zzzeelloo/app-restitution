@@ -1,0 +1,45 @@
+{
+  "id": "galilee",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "personnage",
+  "titre": "Galilée",
+  "consigne": "Présentez Galilée, ses découvertes et son conflit avec l'Église.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Galilée (savant) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Galil%C3%A9e_(savant)",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie, travaux et procès"
+    },
+    {
+      "titre": "Procès de Galilée – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Galil%C3%A9e",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Savant italien (1564-1642), pionnier de la méthode expérimentale",
+      "Il étudie la chute des corps et montre qu'ils tombent tous de la même façon, si on néglige l'air",
+      "En 1609-1610, il tourne une lunette vers le ciel : relief de la Lune, satellites de Jupiter, phases de Vénus",
+      "Ces observations soutiennent l'héliocentrisme de Copernic (la Terre tourne autour du Soleil)",
+      "Condamné par l'Inquisition en 1633, il doit abjurer et finit sa vie assigné à résidence"
+    ],
+    "notions": [
+      "héliocentrisme",
+      "méthode expérimentale",
+      "lunette astronomique",
+      "Inquisition"
+    ],
+    "pieges": [
+      "Croire qu'il a inventé la lunette : il l'a perfectionnée",
+      "Le « Et pourtant elle tourne » est probablement apocryphe"
+    ],
+    "pour_aller_plus_loin": [
+      "Sa réhabilitation par l'Église, achevée en 1992"
+    ]
+  }
+}

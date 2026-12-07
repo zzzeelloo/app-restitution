@@ -1,0 +1,46 @@
+{
+  "id": "creation-monetaire-par-les-banques",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "comment-ca-marche",
+  "titre": "Comment une banque crée de l'argent (le crédit)",
+  "consigne": "Expliquez comment une banque crée de la monnaie quand elle accorde un prêt.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Création monétaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9ation_mon%C3%A9taire",
+      "licence": "CC BY-SA",
+      "a_lire": "Le rôle des banques commerciales"
+    },
+    {
+      "titre": "Crédit – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Quand une banque accorde un prêt, elle crédite le compte de l'emprunteur : de la monnaie nouvelle apparaît",
+      "« Les crédits font les dépôts » : la banque ne prête pas seulement l'argent déposé par d'autres clients",
+      "Quand le prêt est remboursé, cette monnaie est détruite",
+      "La création est limitée par la demande de crédit, la solvabilité des emprunteurs, les règles prudentielles et la politique de la banque centrale",
+      "La banque gagne de l'argent grâce aux intérêts",
+      "C'est l'essentiel de la monnaie en circulation aujourd'hui"
+    ],
+    "notions": [
+      "crédit",
+      "monnaie scripturale",
+      "dépôt",
+      "banque centrale",
+      "taux d'intérêt"
+    ],
+    "pieges": [
+      "Croire que la banque prête uniquement l'épargne déjà déposée"
+    ],
+    "pour_aller_plus_loin": [
+      "Le rôle de la Banque centrale européenne"
+    ]
+  }
+}

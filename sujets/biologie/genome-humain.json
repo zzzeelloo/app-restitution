@@ -1,0 +1,45 @@
+{
+  "id": "genome-humain",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "evenement",
+  "titre": "Le séquençage du génome humain (2003)",
+  "consigne": "Racontez le projet de séquençage du génome humain et ce qu'il a apporté.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Projet génome humain – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Projet_g%C3%A9nome_humain",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et résultats"
+    },
+    {
+      "titre": "Génome humain – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/G%C3%A9nome_humain",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Projet international lancé en 1990 pour lire la totalité de l'ADN humain",
+      "Une version quasi complète est annoncée en 2003",
+      "Le génome humain compte environ 3 milliards de paires de bases",
+      "Surprise : seulement environ 20 000 gènes codant des protéines, bien moins que prévu",
+      "Un projet privé concurrent (Celera, Craig Venter) a accéléré la course",
+      "Le coût d'un séquençage a ensuite chuté de façon spectaculaire, ouvrant la médecine génomique"
+    ],
+    "notions": [
+      "génome",
+      "séquençage",
+      "paire de bases",
+      "gène"
+    ],
+    "pieges": [
+      "Croire que lire le génome, c'est comprendre tout ce qu'il fait"
+    ],
+    "pour_aller_plus_loin": [
+      "Le séquençage vraiment complet, terminé en 2022"
+    ]
+  }
+}

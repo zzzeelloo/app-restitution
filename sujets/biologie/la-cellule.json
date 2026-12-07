@@ -1,0 +1,47 @@
+{
+  "id": "la-cellule",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "La cellule",
+  "consigne": "Expliquez ce qu'est une cellule, ce qu'elle contient et pourquoi on dit que c'est l'unité du vivant.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Cellule (biologie) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cellule_(biologie)",
+      "licence": "CC BY-SA",
+      "a_lire": "Structure et types de cellules"
+    },
+    {
+      "titre": "Théorie cellulaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_cellulaire",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Tous les êtres vivants sont faits d'une ou de plusieurs cellules : c'est la théorie cellulaire",
+      "Une cellule est délimitée par une membrane et contient un liquide, le cytoplasme",
+      "Les cellules animales et végétales ont un noyau qui contient l'ADN (eucaryotes) ; les bactéries n'en ont pas (procaryotes)",
+      "Elle contient des organites spécialisés : mitochondries pour l'énergie, chloroplastes chez les plantes",
+      "Toute cellule naît de la division d'une autre cellule",
+      "Le corps humain compte des dizaines de milliers de milliards de cellules, de types très différents"
+    ],
+    "notions": [
+      "membrane",
+      "noyau",
+      "cytoplasme",
+      "mitochondrie",
+      "eucaryote",
+      "procaryote"
+    ],
+    "pieges": [
+      "Croire que toutes les cellules se ressemblent : neurone et globule rouge sont très différents"
+    ],
+    "pour_aller_plus_loin": [
+      "L'invention du microscope et les premières observations de Hooke"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "contrat-social",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "Le contrat social",
+  "consigne": "Expliquez l'idée de contrat social et comment Hobbes, Locke et Rousseau l'ont pensée.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Contrat social – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Contrat_social",
+      "licence": "CC BY-SA",
+      "a_lire": "Les théories du contrat"
+    },
+    {
+      "titre": "Du contrat social – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Du_contrat_social",
+      "licence": "CC BY-SA",
+      "a_lire": "L'ouvrage de Rousseau"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'idée : la société et le pouvoir politique reposent sur un accord entre individus, et non sur la nature ou Dieu",
+      "On imagine un « état de nature » avant toute société",
+      "Hobbes (1651) : l'état de nature est une guerre de tous contre tous ; on confie le pouvoir à un souverain absolu pour avoir la sécurité",
+      "Locke : on crée un gouvernement pour protéger des droits naturels (vie, liberté, propriété) ; s'il les viole, on peut se révolter",
+      "Rousseau (1762) : chacun se soumet à la volonté générale, dont il fait lui-même partie : il reste libre",
+      "Ces théories ont inspiré les révolutions et les démocraties modernes"
+    ],
+    "notions": [
+      "état de nature",
+      "souveraineté",
+      "volonté générale",
+      "légitimité"
+    ],
+    "pieges": [
+      "Croire que le contrat social a réellement été signé : c'est une hypothèse pour penser la légitimité"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Léviathan de Hobbes"
+    ]
+  }
+}

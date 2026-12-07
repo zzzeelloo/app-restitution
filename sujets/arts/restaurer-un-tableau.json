@@ -1,0 +1,39 @@
+{
+  "id": "restaurer-un-tableau",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "comment-ca-marche",
+  "titre": "Comment on restaure un tableau",
+  "consigne": "Expliquez les étapes et les règles de la restauration d'un tableau.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Restauration (art) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Restauration_(art)",
+      "licence": "CC BY-SA",
+      "a_lire": "Principes et méthodes"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "On commence par un diagnostic : photographies, rayons X, infrarouges, analyse des pigments",
+      "Les problèmes courants : vernis jauni, salissures, écailles de peinture, toile déchirée",
+      "Étapes possibles : nettoyage, allègement du vernis, consolidation de la couche picturale, comblement des lacunes",
+      "Les retouches doivent être réversibles et reconnaissables de près",
+      "On cherche à conserver l'œuvre, pas à la refaire à neuf",
+      "Les restaurations sont débattues : certaines ont abîmé des œuvres"
+    ],
+    "notions": [
+      "conservation",
+      "réversibilité",
+      "vernis",
+      "imagerie scientifique"
+    ],
+    "pieges": [
+      "Confondre restauration et repeindre l'œuvre"
+    ],
+    "pour_aller_plus_loin": [
+      "La restauration controversée de l'Ecce Homo de Borja (2012)"
+    ]
+  }
+}

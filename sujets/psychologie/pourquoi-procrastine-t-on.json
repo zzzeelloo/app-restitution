@@ -1,0 +1,38 @@
+{
+  "id": "pourquoi-procrastine-t-on",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "question",
+  "titre": "Pourquoi procrastine-t-on ?",
+  "consigne": "Expliquez les causes psychologiques de la procrastination et ce qui aide à la limiter.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Procrastination – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Procrastination",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et remèdes"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Procrastiner, c'est remettre à plus tard une tâche qu'on sait devoir faire, en sachant que ce sera pire",
+      "Ce n'est pas d'abord de la paresse, mais une manière d'éviter une émotion désagréable (ennui, peur d'échouer, anxiété)",
+      "On préfère une récompense immédiate à une récompense lointaine",
+      "Le perfectionnisme peut l'aggraver",
+      "Stratégies : découper la tâche, commencer par 5 minutes, fixer des échéances concrètes, éloigner les distractions"
+    ],
+    "notions": [
+      "évitement",
+      "gratification immédiate",
+      "régulation émotionnelle",
+      "perfectionnisme"
+    ],
+    "pieges": [
+      "Réduire la procrastination à un manque de volonté"
+    ],
+    "pour_aller_plus_loin": [
+      "La méthode Pomodoro"
+    ]
+  }
+}

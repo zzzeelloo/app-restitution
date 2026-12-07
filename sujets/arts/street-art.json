@@ -1,0 +1,45 @@
+{
+  "id": "street-art",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "Le street art",
+  "consigne": "Expliquez ce qu'est le street art, son histoire et la question de sa légalité.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Art urbain – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Art_urbain",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et techniques"
+    },
+    {
+      "titre": "Banksy – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Banksy",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le street art désigne les œuvres réalisées dans l'espace public : graffitis, pochoirs, collages, fresques",
+      "Il se développe dans les années 1970 à New York, avec les tags et graffitis dans le métro",
+      "En France, des pionniers du pochoir comme Blek le Rat",
+      "Artistes célèbres : Banksy, Invader, Shepard Fairey, JR",
+      "Souvent illégal à l'origine, il est aujourd'hui aussi exposé et vendu",
+      "Paradoxe : un art éphémère et gratuit devenu un marché"
+    ],
+    "notions": [
+      "graffiti",
+      "pochoir",
+      "espace public",
+      "éphémère"
+    ],
+    "pieges": [
+      "Confondre tag (signature) et fresque"
+    ],
+    "pour_aller_plus_loin": [
+      "L'œuvre de Banksy autodétruite lors d'une vente aux enchères en 2018"
+    ]
+  }
+}

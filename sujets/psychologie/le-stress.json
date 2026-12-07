@@ -1,0 +1,45 @@
+{
+  "id": "le-stress",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "Le stress",
+  "consigne": "Expliquez ce qu'est le stress, ce qui se passe dans le corps et quand il devient nocif.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Stress – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Stress",
+      "licence": "CC BY-SA",
+      "a_lire": "Mécanismes"
+    },
+    {
+      "titre": "Cortisol – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cortisol",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le stress est la réaction de l'organisme face à une situation perçue comme une menace ou une exigence",
+      "Hans Selye l'a décrit comme un « syndrome général d'adaptation » : alarme, résistance, épuisement",
+      "Réaction immédiate : adrénaline, cœur qui accélère, muscles prêts à « combattre ou fuir »",
+      "Le cortisol prend le relais pour mobiliser l'énergie",
+      "Un stress bref peut améliorer la performance ; un stress chronique nuit à la santé (sommeil, immunité, cœur)",
+      "L'épuisement professionnel (burn-out) est une forme de stress chronique au travail"
+    ],
+    "notions": [
+      "adrénaline",
+      "cortisol",
+      "combat-fuite",
+      "stress chronique"
+    ],
+    "pieges": [
+      "Croire que tout stress est mauvais"
+    ],
+    "pour_aller_plus_loin": [
+      "La cohérence cardiaque et les techniques de respiration"
+    ]
+  }
+}

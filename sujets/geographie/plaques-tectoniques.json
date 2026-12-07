@@ -1,0 +1,45 @@
+{
+  "id": "plaques-tectoniques",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "Les plaques tectoniques",
+  "consigne": "Expliquez ce que sont les plaques tectoniques, pourquoi elles bougent et ce que cela provoque.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Tectonique des plaques – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe et histoire"
+    },
+    {
+      "titre": "Alfred Wegener – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Alfred_Wegener",
+      "licence": "CC BY-SA",
+      "a_lire": "La dérive des continents"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La couche externe de la Terre (lithosphère) est découpée en une douzaine de grandes plaques",
+      "Elles se déplacent de quelques centimètres par an, sur un manteau qui se déforme lentement",
+      "En 1912, Alfred Wegener propose la dérive des continents ; on ne l'accepte qu'après 1960",
+      "Aux limites : les plaques s'écartent (dorsales océaniques), se rapprochent (subduction, montagnes) ou coulissent (failles)",
+      "Ces mouvements expliquent la plupart des séismes, des volcans et la formation des chaînes de montagnes",
+      "Il y a environ 300 millions d'années, les continents formaient un seul bloc, la Pangée"
+    ],
+    "notions": [
+      "lithosphère",
+      "subduction",
+      "dorsale",
+      "Pangée"
+    ],
+    "pieges": [
+      "Croire que les plaques flottent sur un océan de lave liquide"
+    ],
+    "pour_aller_plus_loin": [
+      "La collision entre l'Inde et l'Asie et la formation de l'Himalaya"
+    ]
+  }
+}

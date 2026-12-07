@@ -1,0 +1,40 @@
+{
+  "id": "mai-68",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "Mai 68",
+  "consigne": "Racontez les événements de Mai 68 en France et ce qu'ils ont changé.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Mai 68 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mai_68",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement et conséquences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mouvement de contestation en France en mai-juin 1968",
+      "Il part des universités : révolte étudiante contre l'autorité, la société de consommation et l'ordre moral",
+      "Nuit des barricades au Quartier latin (10-11 mai)",
+      "Il devient une grève générale : environ 7 millions de grévistes, la plus grande de l'histoire française",
+      "Les accords de Grenelle augmentent fortement le salaire minimum",
+      "De Gaulle dissout l'Assemblée ; les élections de juin donnent une large victoire à sa majorité",
+      "Ses effets culturels sont durables : mœurs, éducation, place des femmes"
+    ],
+    "notions": [
+      "grève générale",
+      "accords de Grenelle",
+      "contestation",
+      "étudiants"
+    ],
+    "pieges": [
+      "Le réduire à une révolte étudiante : la dimension ouvrière fut massive"
+    ],
+    "pour_aller_plus_loin": [
+      "Les mouvements de 1968 dans le monde (Prague, États-Unis, Mexique)"
+    ]
+  }
+}

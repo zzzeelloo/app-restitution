@@ -1,0 +1,47 @@
+{
+  "id": "evolution",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "L'évolution par sélection naturelle",
+  "consigne": "Expliquez comment les espèces évoluent selon la théorie de Darwin, avec un exemple.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Sélection naturelle – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/S%C3%A9lection_naturelle",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et mécanisme"
+    },
+    {
+      "titre": "Évolution (biologie) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89volution_(biologie)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et preuves"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Dans une population, les individus sont tous un peu différents, et une partie de ces différences est héréditaire",
+      "Plus d'individus naissent que le milieu ne peut en nourrir : tous ne survivent pas et ne se reproduisent pas",
+      "Ceux dont les caractères sont avantageux dans leur milieu laissent plus de descendants : leurs caractères se répandent",
+      "Accumulées sur de très nombreuses générations, ces changements peuvent former de nouvelles espèces",
+      "Les variations viennent de mutations de l'ADN, qui se produisent au hasard",
+      "Exemple : la résistance des bactéries aux antibiotiques"
+    ],
+    "notions": [
+      "sélection naturelle",
+      "mutation",
+      "hérédité",
+      "espèce",
+      "adaptation"
+    ],
+    "pieges": [
+      "Croire que l'individu s'adapte volontairement (la girafe qui « étire son cou »)",
+      "Dire que « l'homme descend du singe » : ils ont un ancêtre commun"
+    ],
+    "pour_aller_plus_loin": [
+      "La phalène du bouleau pendant la révolution industrielle"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "temperature-et-chaleur",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "Température et chaleur : quelle différence ?",
+  "consigne": "Expliquez la différence entre température et chaleur, et comment la chaleur passe d'un corps à un autre.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Température – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Temp%C3%A9rature",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et interprétation microscopique"
+    },
+    {
+      "titre": "Transfert thermique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Transfert_thermique",
+      "licence": "CC BY-SA",
+      "a_lire": "Les trois modes de transfert"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La température mesure l'agitation des atomes et molécules d'un corps",
+      "La chaleur est un transfert d'énergie qui se fait spontanément du corps chaud vers le corps froid",
+      "Trois modes de transfert : conduction (contact), convection (mouvement d'un fluide), rayonnement (lumière, infrarouge)",
+      "Un grand objet tiède peut contenir plus d'énergie thermique qu'un petit objet très chaud",
+      "Le zéro absolu (−273,15 °C) est la température la plus basse possible"
+    ],
+    "notions": [
+      "agitation thermique",
+      "conduction",
+      "convection",
+      "rayonnement",
+      "zéro absolu"
+    ],
+    "pieges": [
+      "Dire « le froid rentre » : c'est la chaleur qui sort",
+      "Croire qu'un pull « chauffe » : il isole, il ralentit la perte de chaleur"
+    ],
+    "pour_aller_plus_loin": [
+      "Pourquoi le métal paraît plus froid que le bois à la même température"
+    ]
+  }
+}

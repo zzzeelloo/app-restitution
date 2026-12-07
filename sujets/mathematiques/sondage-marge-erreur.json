@@ -1,0 +1,46 @@
+{
+  "id": "sondage-marge-erreur",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "comment-ca-marche",
+  "titre": "Comment un sondage peut-il représenter tout un pays (la marge d'erreur)",
+  "consigne": "Expliquez comment un sondage sur environ 1 000 personnes peut renseigner sur une population entière, et ses limites.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Sondage – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sondage",
+      "licence": "CC BY-SA",
+      "a_lire": "Méthodes d'échantillonnage"
+    },
+    {
+      "titre": "Marge d'erreur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Marge_d'erreur",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "On interroge un échantillon plutôt que toute la population",
+      "Il doit être représentatif : tirage au hasard, ou méthode des quotas (âge, sexe, profession, région…)",
+      "Même bien fait, un sondage a une marge d'erreur : environ ± 3 points pour 1 000 personnes",
+      "La précision dépend de la taille de l'échantillon, presque pas de la taille de la population",
+      "Autres limites : personnes qui refusent de répondre, questions mal posées, opinions qui changent",
+      "Un sondage est une photographie à un instant, pas une prédiction"
+    ],
+    "notions": [
+      "échantillon",
+      "représentativité",
+      "méthode des quotas",
+      "marge d'erreur",
+      "intervalle de confiance"
+    ],
+    "pieges": [
+      "Dire qu'un écart de 1 point entre deux candidats est significatif"
+    ],
+    "pour_aller_plus_loin": [
+      "Le sondage du Literary Digest en 1936"
+    ]
+  }
+}

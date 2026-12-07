@@ -1,0 +1,46 @@
+{
+  "id": "chiffrement-rsa",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche le chiffrement RSA (côté maths)",
+  "consigne": "Expliquez l'idée du chiffrement RSA : clé publique, clé privée, et pourquoi les nombres premiers le rendent sûr.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Chiffrement RSA – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chiffrement_RSA",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe et fonctionnement"
+    },
+    {
+      "titre": "Cryptographie asymétrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "RSA est inventé en 1977 par Rivest, Shamir et Adleman",
+      "C'est un chiffrement asymétrique : une clé publique pour chiffrer, une clé privée pour déchiffrer",
+      "On choisit deux très grands nombres premiers secrets et on publie leur produit",
+      "Il est facile de multiplier deux nombres premiers, mais extrêmement long de retrouver les facteurs à partir du produit",
+      "La sécurité repose sur cette difficulté de factorisation",
+      "Il sert notamment à échanger des clés et à signer numériquement"
+    ],
+    "notions": [
+      "clé publique",
+      "clé privée",
+      "nombre premier",
+      "factorisation",
+      "signature numérique"
+    ],
+    "pieges": [
+      "Croire que la clé publique doit rester secrète"
+    ],
+    "pour_aller_plus_loin": [
+      "La menace des ordinateurs quantiques (algorithme de Shor)"
+    ]
+  }
+}

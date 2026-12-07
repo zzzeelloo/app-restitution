@@ -1,0 +1,45 @@
+{
+  "id": "adam-smith",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "personnage",
+  "titre": "Adam Smith",
+  "consigne": "Présentez Adam Smith et ses principales idées sur l'économie.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Adam Smith – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Adam_Smith",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et pensée"
+    },
+    {
+      "titre": "Main invisible – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Main_invisible",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe et économiste écossais (1723-1790), considéré comme un père de l'économie politique",
+      "En 1776, il publie La Richesse des nations",
+      "La richesse vient du travail et de sa division : l'exemple de la manufacture d'épingles",
+      "La « main invisible » : en poursuivant son intérêt, chacun peut contribuer sans le vouloir à l'intérêt général",
+      "Il défend la liberté des échanges contre le mercantilisme",
+      "Il était aussi moraliste (Théorie des sentiments moraux) et reconnaissait un rôle à l'État"
+    ],
+    "notions": [
+      "division du travail",
+      "main invisible",
+      "libéralisme",
+      "mercantilisme"
+    ],
+    "pieges": [
+      "Le présenter comme hostile à toute intervention de l'État : c'est une caricature"
+    ],
+    "pour_aller_plus_loin": [
+      "Sa critique des monopoles"
+    ]
+  }
+}

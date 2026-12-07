@@ -1,0 +1,45 @@
+{
+  "id": "droit-de-vote-des-femmes",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "question",
+  "titre": "Pourquoi les Françaises n'ont-elles voté qu'en 1945 ?",
+  "consigne": "Expliquez pourquoi les femmes ont obtenu le droit de vote si tard en France, alors qu'elles votaient déjà ailleurs.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Droit de vote des femmes en France – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes_en_France",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire"
+    },
+    {
+      "titre": "Suffrage féminin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Suffrage_f%C3%A9minin",
+      "licence": "CC BY-SA",
+      "a_lire": "Comparaison internationale"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le suffrage dit « universel » de 1848 est en réalité réservé aux hommes",
+      "La Nouvelle-Zélande accorde le vote aux femmes dès 1893 ; beaucoup de pays européens le font après 1918",
+      "En France, la Chambre des députés vote plusieurs fois pour le suffrage féminin dans l'entre-deux-guerres, mais le Sénat bloque",
+      "Arguments avancés : crainte de l'influence de l'Église sur le vote féminin, conception du rôle des femmes au foyer",
+      "Les suffragettes françaises (Hubertine Auclert, Louise Weiss) militent sans l'obtenir",
+      "L'ordonnance du 21 avril 1944 l'accorde ; les Françaises votent pour la première fois en 1945"
+    ],
+    "notions": [
+      "suffrage universel",
+      "suffragettes",
+      "Sénat",
+      "citoyenneté"
+    ],
+    "pieges": [
+      "Croire que la France a été pionnière : elle fait partie des pays tardifs en Europe de l'Ouest"
+    ],
+    "pour_aller_plus_loin": [
+      "La parité en politique (loi de 2000)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "impressionnisme",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "L'impressionnisme",
+  "consigne": "Expliquez ce qu'est l'impressionnisme, ses techniques et ce qu'il a changé dans la peinture.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Impressionnisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Impressionnisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Caractéristiques et peintres"
+    },
+    {
+      "titre": "Impression, soleil levant – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant",
+      "licence": "CC BY-SA",
+      "a_lire": "Le tableau qui donne son nom au mouvement"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mouvement de peinture né en France dans les années 1860-1870",
+      "Les peintres cherchent à saisir une impression fugitive : la lumière, l'atmosphère, un instant",
+      "Ils peignent souvent en plein air, grâce aux tubes de peinture",
+      "Touches visibles et rapides, couleurs claires, peu de contours nets",
+      "Sujets modernes : loisirs, gares, bords de Seine, scènes de la vie quotidienne",
+      "Peintres : Monet, Renoir, Degas, Pissarro, Berthe Morisot",
+      "Le nom vient d'un critique moqueur, à propos d'« Impression, soleil levant » de Monet"
+    ],
+    "notions": [
+      "lumière",
+      "plein air",
+      "touche",
+      "Salon officiel"
+    ],
+    "pieges": [
+      "Confondre Monet et Manet"
+    ],
+    "pour_aller_plus_loin": [
+      "La série des Nymphéas de Monet"
+    ]
+  }
+}

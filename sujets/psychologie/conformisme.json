@@ -1,0 +1,45 @@
+{
+  "id": "conformisme",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "Le conformisme",
+  "consigne": "Expliquez ce qu'est le conformisme et ce qu'a montré l'expérience d'Asch.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Conformisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conformisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Expérience de Asch – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Asch",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement et résultats"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le conformisme est la tendance à aligner ses opinions ou comportements sur ceux du groupe",
+      "Expérience de Solomon Asch (1951) : comparer des longueurs de lignes en présence de complices qui donnent tous une mauvaise réponse",
+      "Environ un tiers des réponses suivent le groupe, alors que la bonne réponse est évidente",
+      "Un seul allié qui ose contredire le groupe suffit à faire chuter fortement le conformisme",
+      "Deux raisons : vouloir être accepté (pression sociale) et penser que le groupe sait mieux (incertitude)",
+      "Le conformisme facilite la vie en société, mais peut étouffer l'esprit critique"
+    ],
+    "notions": [
+      "pression sociale",
+      "influence",
+      "norme",
+      "groupe"
+    ],
+    "pieges": [
+      "Conclure que tout le monde se conforme toujours : beaucoup de participants résistent"
+    ],
+    "pour_aller_plus_loin": [
+      "Les bulles de filtre sur les réseaux sociaux"
+    ]
+  }
+}

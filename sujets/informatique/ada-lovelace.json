@@ -1,0 +1,44 @@
+{
+  "id": "ada-lovelace",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "personnage",
+  "titre": "Ada Lovelace",
+  "consigne": "Présentez Ada Lovelace et pourquoi on la considère comme une pionnière de la programmation.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Ada Lovelace – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Machine analytique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Machine_analytique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicienne britannique (1815-1852), fille du poète Lord Byron",
+      "Elle travaille avec Charles Babbage sur sa « machine analytique », un calculateur mécanique jamais achevé",
+      "En 1843, dans ses notes, elle décrit un algorithme pour faire calculer à la machine les nombres de Bernoulli",
+      "Ce texte est souvent présenté comme le premier programme informatique",
+      "Elle pressent que la machine pourrait manipuler d'autres choses que des nombres, comme de la musique",
+      "Un langage de programmation porte son nom (Ada)"
+    ],
+    "notions": [
+      "machine analytique",
+      "algorithme",
+      "Charles Babbage"
+    ],
+    "pieges": [
+      "Débat : la part exacte de Babbage et de Lovelace dans ce premier programme est discutée par les historiens"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Ada Lovelace Day, consacré aux femmes en sciences"
+    ]
+  }
+}

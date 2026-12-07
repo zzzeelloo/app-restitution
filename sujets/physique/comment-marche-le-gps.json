@@ -1,0 +1,45 @@
+{
+  "id": "comment-marche-le-gps",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche le GPS (et pourquoi il a besoin de la relativité)",
+  "consigne": "Expliquez comment un téléphone calcule sa position grâce aux satellites, et pourquoi Einstein est indispensable au GPS.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Global Positioning System – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe de fonctionnement"
+    },
+    {
+      "titre": "Trilatération – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Trilat%C3%A9ration",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une trentaine de satellites tournent autour de la Terre et émettent en continu leur position et l'heure exacte (horloges atomiques)",
+      "Le récepteur mesure le temps mis par chaque signal pour arriver, et en déduit sa distance à chaque satellite",
+      "Avec au moins quatre satellites, il calcule sa position (trilatération) et corrige sa propre horloge",
+      "Une erreur d'une microseconde donnerait environ 300 m d'erreur : la précision du temps est cruciale",
+      "Les horloges des satellites dérivent d'environ 38 microsecondes par jour à cause de la relativité (vitesse et gravité) : il faut corriger"
+    ],
+    "notions": [
+      "trilatération",
+      "horloge atomique",
+      "signal",
+      "relativité",
+      "satellite"
+    ],
+    "pieges": [
+      "Croire que le téléphone envoie des signaux aux satellites : il ne fait que recevoir"
+    ],
+    "pour_aller_plus_loin": [
+      "Galileo, le système européen"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "la-monnaie",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "La monnaie",
+  "consigne": "Expliquez à quoi sert la monnaie, comment elle a évolué et qui la crée aujourd'hui.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Monnaie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Monnaie",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctions et histoire"
+    },
+    {
+      "titre": "Création monétaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9ation_mon%C3%A9taire",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La monnaie a trois fonctions : intermédiaire des échanges, unité de compte, réserve de valeur",
+      "Elle remplace le troc, qui suppose une double coïncidence des besoins",
+      "Elle a pris des formes successives : objets, métaux précieux, pièces, billets, puis écritures sur des comptes",
+      "Aujourd'hui, l'essentiel de la monnaie est scripturale (sur les comptes bancaires), pas en billets",
+      "Elle est créée surtout par les banques quand elles accordent des crédits ; la banque centrale émet billets et monnaie de réserve",
+      "Sa valeur repose sur la confiance"
+    ],
+    "notions": [
+      "troc",
+      "monnaie scripturale",
+      "banque centrale",
+      "confiance",
+      "crédit"
+    ],
+    "pieges": [
+      "Croire que la monnaie doit être garantie par de l'or : ce n'est plus le cas depuis 1971"
+    ],
+    "pour_aller_plus_loin": [
+      "Les cryptomonnaies sont-elles des monnaies ?"
+    ]
+  }
+}

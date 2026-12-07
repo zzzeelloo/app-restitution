@@ -1,0 +1,45 @@
+{
+  "id": "doute-methodique",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "Le doute méthodique",
+  "consigne": "Expliquez la démarche du doute chez Descartes et à quoi elle aboutit.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Doute méthodique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Doute_m%C3%A9thodique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Discours de la méthode – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode",
+      "licence": "CC BY-SA",
+      "a_lire": "Contenu"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Descartes (XVIIe siècle) veut fonder la connaissance sur des bases absolument certaines",
+      "Il décide de douter de tout ce dont on peut douter, même un peu : c'est un doute volontaire et provisoire",
+      "Les sens nous trompent parfois ; on peut rêver sans le savoir ; un « malin génie » pourrait nous tromper",
+      "Une chose résiste au doute : douter, c'est penser, donc j'existe (« je pense, donc je suis »)",
+      "À partir de cette certitude, il cherche à reconstruire le savoir",
+      "Le doute méthodique diffère du scepticisme, qui doute pour douter"
+    ],
+    "notions": [
+      "cogito",
+      "malin génie",
+      "certitude",
+      "scepticisme"
+    ],
+    "pieges": [
+      "Confondre doute méthodique et doute permanent"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Méditations métaphysiques (1641)"
+    ]
+  }
+}

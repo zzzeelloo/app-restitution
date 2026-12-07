@@ -1,0 +1,44 @@
+{
+  "id": "peut-on-tout-demontrer",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "question",
+  "titre": "Peut-on tout démontrer ?",
+  "consigne": "Expliquez ce qu'est une démonstration et pourquoi on ne peut pas tout démontrer.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Démonstration – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9monstration",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Axiome – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Axiome",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle dans les mathématiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Démontrer, c'est établir une conclusion à partir de principes, par un raisonnement rigoureux",
+      "Toute démonstration part d'axiomes ou de principes qu'on ne démontre pas : sinon, on remonterait à l'infini",
+      "Pascal : on ne peut ni tout définir ni tout démontrer",
+      "Gödel (1931) : dans tout système mathématique assez riche, certains énoncés vrais ne sont pas démontrables",
+      "Dans l'expérience et la morale, on argumente et on prouve, mais on ne démontre pas au sens mathématique"
+    ],
+    "notions": [
+      "axiome",
+      "démonstration",
+      "preuve",
+      "incomplétude"
+    ],
+    "pieges": [
+      "Confondre démontrer (mathématiques) et prouver par des faits (sciences expérimentales)"
+    ],
+    "pour_aller_plus_loin": [
+      "Les théorèmes d'incomplétude de Gödel"
+    ]
+  }
+}

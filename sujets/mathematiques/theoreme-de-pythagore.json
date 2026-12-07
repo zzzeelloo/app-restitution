@@ -1,0 +1,39 @@
+{
+  "id": "theoreme-de-pythagore",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Le théorème de Pythagore",
+  "consigne": "Expliquez ce que dit le théorème de Pythagore, comment on peut le comprendre et à quoi il sert.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Théorème de Pythagore – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé, démonstrations et histoire"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Dans un triangle rectangle, le carré de l'hypoténuse (le côté le plus long) est égal à la somme des carrés des deux autres côtés : a² + b² = c²",
+      "Exemple : un triangle de côtés 3, 4 et 5 (9 + 16 = 25)",
+      "La réciproque permet de vérifier qu'un angle est droit (la corde à 13 nœuds des bâtisseurs)",
+      "Il en existe des centaines de démonstrations, dont des preuves visuelles par découpage",
+      "La relation était connue des Babyloniens bien avant Pythagore",
+      "Il sert à calculer des distances (y compris sur un écran ou un GPS)"
+    ],
+    "notions": [
+      "triangle rectangle",
+      "hypoténuse",
+      "réciproque",
+      "démonstration"
+    ],
+    "pieges": [
+      "L'appliquer à un triangle qui n'est pas rectangle"
+    ],
+    "pour_aller_plus_loin": [
+      "Le dernier théorème de Fermat, qui généralise a² + b² = c²"
+    ]
+  }
+}

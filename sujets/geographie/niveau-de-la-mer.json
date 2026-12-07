@@ -1,0 +1,45 @@
+{
+  "id": "niveau-de-la-mer",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "question",
+  "titre": "Pourquoi le niveau de la mer monte-t-il ?",
+  "consigne": "Expliquez les causes de la montée du niveau des mers et ses conséquences.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Élévation du niveau de la mer – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9vation_du_niveau_de_la_mer",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et projections"
+    },
+    {
+      "titre": "Inlandsis – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Inlandsis",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le niveau moyen des mers a monté d'environ 20 cm depuis 1900, et la hausse s'accélère",
+      "Première cause : l'eau se dilate en se réchauffant",
+      "Deuxième cause : la fonte des glaciers de montagne et des calottes du Groenland et de l'Antarctique",
+      "La fonte de la banquise (glace de mer) ne fait presque pas monter le niveau, car elle flotte déjà",
+      "Selon le GIEC, la hausse pourrait dépasser un mètre d'ici 2100 dans les scénarios les plus défavorables",
+      "Menaces : submersion des côtes basses, érosion, salinisation des terres (Bangladesh, îles du Pacifique)"
+    ],
+    "notions": [
+      "dilatation thermique",
+      "calotte glaciaire",
+      "banquise",
+      "GIEC"
+    ],
+    "pieges": [
+      "Confondre fonte de la banquise et fonte des calottes"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Pays-Bas et leurs digues"
+    ]
+  }
+}

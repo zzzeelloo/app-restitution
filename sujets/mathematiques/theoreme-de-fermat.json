@@ -1,0 +1,44 @@
+{
+  "id": "theoreme-de-fermat",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "evenement",
+  "titre": "La démonstration du dernier théorème de Fermat (1994)",
+  "consigne": "Racontez l'histoire du dernier théorème de Fermat, de son énoncé au XVIIe siècle à sa démonstration.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Dernier théorème de Fermat – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé et histoire"
+    },
+    {
+      "titre": "Andrew Wiles – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Andrew_Wiles",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Vers 1637, Pierre de Fermat écrit dans une marge qu'aucune équation aⁿ + bⁿ = cⁿ n'a de solution en nombres entiers non nuls pour n > 2",
+      "Il prétend avoir une « merveilleuse démonstration » que la marge est trop étroite pour contenir",
+      "Pendant plus de 350 ans, personne ne parvient à le démontrer, malgré des cas particuliers résolus",
+      "Andrew Wiles y travaille en secret pendant sept ans ; il annonce une preuve en 1993",
+      "Une erreur est découverte ; il la corrige avec Richard Taylor en 1994 (publication en 1995)",
+      "La preuve utilise des mathématiques très modernes, inconnues de Fermat"
+    ],
+    "notions": [
+      "équation diophantienne",
+      "conjecture",
+      "courbe elliptique"
+    ],
+    "pieges": [
+      "Croire que Fermat avait une preuve valable : c'est très improbable"
+    ],
+    "pour_aller_plus_loin": [
+      "Le livre de Simon Singh, Le Dernier Théorème de Fermat"
+    ]
+  }
+}

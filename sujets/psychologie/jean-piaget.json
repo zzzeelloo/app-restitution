@@ -1,0 +1,45 @@
+{
+  "id": "jean-piaget",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "personnage",
+  "titre": "Jean Piaget",
+  "consigne": "Présentez Jean Piaget et sa théorie du développement de l'enfant.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Jean Piaget – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Jean_Piaget",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Psychologie du développement – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Psychologie_du_d%C3%A9veloppement",
+      "licence": "CC BY-SA",
+      "a_lire": "Les stades de Piaget"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Psychologue et biologiste suisse (1896-1980)",
+      "Il étudie comment l'enfant construit son intelligence en agissant sur le monde (constructivisme)",
+      "Quatre grands stades : sensori-moteur, préopératoire, opérations concrètes, opérations formelles",
+      "Exemple : avant 7 ans environ, un enfant pense qu'il y a plus d'eau dans un verre haut et étroit",
+      "L'enfant n'est pas un adulte en miniature : il raisonne autrement",
+      "Ses travaux ont influencé la pédagogie ; certains âges ont été revus depuis"
+    ],
+    "notions": [
+      "stades du développement",
+      "constructivisme",
+      "conservation",
+      "assimilation"
+    ],
+    "pieges": [
+      "Prendre les âges des stades comme des seuils fixes"
+    ],
+    "pour_aller_plus_loin": [
+      "Lev Vygotski et le rôle des interactions sociales"
+    ]
+  }
+}

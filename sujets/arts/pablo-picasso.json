@@ -1,0 +1,45 @@
+{
+  "id": "pablo-picasso",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "personnage",
+  "titre": "Pablo Picasso",
+  "consigne": "Présentez Pablo Picasso, ses périodes et son influence.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Pablo Picasso – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et périodes"
+    },
+    {
+      "titre": "Guernica (Picasso) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Guernica_(Picasso)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Peintre et sculpteur espagnol (1881-1973), installé surtout en France",
+      "Période bleue (tristesse, pauvreté) puis période rose (saltimbanques)",
+      "Il invente le cubisme avec Georges Braque",
+      "Guernica (1937) dénonce le bombardement d'une ville basque pendant la guerre d'Espagne",
+      "Artiste extrêmement prolifique : peinture, sculpture, céramique, gravure",
+      "Il est l'un des artistes les plus influents du XXe siècle"
+    ],
+    "notions": [
+      "cubisme",
+      "période bleue",
+      "Guernica",
+      "avant-garde"
+    ],
+    "pieges": [
+      "Croire qu'il ne savait pas dessiner de façon classique : il maîtrisait le dessin académique très jeune"
+    ],
+    "pour_aller_plus_loin": [
+      "Le musée Picasso à Paris"
+    ]
+  }
+}

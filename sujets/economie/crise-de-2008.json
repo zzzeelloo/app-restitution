@@ -1,0 +1,46 @@
+{
+  "id": "crise-de-2008",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "evenement",
+  "titre": "La crise financière de 2008",
+  "consigne": "Racontez la crise financière de 2008, de son origine dans l'immobilier américain à ses conséquences mondiales.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Crise financière de 2007-2008 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Crise_financi%C3%A8re_de_2007-2008",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et déroulement"
+    },
+    {
+      "titre": "Crise des subprimes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Aux États-Unis, des banques prêtent pour l'immobilier à des ménages peu solvables (prêts « subprimes »)",
+      "Ces prêts sont regroupés et revendus sous forme de produits financiers complexes dans le monde entier",
+      "En 2007, les prix de l'immobilier baissent, les défauts de paiement se multiplient, ces produits perdent leur valeur",
+      "Le 15 septembre 2008, la banque Lehman Brothers fait faillite ; panique et blocage du crédit entre banques",
+      "Les États et banques centrales sauvent des banques et relancent l'économie",
+      "Récession mondiale en 2009, puis crise des dettes en Europe"
+    ],
+    "notions": [
+      "subprimes",
+      "titrisation",
+      "Lehman Brothers",
+      "risque systémique",
+      "récession"
+    ],
+    "pieges": [
+      "Croire qu'elle est née d'un seul acteur : régulation, banques, agences de notation et emprunteurs y ont tous contribué"
+    ],
+    "pour_aller_plus_loin": [
+      "Le film The Big Short"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "compression",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche la compression (ZIP, JPEG, MP3)",
+  "consigne": "Expliquez comment on peut réduire la taille d'un fichier, et la différence entre compression avec et sans perte.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Compression de données – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Compression_de_donn%C3%A9es",
+      "licence": "CC BY-SA",
+      "a_lire": "Principes et types"
+    },
+    {
+      "titre": "JPEG – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/JPEG",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe de compression"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Compresser, c'est représenter les mêmes informations avec moins de bits",
+      "Sans perte (ZIP, PNG) : on repère les répétitions et on les code plus court ; le fichier retrouvé est identique",
+      "Avec perte (JPEG, MP3, vidéo) : on supprime des détails peu perceptibles par l'œil ou l'oreille",
+      "La compression avec perte réduit beaucoup plus la taille, mais on ne retrouve jamais l'original",
+      "Compresser plusieurs fois un JPEG le dégrade",
+      "Sans compression, le streaming vidéo serait impossible"
+    ],
+    "notions": [
+      "compression sans perte",
+      "compression avec perte",
+      "redondance",
+      "codec"
+    ],
+    "pieges": [
+      "Croire qu'on peut compresser n'importe quel fichier à l'infini"
+    ],
+    "pour_aller_plus_loin": [
+      "Le codage de Huffman"
+    ]
+  }
+}

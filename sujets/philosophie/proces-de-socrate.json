@@ -1,0 +1,45 @@
+{
+  "id": "proces-de-socrate",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "evenement",
+  "titre": "Le procès de Socrate (399 av. J.-C.)",
+  "consigne": "Racontez le procès de Socrate et expliquez pourquoi il est devenu un symbole.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Procès de Socrate – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Socrate",
+      "licence": "CC BY-SA",
+      "a_lire": "Accusations et déroulement"
+    },
+    {
+      "titre": "Apologie de Socrate – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Apologie_de_Socrate",
+      "licence": "CC BY-SA",
+      "a_lire": "Le récit de Platon"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "En 399 av. J.-C., à Athènes, Socrate est accusé d'impiété (ne pas reconnaître les dieux de la cité) et de corrompre la jeunesse",
+      "Le contexte : Athènes vient de perdre la guerre contre Sparte et sort d'une période de tyrannie ; certains proches de Socrate y avaient participé",
+      "Devant un jury de citoyens, il se défend sans renier sa mission philosophique (récit de Platon, l'Apologie)",
+      "Condamné à mort, il refuse de s'évader, par respect pour les lois",
+      "Il boit la ciguë entouré de ses disciples",
+      "Il devient le symbole du penseur libre condamné par la foule"
+    ],
+    "notions": [
+      "impiété",
+      "démocratie athénienne",
+      "ciguë",
+      "Apologie"
+    ],
+    "pieges": [
+      "Oublier le contexte politique du procès"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Phédon de Platon, qui raconte sa mort"
+    ]
+  }
+}

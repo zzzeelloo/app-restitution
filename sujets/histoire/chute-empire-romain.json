@@ -1,0 +1,45 @@
+{
+  "id": "chute-empire-romain",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "question",
+  "titre": "Pourquoi l'Empire romain d'Occident s'est-il effondré ?",
+  "consigne": "Expliquez les principales causes de la fin de l'Empire romain d'Occident en 476.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Chute de l'Empire romain d'Occident – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chute_de_l'Empire_romain_d'Occident",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et chronologie"
+    },
+    {
+      "titre": "Grandes invasions – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Grandes_invasions",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'Empire est divisé entre Occident et Orient à partir de 395",
+      "La date retenue pour la fin de l'Occident est 476 : le dernier empereur, Romulus Augustule, est déposé par Odoacre",
+      "Pressions extérieures : arrivée de peuples germaniques (Wisigoths, Vandales…) poussés notamment par les Huns",
+      "Faiblesses internes : crises politiques, guerres civiles, difficultés financières, armée dépendante de troupes étrangères",
+      "L'Empire romain d'Orient (Byzance) survit jusqu'en 1453",
+      "Les historiens parlent aujourd'hui autant de transformation progressive que de chute brutale"
+    ],
+    "notions": [
+      "Empire d'Occident",
+      "Empire byzantin",
+      "peuples germaniques",
+      "Antiquité tardive"
+    ],
+    "pieges": [
+      "Chercher une cause unique (la « décadence » morale)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le sac de Rome par les Wisigoths en 410"
+    ]
+  }
+}

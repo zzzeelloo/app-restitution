@@ -1,0 +1,45 @@
+{
+  "id": "cinema-freres-lumiere",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "evenement",
+  "titre": "L'invention du cinéma par les frères Lumière (1895)",
+  "consigne": "Racontez l'invention du cinématographe et la première projection publique payante.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Frères Lumière – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Lumi%C3%A8re",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et invention"
+    },
+    {
+      "titre": "Cinématographe – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9matographe",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Auguste et Louis Lumière, industriels lyonnais de la photographie",
+      "Leur cinématographe (1895) est à la fois caméra et projecteur",
+      "Le 28 décembre 1895, à Paris, au Grand Café, a lieu la première projection publique payante",
+      "Au programme, des films courts comme La Sortie de l'usine Lumière",
+      "Ils s'appuient sur d'autres inventions, comme le kinétoscope d'Edison (visionnage individuel)",
+      "La légende de spectateurs fuyant devant L'Arrivée d'un train en gare est très probablement exagérée"
+    ],
+    "notions": [
+      "cinématographe",
+      "projection",
+      "persistance rétinienne",
+      "Edison"
+    ],
+    "pieges": [
+      "Croire que les Lumière ont tout inventé seuls"
+    ],
+    "pour_aller_plus_loin": [
+      "Georges Méliès et le cinéma de fiction"
+    ]
+  }
+}

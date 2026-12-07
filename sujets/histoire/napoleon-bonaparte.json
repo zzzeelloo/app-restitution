@@ -1,0 +1,45 @@
+{
+  "id": "napoleon-bonaparte",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "personnage",
+  "titre": "Napoléon Bonaparte",
+  "consigne": "Présentez Napoléon Bonaparte, son ascension, son œuvre et sa chute.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Napoléon Ier – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    },
+    {
+      "titre": "Code civil des Français – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Code_civil_des_Fran%C3%A7ais",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Né en Corse en 1769, général de la Révolution, il prend le pouvoir par le coup d'État du 18 brumaire (1799)",
+      "Empereur des Français en 1804",
+      "Il crée des institutions durables : Code civil (1804), préfets, lycées, Banque de France",
+      "Ses conquêtes dominent une grande partie de l'Europe",
+      "Il rétablit l'esclavage dans les colonies en 1802",
+      "Après la retraite de Russie (1812), il est vaincu, revient pendant les Cent-Jours, puis est battu à Waterloo (1815) ; il meurt à Sainte-Hélène en 1821"
+    ],
+    "notions": [
+      "Consulat",
+      "Empire",
+      "Code civil",
+      "Waterloo"
+    ],
+    "pieges": [
+      "Le croire très petit : il était dans la moyenne de son époque (la légende vient en partie de la propagande britannique)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le débat sur son héritage"
+    ]
+  }
+}

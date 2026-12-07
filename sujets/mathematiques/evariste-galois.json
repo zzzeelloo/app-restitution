@@ -1,0 +1,44 @@
+{
+  "id": "evariste-galois",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "personnage",
+  "titre": "Évariste Galois",
+  "consigne": "Présentez Évariste Galois, sa vie brève et son apport aux mathématiques.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Évariste Galois – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89variste_Galois",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Théorie de Galois – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_Galois",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicien français (1811-1832), mort à 20 ans",
+      "Il trouve à quelle condition une équation polynomiale peut se résoudre par des formules avec des racines",
+      "Ses idées fondent la théorie des groupes, centrale dans les mathématiques modernes",
+      "Ses mémoires ont été égarés ou refusés par l'Académie de son vivant",
+      "Républicain engagé, emprisonné, il meurt après un duel",
+      "Son œuvre est reconnue grâce à Liouville, qui la publie en 1846"
+    ],
+    "notions": [
+      "équation polynomiale",
+      "théorie des groupes",
+      "résolution par radicaux"
+    ],
+    "pieges": [
+      "Croire qu'il a tout écrit la nuit précédant le duel : sa lettre résume des travaux antérieurs"
+    ],
+    "pour_aller_plus_loin": [
+      "L'impossibilité de résoudre en général les équations de degré 5"
+    ]
+  }
+}

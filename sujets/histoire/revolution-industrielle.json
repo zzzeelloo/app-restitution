@@ -1,0 +1,46 @@
+{
+  "id": "revolution-industrielle",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "notion",
+  "titre": "La révolution industrielle",
+  "consigne": "Expliquez ce qu'a été la révolution industrielle, ses causes et ses conséquences sur la société.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Révolution industrielle – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_industrielle",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction, causes et conséquences"
+    },
+    {
+      "titre": "Machine à vapeur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Elle commence en Grande-Bretagne à la fin du XVIIIe siècle, puis gagne l'Europe et les États-Unis au XIXe siècle",
+      "La machine à vapeur (améliorée par James Watt) et le charbon fournissent une énergie nouvelle",
+      "La production passe de l'atelier artisanal à l'usine mécanisée (textile, métallurgie)",
+      "Le chemin de fer révolutionne les transports",
+      "L'exode rural fait grossir les villes ; naît une classe ouvrière aux conditions de travail très dures (travail des enfants)",
+      "Une seconde phase, fin XIXe, repose sur l'électricité, le pétrole et la chimie"
+    ],
+    "notions": [
+      "machine à vapeur",
+      "usine",
+      "exode rural",
+      "classe ouvrière",
+      "charbon"
+    ],
+    "pieges": [
+      "Croire que le changement fut brutal et partout en même temps : il fut progressif et inégal"
+    ],
+    "pour_aller_plus_loin": [
+      "La naissance du syndicalisme"
+    ]
+  }
+}

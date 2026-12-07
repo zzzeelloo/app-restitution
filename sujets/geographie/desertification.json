@@ -1,0 +1,45 @@
+{
+  "id": "desertification",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "La désertification",
+  "consigne": "Expliquez ce qu'est la désertification, ses causes et ses conséquences.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Désertification – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9sertification",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et conséquences"
+    },
+    {
+      "titre": "Sahel – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sahel",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La désertification est la dégradation des terres dans les zones sèches, qui perdent leur fertilité",
+      "Ce n'est pas l'avancée du désert de sable, mais l'appauvrissement des sols",
+      "Causes humaines : surpâturage, déforestation, agriculture intensive, mauvaise irrigation",
+      "Causes climatiques : sécheresses, réchauffement",
+      "Conséquences : baisse des récoltes, pauvreté, migrations",
+      "Réponses : reboisement, techniques agricoles adaptées, projet de Grande Muraille verte au Sahel"
+    ],
+    "notions": [
+      "dégradation des sols",
+      "surpâturage",
+      "zones arides",
+      "Grande Muraille verte"
+    ],
+    "pieges": [
+      "Croire que la désertification est l'extension naturelle des déserts existants"
+    ],
+    "pour_aller_plus_loin": [
+      "La Convention des Nations unies sur la lutte contre la désertification (1994)"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "logiciel-libre",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "Le logiciel libre et l'open source",
+  "consigne": "Expliquez ce qu'est un logiciel libre, d'où vient le mouvement et pourquoi il compte.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Logiciel libre – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Logiciel_libre",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et histoire"
+    },
+    {
+      "titre": "Open source – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Open_source",
+      "licence": "CC BY-SA",
+      "a_lire": "Différences avec le logiciel libre"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un logiciel libre peut être utilisé, étudié, modifié et redistribué par tous : son code source est accessible",
+      "Le mouvement est lancé par Richard Stallman au début des années 1980 (projet GNU)",
+      "« Libre » ne veut pas dire « gratuit » : c'est une question de libertés",
+      "Exemples : Linux, Firefox, VLC, Wikipédia (pour le contenu)",
+      "L'« open source » insiste plutôt sur les avantages pratiques du code ouvert ; le « libre » sur l'éthique",
+      "Une grande partie d'Internet (serveurs, téléphones Android) repose sur du logiciel libre"
+    ],
+    "notions": [
+      "code source",
+      "licence",
+      "GNU/Linux",
+      "communauté"
+    ],
+    "pieges": [
+      "Confondre logiciel libre et logiciel gratuit (un gratuiciel peut être fermé)"
+    ],
+    "pour_aller_plus_loin": [
+      "La licence GPL et le principe du copyleft"
+    ]
+  }
+}

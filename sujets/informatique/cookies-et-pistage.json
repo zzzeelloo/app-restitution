@@ -1,0 +1,46 @@
+{
+  "id": "cookies-et-pistage",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "Les cookies et le pistage en ligne",
+  "consigne": "Expliquez ce qu'est un cookie, à quoi il sert, et comment les sites suivent les internautes.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Cookie (informatique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cookie_(informatique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctionnement et usages"
+    },
+    {
+      "titre": "Règlement général sur la protection des données – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un cookie est un petit fichier qu'un site dépose dans le navigateur pour se souvenir d'informations",
+      "Usages utiles : rester connecté, garder un panier d'achat, mémoriser des préférences",
+      "Les cookies tiers, déposés par d'autres acteurs (régies publicitaires), permettent de suivre un internaute d'un site à l'autre",
+      "Ce suivi sert à établir des profils pour cibler la publicité",
+      "En Europe, le RGPD impose de demander le consentement pour les cookies non essentiels (d'où les bandeaux)",
+      "D'autres techniques de pistage existent, comme l'empreinte du navigateur"
+    ],
+    "notions": [
+      "cookie tiers",
+      "consentement",
+      "publicité ciblée",
+      "RGPD",
+      "empreinte numérique"
+    ],
+    "pieges": [
+      "Croire que tous les cookies servent à espionner"
+    ],
+    "pour_aller_plus_loin": [
+      "Le mode de navigation privée : ce qu'il protège et ce qu'il ne protège pas"
+    ]
+  }
+}

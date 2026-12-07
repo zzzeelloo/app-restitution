@@ -1,0 +1,39 @@
+{
+  "id": "frida-kahlo",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "personnage",
+  "titre": "Frida Kahlo",
+  "consigne": "Présentez Frida Kahlo, sa vie et son œuvre.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Frida Kahlo – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvre"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Peintre mexicaine (1907-1954)",
+      "Gravement blessée dans un accident de bus à 18 ans, elle commence à peindre alitée",
+      "Elle peint surtout des autoportraits, où elle exprime sa douleur et son identité",
+      "Son œuvre mêle culture populaire mexicaine, symboles et références indigènes",
+      "Mariée au peintre muraliste Diego Rivera, elle est engagée politiquement",
+      "Elle est devenue une icône féministe et populaire"
+    ],
+    "notions": [
+      "autoportrait",
+      "identité mexicaine",
+      "douleur",
+      "icône"
+    ],
+    "pieges": [
+      "La ranger simplement chez les surréalistes : elle disait peindre sa réalité, pas ses rêves"
+    ],
+    "pour_aller_plus_loin": [
+      "La Casa Azul, sa maison devenue musée"
+    ]
+  }
+}

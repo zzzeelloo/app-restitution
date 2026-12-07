@@ -1,0 +1,46 @@
+{
+  "id": "comment-marche-un-laser",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche un laser",
+  "consigne": "Expliquez ce qui rend la lumière d'un laser différente de celle d'une ampoule, et comment on la produit.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Laser – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Laser",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe de fonctionnement"
+    },
+    {
+      "titre": "Émission stimulée – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89mission_stimul%C3%A9e",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "« Laser » est l'acronyme anglais d'amplification de la lumière par émission stimulée de rayonnement",
+      "On apporte de l'énergie à un milieu (gaz, cristal…) pour exciter ses atomes (le pompage)",
+      "Un photon qui passe peut provoquer l'émission d'un photon identique : c'est l'émission stimulée, qui amplifie la lumière",
+      "Deux miroirs font faire des allers-retours à la lumière ; l'un est partiellement transparent et laisse sortir le faisceau",
+      "La lumière obtenue est d'une seule couleur, très directionnelle et cohérente",
+      "Usages : lecteurs de codes-barres, chirurgie, fibre optique, découpe"
+    ],
+    "notions": [
+      "émission stimulée",
+      "photon",
+      "cohérence",
+      "pompage optique",
+      "cavité"
+    ],
+    "pieges": [
+      "Croire qu'un laser est seulement une lampe très puissante : un pointeur laser émet peu d'énergie"
+    ],
+    "pour_aller_plus_loin": [
+      "Le premier laser, construit par Theodore Maiman en 1960"
+    ]
+  }
+}

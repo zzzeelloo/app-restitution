@@ -1,0 +1,46 @@
+{
+  "id": "demonstration-mathematique",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "La démonstration (qu'est-ce qu'une preuve ?)",
+  "consigne": "Expliquez ce qu'est une démonstration en mathématiques et en quoi elle diffère d'une vérification sur des exemples.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Démonstration – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9monstration",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et méthodes"
+    },
+    {
+      "titre": "Raisonnement par l'absurde – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Raisonnement_par_l'absurde",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une démonstration établit qu'un énoncé est vrai à partir d'axiomes et de résultats déjà prouvés, par des étapes logiques",
+      "Vérifier sur des exemples, même nombreux, ne prouve rien : un contre-exemple suffit à réfuter",
+      "Méthodes classiques : raisonnement direct, par l'absurde, par récurrence",
+      "Exemple d'absurde : √2 n'est pas une fraction (on suppose le contraire et on aboutit à une contradiction)",
+      "Une fois démontré, un théorème est vrai pour toujours, contrairement aux théories des sciences expérimentales",
+      "Les Éléments d'Euclide en sont le modèle historique"
+    ],
+    "notions": [
+      "axiome",
+      "théorème",
+      "contre-exemple",
+      "raisonnement par l'absurde",
+      "récurrence"
+    ],
+    "pieges": [
+      "Croire qu'un résultat vérifié sur des millions de cas est démontré"
+    ],
+    "pour_aller_plus_loin": [
+      "Les théorèmes d'incomplétude de Gödel"
+    ]
+  }
+}

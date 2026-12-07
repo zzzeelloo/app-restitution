@@ -1,0 +1,39 @@
+{
+  "id": "comment-se-forme-un-ouragan",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "comment-ca-marche",
+  "titre": "Comment se forme un ouragan",
+  "consigne": "Expliquez comment naît et se développe un cyclone tropical.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Cyclone tropical – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cyclone_tropical",
+      "licence": "CC BY-SA",
+      "a_lire": "Formation et structure"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Ouragan, typhon et cyclone désignent le même phénomène selon l'océan",
+      "Il naît au-dessus d'un océan chaud (au moins 26 °C environ), en zone tropicale",
+      "L'air chaud et humide monte, la vapeur se condense et libère de la chaleur, ce qui alimente la tempête",
+      "La rotation de la Terre fait tourner le système (force de Coriolis) ; il ne peut pas naître sur l'équateur",
+      "Structure : un œil calme au centre, entouré d'un mur de nuages aux vents les plus forts",
+      "Il s'affaiblit en arrivant sur terre, privé de sa source d'énergie"
+    ],
+    "notions": [
+      "cyclone tropical",
+      "œil",
+      "force de Coriolis",
+      "échelle de Saffir-Simpson"
+    ],
+    "pieges": [
+      "Croire qu'il tourne dans le même sens dans les deux hémisphères"
+    ],
+    "pour_aller_plus_loin": [
+      "L'ouragan Katrina (2005)"
+    ]
+  }
+}

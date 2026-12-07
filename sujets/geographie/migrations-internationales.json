@@ -1,0 +1,45 @@
+{
+  "id": "migrations-internationales",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "Les migrations internationales",
+  "consigne": "Expliquez ce que sont les migrations internationales, leurs causes et leurs grandes routes.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Migration humaine – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Migration_humaine",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes et types"
+    },
+    {
+      "titre": "Réfugié – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9fugi%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Statut"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un migrant international vit dans un autre pays que celui où il est né ; environ 3,5 % de la population mondiale",
+      "Causes : travail, études, famille, guerres et persécutions, catastrophes, climat",
+      "Un réfugié fuit des persécutions ou une guerre et bénéficie d'une protection internationale (convention de Genève de 1951)",
+      "Une grande partie des migrations se fait entre pays voisins, souvent entre pays du Sud",
+      "Les migrants envoient de l'argent à leurs familles : ces transferts dépassent l'aide publique au développement",
+      "Les migrations sont un sujet politique sensible dans les pays d'accueil"
+    ],
+    "notions": [
+      "migrant",
+      "réfugié",
+      "transferts de fonds",
+      "pays d'accueil"
+    ],
+    "pieges": [
+      "Croire que la plupart des migrants vont du Sud vers l'Europe"
+    ],
+    "pour_aller_plus_loin": [
+      "Les migrations climatiques"
+    ]
+  }
+}

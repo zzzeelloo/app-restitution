@@ -1,0 +1,45 @@
+{
+  "id": "intelligence-et-qi",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "L'intelligence (et ce que mesure le QI)",
+  "consigne": "Expliquez ce qu'est l'intelligence, comment on la mesure et les limites du QI.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Intelligence – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Intelligence",
+      "licence": "CC BY-SA",
+      "a_lire": "Définitions et théories"
+    },
+    {
+      "titre": "Quotient intellectuel – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Quotient_intellectuel",
+      "licence": "CC BY-SA",
+      "a_lire": "Mesure et critiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Il n'existe pas de définition unique : capacité à comprendre, raisonner, apprendre, s'adapter",
+      "Le premier test (Binet et Simon, 1905) devait repérer les élèves en difficulté",
+      "Le QI compare la performance d'une personne à celle des gens de son âge ; la moyenne est fixée à 100",
+      "Les tests mesurent surtout le raisonnement logique, la mémoire, le vocabulaire",
+      "Howard Gardner a proposé des « intelligences multiples » (musicale, corporelle, sociale…), une théorie discutée",
+      "Le QI dépend à la fois de la génétique et de l'environnement (éducation, nutrition)"
+    ],
+    "notions": [
+      "QI",
+      "facteur g",
+      "intelligences multiples",
+      "test psychométrique"
+    ],
+    "pieges": [
+      "Croire que le QI mesure toute la valeur ou tout le potentiel d'une personne"
+    ],
+    "pour_aller_plus_loin": [
+      "L'effet Flynn : la hausse des scores au XXe siècle"
+    ]
+  }
+}

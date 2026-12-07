@@ -1,0 +1,45 @@
+{
+  "id": "sigmund-freud",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "personnage",
+  "titre": "Sigmund Freud",
+  "consigne": "Présentez Sigmund Freud, la psychanalyse et les débats qu'elle suscite.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Sigmund Freud – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sigmund_Freud",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    },
+    {
+      "titre": "Psychanalyse – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Psychanalyse",
+      "licence": "CC BY-SA",
+      "a_lire": "Concepts"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Médecin neurologue autrichien (1856-1939), fondateur de la psychanalyse",
+      "Idée centrale : une grande partie de notre vie psychique est inconsciente",
+      "Les désirs refoulés se manifestent dans les rêves, les lapsus, les symptômes",
+      "Il décrit l'appareil psychique en trois instances : le ça, le moi, le surmoi",
+      "La cure psychanalytique repose sur la parole (association libre)",
+      "Son influence culturelle est immense, mais sa scientificité est très contestée"
+    ],
+    "notions": [
+      "inconscient",
+      "refoulement",
+      "ça, moi, surmoi",
+      "psychanalyse"
+    ],
+    "pieges": [
+      "Présenter la psychanalyse comme le consensus actuel de la psychologie"
+    ],
+    "pour_aller_plus_loin": [
+      "Son exil à Londres en 1938, fuyant le nazisme"
+    ]
+  }
+}

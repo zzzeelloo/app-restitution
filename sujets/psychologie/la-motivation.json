@@ -1,0 +1,45 @@
+{
+  "id": "la-motivation",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "La motivation",
+  "consigne": "Expliquez ce qu'est la motivation et la différence entre motivation intrinsèque et extrinsèque.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Motivation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Motivation",
+      "licence": "CC BY-SA",
+      "a_lire": "Théories"
+    },
+    {
+      "titre": "Théorie de l'autodétermination – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l'autod%C3%A9termination",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La motivation est ce qui pousse à agir, à persévérer et à fournir un effort",
+      "Motivation intrinsèque : agir pour le plaisir ou l'intérêt de l'activité elle-même",
+      "Motivation extrinsèque : agir pour une récompense ou éviter une punition",
+      "Selon la théorie de l'autodétermination (Deci et Ryan), on est motivé quand on se sent autonome, compétent et relié aux autres",
+      "Une récompense extérieure peut parfois diminuer la motivation intrinsèque",
+      "La dopamine joue un rôle dans l'anticipation de la récompense"
+    ],
+    "notions": [
+      "motivation intrinsèque",
+      "motivation extrinsèque",
+      "autodétermination",
+      "récompense"
+    ],
+    "pieges": [
+      "Penser que plus de récompense donne toujours plus de motivation"
+    ],
+    "pour_aller_plus_loin": [
+      "La pyramide de Maslow"
+    ]
+  }
+}

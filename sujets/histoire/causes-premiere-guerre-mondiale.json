@@ -1,0 +1,45 @@
+{
+  "id": "causes-premiere-guerre-mondiale",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "question",
+  "titre": "Qu'est-ce qui a déclenché la Première Guerre mondiale ?",
+  "consigne": "Expliquez l'événement déclencheur de la Première Guerre mondiale et les causes plus profondes du conflit.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Causes de la Première Guerre mondiale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Causes_de_la_Premi%C3%A8re_Guerre_mondiale",
+      "licence": "CC BY-SA",
+      "a_lire": "Causes profondes et crise de juillet 1914"
+    },
+    {
+      "titre": "Attentat de Sarajevo – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le 28 juin 1914, l'archiduc François-Ferdinand, héritier d'Autriche-Hongrie, est assassiné à Sarajevo par un nationaliste serbe",
+      "L'Autriche-Hongrie déclare la guerre à la Serbie ; le jeu des alliances entraîne les autres puissances en quelques jours",
+      "Deux blocs : la Triple-Entente (France, Royaume-Uni, Russie) et la Triple-Alliance (Allemagne, Autriche-Hongrie, Italie, qui change de camp en 1915)",
+      "Causes profondes : nationalismes, rivalités coloniales et économiques, course aux armements",
+      "Les tensions dans les Balkans en font une poudrière",
+      "Tous pensaient à une guerre courte ; elle dure quatre ans et fait environ 18 millions de morts"
+    ],
+    "notions": [
+      "système d'alliances",
+      "nationalisme",
+      "Balkans",
+      "Triple-Entente"
+    ],
+    "pieges": [
+      "Croire que l'attentat suffit à tout expliquer"
+    ],
+    "pour_aller_plus_loin": [
+      "Le débat historique sur les responsabilités"
+    ]
+  }
+}
