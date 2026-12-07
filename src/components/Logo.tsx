@@ -9,17 +9,23 @@ import Image from "next/image";
 
 const RATIO = 1400 / 533;
 
-export default function Logo({ grand = false }: { grand?: boolean }) {
-  if (grand) {
+/**
+ * `fond` : le grand logo, décoratif, posé derrière le titre de l'accueil
+ * (voir `.logo-fond` dans globals.css). Le texte alternatif est vide : le nom
+ * du site est déjà lu dans l'en-tête, inutile de le répéter aux lecteurs d'écran.
+ */
+export default function Logo({ fond = false }: { fond?: boolean }) {
+  if (fond) {
     return (
       <Image
         src="/logo-culturizz.webp"
-        alt="Culturizz"
+        alt=""
+        aria-hidden
         width={1400}
         height={Math.round(1400 / RATIO)}
         priority
         unoptimized
-        className="h-auto w-full max-w-[620px] animate-tampon"
+        className="logo-fond"
       />
     );
   }
