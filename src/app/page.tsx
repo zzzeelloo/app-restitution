@@ -68,6 +68,12 @@ export default function Accueil() {
       >
         Commencer une session
       </Link>
+      <Link
+        href="/historique"
+        className="-mt-6 self-start text-sm text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-400"
+      >
+        Voir mon historique
+      </Link>
     </main>
   );
 }

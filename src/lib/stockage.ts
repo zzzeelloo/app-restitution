@@ -4,8 +4,8 @@
 
 import type { Session } from "./session";
 
-// v3 : étape 5 (phase tirage, filtres, changement de sujet, sujet null au tirage).
-const CLE = "restitution:session:v3";
+// v4 : étape 6 (heure de début, qui identifie la session dans l'historique).
+const CLE = "restitution:session:v4";
 const PHASES = ["tirage", "lancement", "recherche", "preparation", "restitution", "reecoute", "bilan"];
 const MODES = ["oral", "ecrit"];
 

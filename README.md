@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Restitution: learn by researching, without AI
 
-## Getting Started
+**Live app: https://app-restitution-tau.vercel.app** (the interface is in French)
 
-First, run the development server:
+Draw a topic, spend 30 minutes researching it **without AI**, then explain what you
+learned out loud in 2 or 5 minutes. The browser records you. Afterwards, you listen to
+yourself, compare with a model answer, and grade your explanation on a simple rubric.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+The idea: you remember what you look up and explain yourself far better than what an
+AI hands you.
+
+## How a session works
+
+1. **Draw.** Pick a random topic, optionally filtered by domain (physics, history,
+   economics…) and format (question, concept, how it works, person, event). Redraw as
+   often as you like before the clock starts.
+2. **Research (30 min).** Sources are suggested for each topic, and you are free to
+   look elsewhere, on your honour: no AI. A notepad is available, but notes on paper
+   are recommended. You can switch topic once, during the first 10 minutes.
+3. **Prepare, then explain (2 or 5 min).** Your microphone records the explanation.
+   You have up to 3 attempts. If the microphone is denied or missing, you type your
+   explanation instead.
+4. **Listen back**, then reveal the model answer.
+5. **Self-assess.** Tick the key points you covered (10 points) and grade 5 criteria
+   (10 points): understanding, concepts, structure, examples, clarity.
+6. **History.** The session is saved with its frozen score and your last recording,
+   so you can track your progress.
+
+There is no server and no account. Everything stays in the browser: the current
+session in `localStorage`, and recordings and history in IndexedDB.
+
+## Tech stack
+
+- **Next.js 16** (App Router) with **static export**: the whole site is plain HTML/JS
+  files, deployed on **Vercel**.
+- **React 19**, **TypeScript**, **Tailwind CSS 4**.
+- **Zod** validates the topic files at build time.
+- Browser APIs: `getUserMedia` and `MediaRecorder` for recording, the Web Audio API for
+  the input level meter, and IndexedDB through `idb-keyval` for storage.
+- **Vitest** for unit tests. GitHub Actions runs lint, tests and build on every push
+  and pull request.
+
+## Design notes
+
+- **The screen is a function of the state.** A session is a small, serialisable object
+  (phase, topic, end time of the clock, notes, ticked points…). Everything else (time
+  left, score, the topic's content) is derived from it.
+- **A pure state machine** ([`src/lib/session.ts`](src/lib/session.ts)) is the only way
+  to change a session: `transition(session, event)` returns a new session, or the *same*
+  one if the event makes no sense in the current phase. This handles race conditions for
+  free. For example, when "I'm ready" and "time's up" fire almost together, the second
+  event lands in the next phase and is ignored.
+- **Randomness and time stay outside the machine.** The draw happens in
+  [`tirage.ts`](src/lib/tirage.ts), with an injectable random source, and the chosen id
+  arrives inside the event. Events that need the time carry a timestamp. The machine is
+  deterministic, so it is easy to test.
+- **The clock stores an end time, never a counter.** A timer only says *when* to look
+  at the clock; the end time says *where we are*. A reload or a throttled background tab
+  cannot make the clock drift.
+- **Topics are validated at build time.** The Zod schema in
+  [`src/lib/sujet.ts`](src/lib/sujet.ts) is the single source of truth for the topic
+  format, and the TypeScript type is inferred from it. Any invalid file fails the build
+  with a list of every problem. Zod is not shipped to the browser.
+- **The score is frozen in the history.** A history entry is a snapshot of the topic
+  title, the covered points and the score, so it stays correct even if a topic changes
+  later.
+
+## Project structure
+
+```
+sujets/<domain>/<id>.json   topics (one JSON file each), validated at build time
+src/app/                    pages: home, /session, /historique
+src/components/session/     one component per phase of a session
+src/components/historique/  history page
+src/lib/                    pure logic (state machine, clock, score, draw, history)
+                            and storage (localStorage, IndexedDB), with their tests
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Run it locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Requires Node.js 24.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm ci
+npm run dev       # http://localhost:3000
+npm test          # unit tests (Vitest)
+npm run lint
+npm run build     # static export into out/
+```
 
-## Learn More
+## Adding a topic
 
-To learn more about Next.js, take a look at the following resources:
+Create `sujets/<domain>/<id>.json`. The file name must match `id` and the folder must
+match `domaine`. The format is defined by the schema in
+[`src/lib/sujet.ts`](src/lib/sujet.ts); the existing files are good examples. Then run
+`npm test`: one of the tests validates the whole `sujets/` folder.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [x] Research → explanation → model answer loop, with the state machine and tests
+- [x] Audio recording, listening back, up to 3 attempts
+- [x] Topic catalogue, random draw with filters, topic switch
+- [x] History with frozen scores
+- [ ] Testing with real users, then about 50 topics across 10 domains
+- [ ] V2: AI-assisted feedback on the explanation (the research itself stays AI-free)
