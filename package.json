@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
+    "liens": "node scripts/verifier-liens.mjs",
     "test:watch": "vitest"
   },
   "dependencies": {

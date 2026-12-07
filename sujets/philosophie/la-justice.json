@@ -1,0 +1,44 @@
+{
+  "id": "la-justice",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "La justice",
+  "consigne": "Expliquez les différents sens du mot justice et quelques grandes conceptions de ce qui est juste.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Justice – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Justice",
+      "licence": "CC BY-SA",
+      "a_lire": "Sens philosophiques"
+    },
+    {
+      "titre": "Théorie de la justice – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_justice",
+      "licence": "CC BY-SA",
+      "a_lire": "L'approche de John Rawls"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La justice désigne à la fois une vertu (être juste), un idéal (ce qui est juste) et une institution (les tribunaux)",
+      "Aristote distingue la justice qui donne à chacun la même chose (égalité stricte) et celle qui donne à chacun selon son mérite ou ses besoins (proportion)",
+      "Ce qui est légal n'est pas toujours juste : une loi peut être injuste",
+      "Pour John Rawls, une société juste est celle qu'on choisirait sans savoir quelle place on y occuperait (« voile d'ignorance »)",
+      "Débat entre égalité, mérite et liberté pour répartir les richesses"
+    ],
+    "notions": [
+      "équité",
+      "égalité",
+      "légalité",
+      "voile d'ignorance"
+    ],
+    "pieges": [
+      "Confondre juste et légal"
+    ],
+    "pour_aller_plus_loin": [
+      "Antigone de Sophocle : la loi des dieux contre la loi de la cité"
+    ]
+  }
+}

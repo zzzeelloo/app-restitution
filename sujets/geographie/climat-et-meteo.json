@@ -1,0 +1,45 @@
+{
+  "id": "climat-et-meteo",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "Climat et météo : quelle différence ?",
+  "consigne": "Expliquez la différence entre météo et climat, et pourquoi la confusion pose problème.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Climat – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Climat",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition"
+    },
+    {
+      "titre": "Météorologie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La météo décrit l'état de l'atmosphère à un moment et un lieu donnés (température, pluie, vent) ; elle change d'un jour à l'autre",
+      "Le climat est la moyenne et la variabilité de la météo sur une longue période, en général 30 ans",
+      "On prévoit la météo quelques jours à l'avance ; on étudie le climat sur des décennies",
+      "Les grands types de climat dépendent surtout de la latitude, de la proximité de l'océan et du relief",
+      "Un hiver froid ne contredit pas le réchauffement climatique : c'est la tendance de long terme qui compte",
+      "« Le climat, c'est ce qu'on attend ; la météo, c'est ce qu'on a »"
+    ],
+    "notions": [
+      "météo",
+      "climat",
+      "moyenne",
+      "variabilité"
+    ],
+    "pieges": [
+      "Utiliser une journée froide pour nier le réchauffement climatique"
+    ],
+    "pour_aller_plus_loin": [
+      "La classification des climats de Köppen"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "dissonance-cognitive",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "La dissonance cognitive",
+  "consigne": "Expliquez ce qu'est la dissonance cognitive et comment nous la réduisons.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Dissonance cognitive – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dissonance_cognitive",
+      "licence": "CC BY-SA",
+      "a_lire": "Théorie et expériences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Notion proposée par Leon Festinger en 1957",
+      "C'est l'inconfort ressenti quand nos actes et nos croyances (ou deux croyances) se contredisent",
+      "Pour réduire cet inconfort, on change souvent ses croyances plutôt que ses actes",
+      "Exemple : un fumeur minimise les dangers du tabac",
+      "Expérience de 1959 : des participants payés 1 dollar pour mentir finissent par croire davantage à leur mensonge que ceux payés 20 dollars",
+      "Elle explique pourquoi on justifie après coup nos choix et nos efforts"
+    ],
+    "notions": [
+      "incohérence",
+      "rationalisation",
+      "justification",
+      "croyance"
+    ],
+    "pieges": [
+      "La confondre avec l'hypocrisie consciente"
+    ],
+    "pour_aller_plus_loin": [
+      "Quand la prophétie échoue (Festinger, 1956)"
+    ]
+  }
+}

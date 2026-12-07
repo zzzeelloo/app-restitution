@@ -1,0 +1,46 @@
+{
+  "id": "processeur",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche un processeur",
+  "consigne": "Expliquez ce que fait un processeur et comment il exécute des instructions.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Processeur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Processeur",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctionnement"
+    },
+    {
+      "titre": "Transistor – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Transistor",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle dans les circuits"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le processeur (CPU) est la puce qui exécute les instructions des programmes",
+      "Il répète en boucle un cycle : chercher une instruction en mémoire, la décoder, l'exécuter",
+      "Il est fait de milliards de transistors, de minuscules interrupteurs qui laissent passer ou non le courant (0 ou 1)",
+      "Une horloge cadence le travail : plusieurs milliards de cycles par seconde (gigahertz)",
+      "Les processeurs actuels ont plusieurs cœurs qui travaillent en parallèle",
+      "Il ne sait faire que des opérations très simples (additions, comparaisons, déplacements de données), mais extrêmement vite"
+    ],
+    "notions": [
+      "transistor",
+      "instruction",
+      "fréquence d'horloge",
+      "cœur",
+      "mémoire vive"
+    ],
+    "pieges": [
+      "Croire que la fréquence suffit à mesurer la puissance"
+    ],
+    "pour_aller_plus_loin": [
+      "La loi de Moore et ses limites physiques"
+    ]
+  }
+}

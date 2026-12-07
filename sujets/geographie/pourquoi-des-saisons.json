@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-des-saisons",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "question",
+  "titre": "Pourquoi la Terre a-t-elle des saisons ?",
+  "consigne": "Expliquez la cause des saisons et pourquoi elles sont inversées entre les deux hémisphères.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Saison – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Saison",
+      "licence": "CC BY-SA",
+      "a_lire": "Explication astronomique"
+    },
+    {
+      "titre": "Obliquité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Obliquit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'axe de rotation de la Terre est incliné d'environ 23,4° par rapport à son orbite",
+      "Pendant l'année, un hémisphère, puis l'autre, est davantage tourné vers le Soleil",
+      "Quand c'est le cas, les rayons arrivent plus verticalement et les journées sont plus longues : c'est l'été",
+      "Les saisons sont donc inversées entre l'hémisphère nord et l'hémisphère sud",
+      "Solstices (jour le plus long ou le plus court) et équinoxes (jour et nuit égaux)",
+      "Près de l'équateur, les saisons de température sont peu marquées"
+    ],
+    "notions": [
+      "inclinaison de l'axe",
+      "solstice",
+      "équinoxe",
+      "hémisphère"
+    ],
+    "pieges": [
+      "Croire que les saisons viennent de la distance au Soleil : la Terre en est la plus proche en janvier"
+    ],
+    "pour_aller_plus_loin": [
+      "Les saisons sur Mars et Uranus"
+    ]
+  }
+}

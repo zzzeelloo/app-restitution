@@ -1,0 +1,45 @@
+{
+  "id": "debarquement-normandie",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "Le débarquement en Normandie (1944)",
+  "consigne": "Racontez le débarquement du 6 juin 1944 et expliquez son importance dans la Seconde Guerre mondiale.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Débarquement de Normandie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
+      "licence": "CC BY-SA",
+      "a_lire": "Préparation et déroulement"
+    },
+    {
+      "titre": "Bataille de Normandie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Normandie",
+      "licence": "CC BY-SA",
+      "a_lire": "Conséquences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le 6 juin 1944 (le « Jour J »), les Alliés débarquent sur les côtes normandes : opération Overlord",
+      "Environ 156 000 soldats (Américains, Britanniques, Canadiens, Français libres…) débarquent sur cinq plages",
+      "C'est la plus grande opération amphibie de l'histoire, préparée dans le secret et accompagnée de leurres",
+      "Il ouvre un deuxième front à l'ouest, alors que l'URSS combat l'Allemagne à l'est",
+      "La bataille de Normandie dure jusqu'à fin août ; Paris est libéré le 25 août 1944",
+      "Les pertes sont lourdes, y compris parmi les civils normands"
+    ],
+    "notions": [
+      "Overlord",
+      "Alliés",
+      "second front",
+      "Libération"
+    ],
+    "pieges": [
+      "Oublier le rôle décisif du front de l'Est dans la défaite allemande"
+    ],
+    "pour_aller_plus_loin": [
+      "Le débarquement de Provence (août 1944)"
+    ]
+  }
+}

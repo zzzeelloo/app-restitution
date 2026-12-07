@@ -1,0 +1,46 @@
+{
+  "id": "heredite-mendel",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "L'hérédité (les lois de Mendel)",
+  "consigne": "Expliquez comment Mendel a découvert les règles de transmission des caractères, avec ses pois.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Lois de Mendel – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lois_de_Mendel",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé et expériences"
+    },
+    {
+      "titre": "Gregor Mendel – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Gregor Mendel, moine autrichien, croise des pois dans les années 1860",
+      "Il étudie des caractères simples : couleur, forme des graines…",
+      "Chaque caractère dépend de deux « facteurs » (aujourd'hui : deux versions d'un gène, les allèles), un venant de chaque parent",
+      "Un allèle peut être dominant et masquer l'autre (récessif)",
+      "À la deuxième génération, il observe des proportions régulières, comme 3/4 et 1/4",
+      "Son travail, ignoré de son vivant, est redécouvert en 1900 et fonde la génétique"
+    ],
+    "notions": [
+      "allèle",
+      "dominant",
+      "récessif",
+      "génotype",
+      "phénotype"
+    ],
+    "pieges": [
+      "Croire que tous les caractères suivent ces lois simples (la taille ou la couleur de peau dépendent de nombreux gènes)"
+    ],
+    "pour_aller_plus_loin": [
+      "L'échiquier de Punnett pour prévoir les croisements"
+    ]
+  }
+}

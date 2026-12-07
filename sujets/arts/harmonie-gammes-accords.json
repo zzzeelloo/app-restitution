@@ -1,0 +1,45 @@
+{
+  "id": "harmonie-gammes-accords",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "comment-ca-marche",
+  "titre": "Comment se construit l'harmonie en musique (gammes et accords)",
+  "consigne": "Expliquez ce que sont une gamme et un accord, et comment ils s'organisent.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Gamme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gamme",
+      "licence": "CC BY-SA",
+      "a_lire": "Construction"
+    },
+    {
+      "titre": "Accord (musique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Accord_(musique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Accords majeurs et mineurs"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un son a une hauteur, qui dépend de la fréquence de vibration",
+      "L'octave double la fréquence ; on la divise en 12 demi-tons dans la musique occidentale",
+      "Une gamme est une suite de notes choisies dans l'octave : la gamme majeure suit le motif ton-ton-demi-ton-ton-ton-ton-demi-ton",
+      "Un accord est un ensemble de notes jouées ensemble ; l'accord parfait superpose deux tierces",
+      "Accord majeur (perçu comme lumineux) et accord mineur (souvent perçu comme triste)",
+      "Les enchaînements d'accords (comme I-IV-V) structurent la plupart des chansons"
+    ],
+    "notions": [
+      "gamme majeure",
+      "demi-ton",
+      "accord",
+      "tonalité"
+    ],
+    "pieges": [
+      "Croire que majeur = joyeux et mineur = triste est une loi universelle"
+    ],
+    "pour_aller_plus_loin": [
+      "Le tempérament égal et le Clavier bien tempéré de Bach"
+    ]
+  }
+}

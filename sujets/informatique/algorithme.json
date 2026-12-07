@@ -1,0 +1,39 @@
+{
+  "id": "algorithme",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "L'algorithme",
+  "consigne": "Expliquez ce qu'est un algorithme, avec un exemple de la vie courante, et pourquoi le mot est partout aujourd'hui.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Algorithme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Algorithme",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, histoire et exemples"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un algorithme est une suite finie d'instructions précises pour résoudre un problème ou accomplir une tâche",
+      "Une recette de cuisine ou un itinéraire en sont des exemples quotidiens",
+      "Le mot vient du nom du mathématicien persan Al-Khwârizmî (IXe siècle)",
+      "Un programme est un algorithme écrit dans un langage que l'ordinateur peut exécuter",
+      "On compare les algorithmes selon leur exactitude et leur efficacité (temps, mémoire)",
+      "Les « algorithmes » des réseaux sociaux trient et recommandent des contenus selon des critères choisis par leurs concepteurs"
+    ],
+    "notions": [
+      "instruction",
+      "programme",
+      "efficacité",
+      "Al-Khwârizmî"
+    ],
+    "pieges": [
+      "Croire qu'un algorithme est forcément informatique ou forcément intelligent"
+    ],
+    "pour_aller_plus_loin": [
+      "Les algorithmes de tri, comme le tri rapide"
+    ]
+  }
+}

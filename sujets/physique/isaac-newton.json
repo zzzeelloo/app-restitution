@@ -1,0 +1,45 @@
+{
+  "id": "isaac-newton",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "personnage",
+  "titre": "Isaac Newton",
+  "consigne": "Présentez Isaac Newton et ses principales découvertes en physique et en mathématiques.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Isaac Newton – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Isaac_Newton",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Lois du mouvement de Newton – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton",
+      "licence": "CC BY-SA",
+      "a_lire": "Les trois lois"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Savant anglais (1643-1727)",
+      "Dans les Principia (1687), il énonce les lois du mouvement et la loi universelle de la gravitation",
+      "Il montre que la même loi explique la chute des corps et le mouvement des planètes",
+      "En optique, il montre que la lumière blanche est un mélange de couleurs (prisme)",
+      "Il invente le calcul infinitésimal, en même temps que Leibniz (avec qui il se dispute la paternité)"
+    ],
+    "notions": [
+      "gravitation",
+      "lois du mouvement",
+      "Principia",
+      "optique",
+      "calcul infinitésimal"
+    ],
+    "pieges": [
+      "Prendre l'histoire de la pomme pour un fait établi : c'est une anecdote, sans doute embellie"
+    ],
+    "pour_aller_plus_loin": [
+      "Son activité, moins connue, d'alchimiste et de directeur de la Monnaie royale"
+    ]
+  }
+}

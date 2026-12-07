@@ -1,0 +1,45 @@
+{
+  "id": "complexite-algorithmique",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "La complexité : pourquoi certains programmes sont lents",
+  "consigne": "Expliquez la notion de complexité d'un algorithme avec l'exemple de la recherche d'un mot dans un dictionnaire.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Analyse de la complexité des algorithmes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Recherche dichotomique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Recherche_dichotomique",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La complexité mesure comment le temps (ou la mémoire) d'un algorithme augmente quand la taille des données augmente",
+      "Chercher un mot en lisant le dictionnaire page par page : le temps grandit proportionnellement au nombre de mots",
+      "Ouvrir au milieu puis éliminer une moitié à chaque fois (dichotomie) : quelques dizaines d'étapes suffisent même pour un million de mots",
+      "On l'exprime avec la notation « grand O » : O(n), O(log n), O(n²)…",
+      "Pour de grandes données, un meilleur algorithme compte plus qu'un ordinateur plus rapide",
+      "Certains problèmes semblent n'avoir aucun algorithme rapide connu"
+    ],
+    "notions": [
+      "complexité",
+      "notation grand O",
+      "dichotomie",
+      "algorithme de tri"
+    ],
+    "pieges": [
+      "Croire qu'un algorithme lent s'arrange simplement avec une machine plus puissante"
+    ],
+    "pour_aller_plus_loin": [
+      "Le problème P = NP"
+    ]
+  }
+}

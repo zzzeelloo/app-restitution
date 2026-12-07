@@ -1,0 +1,45 @@
+{
+  "id": "la-conscience",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "La conscience",
+  "consigne": "Expliquez ce qu'on entend par conscience en philosophie et pourquoi elle pose problème.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Conscience – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conscience",
+      "licence": "CC BY-SA",
+      "a_lire": "Sens du mot et approches philosophiques"
+    },
+    {
+      "titre": "Cogito ergo sum – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cogito_ergo_sum",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La conscience est la capacité de se rapporter au monde et à soi-même : savoir que l'on perçoit, pense, agit",
+      "On distingue la conscience immédiate (percevoir) et la conscience réfléchie (se savoir percevant)",
+      "Pour Descartes, c'est la première certitude : « je pense, donc je suis »",
+      "Freud conteste qu'elle soit maîtresse chez elle : une partie de notre vie psychique est inconsciente",
+      "On parle aussi de conscience morale : la capacité de juger le bien et le mal",
+      "Expliquer comment le cerveau produit l'expérience vécue reste un problème ouvert"
+    ],
+    "notions": [
+      "conscience réfléchie",
+      "inconscient",
+      "cogito",
+      "conscience morale"
+    ],
+    "pieges": [
+      "Confondre conscience psychologique et conscience morale"
+    ],
+    "pour_aller_plus_loin": [
+      "Le « problème difficile de la conscience » (David Chalmers)"
+    ]
+  }
+}

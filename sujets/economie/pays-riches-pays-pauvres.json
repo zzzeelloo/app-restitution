@@ -1,0 +1,45 @@
+{
+  "id": "pays-riches-pays-pauvres",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "question",
+  "titre": "Pourquoi certains pays sont-ils riches et d'autres pauvres ?",
+  "consigne": "Présentez les principales explications des écarts de richesse entre les pays.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Développement économique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_%C3%A9conomique",
+      "licence": "CC BY-SA",
+      "a_lire": "Théories du développement"
+    },
+    {
+      "titre": "Pays en développement – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pays_en_d%C3%A9veloppement",
+      "licence": "CC BY-SA",
+      "a_lire": "Critères et classements"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Les écarts de PIB par habitant entre pays sont énormes, et se sont creusés depuis la révolution industrielle",
+      "Facteurs économiques : capital, technologie, niveau d'éducation (capital humain)",
+      "Rôle des institutions : État de droit, faible corruption, droits de propriété respectés",
+      "Héritage historique : colonisation, esclavage, guerres",
+      "Géographie : climat, maladies, accès à la mer, ressources (qui peuvent aussi être une « malédiction »)",
+      "Certains pays ont rattrapé leur retard (Corée du Sud, Chine) : la pauvreté n'est pas une fatalité"
+    ],
+    "notions": [
+      "développement",
+      "institutions",
+      "capital humain",
+      "rattrapage économique"
+    ],
+    "pieges": [
+      "Chercher une explication unique (culture, climat…)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le prix Nobel 2024 d'Acemoglu, Johnson et Robinson sur les institutions"
+    ]
+  }
+}

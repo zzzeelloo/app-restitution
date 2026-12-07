@@ -1,0 +1,45 @@
+{
+  "id": "le-jazz",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "Le jazz",
+  "consigne": "Expliquez ce qu'est le jazz, ses origines et ses caractéristiques.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Jazz – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Jazz",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et styles"
+    },
+    {
+      "titre": "Louis Armstrong – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Louis_Armstrong",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Musique née au début du XXe siècle aux États-Unis, notamment à La Nouvelle-Orléans",
+      "Elle vient de la culture afro-américaine : blues, gospel, ragtime",
+      "Caractéristiques : improvisation, swing (rythme), notes « bleues »",
+      "Grands styles : New Orleans, swing des big bands, bebop, cool, free jazz",
+      "Musiciens : Louis Armstrong, Duke Ellington, Charlie Parker, Miles Davis, Ella Fitzgerald",
+      "Le jazz a influencé presque toute la musique populaire du XXe siècle"
+    ],
+    "notions": [
+      "improvisation",
+      "swing",
+      "blues",
+      "bebop"
+    ],
+    "pieges": [
+      "Oublier ses racines afro-américaines et le contexte de la ségrégation"
+    ],
+    "pour_aller_plus_loin": [
+      "Kind of Blue de Miles Davis (1959)"
+    ]
+  }
+}

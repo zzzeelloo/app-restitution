@@ -1,0 +1,45 @@
+{
+  "id": "dette-publique",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "question",
+  "titre": "La dette publique est-elle un problème ?",
+  "consigne": "Expliquez ce qu'est la dette publique, pourquoi les États s'endettent, et à quelles conditions cela devient un problème.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Dette publique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dette_publique",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, mesure et débats"
+    },
+    {
+      "titre": "Déficit public – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9ficit_public",
+      "licence": "CC BY-SA",
+      "a_lire": "Différence avec la dette"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La dette publique est le total de ce que doivent l'État, les collectivités et la sécurité sociale",
+      "Elle résulte de l'accumulation des déficits (dépenses supérieures aux recettes) année après année",
+      "On la mesure en pourcentage du PIB (plus de 110 % en France au milieu des années 2020)",
+      "S'endetter permet de financer des investissements ou d'amortir une crise",
+      "Elle devient un problème si les intérêts pèsent trop lourd ou si les prêteurs perdent confiance (crise grecque, 2010)",
+      "Le poids de la dette dépend surtout de la croissance et des taux d'intérêt"
+    ],
+    "notions": [
+      "déficit",
+      "taux d'intérêt",
+      "PIB",
+      "soutenabilité"
+    ],
+    "pieges": [
+      "Comparer l'État à un ménage : un État ne meurt pas et peut faire rouler sa dette"
+    ],
+    "pour_aller_plus_loin": [
+      "Les règles européennes de déficit (critères de Maastricht)"
+    ]
+  }
+}

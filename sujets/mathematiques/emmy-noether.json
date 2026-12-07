@@ -1,0 +1,44 @@
+{
+  "id": "emmy-noether",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "personnage",
+  "titre": "Emmy Noether",
+  "consigne": "Présentez Emmy Noether, son parcours et ses grandes contributions.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Emmy Noether – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Emmy_Noether",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Théorème de Noether – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Noether",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicienne allemande (1882-1935)",
+      "Femme dans un milieu universitaire fermé, elle a longtemps enseigné sans titre ni salaire",
+      "Son théorème (1918) relie symétries et lois de conservation en physique : par exemple, la conservation de l'énergie vient de l'invariance des lois dans le temps",
+      "Elle est l'une des fondatrices de l'algèbre moderne (anneaux, idéaux)",
+      "Juive, elle est chassée par les nazis en 1933 et part aux États-Unis",
+      "Einstein la considérait comme un génie mathématique"
+    ],
+    "notions": [
+      "symétrie",
+      "loi de conservation",
+      "algèbre abstraite"
+    ],
+    "pieges": [
+      "La présenter seulement comme physicienne : elle était avant tout algébriste"
+    ],
+    "pour_aller_plus_loin": [
+      "Les « garçons de Noether », ses élèves"
+    ]
+  }
+}

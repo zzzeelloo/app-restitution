@@ -1,0 +1,45 @@
+{
+  "id": "christophe-colomb-1492",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "Le voyage de Christophe Colomb (1492)",
+  "consigne": "Racontez le premier voyage de Christophe Colomb et ses conséquences pour l'Amérique et l'Europe.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Christophe Colomb – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et voyages"
+    },
+    {
+      "titre": "Colonisation européenne des Amériques – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Colonisation_europ%C3%A9enne_des_Am%C3%A9riques",
+      "licence": "CC BY-SA",
+      "a_lire": "Conséquences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Navigateur génois au service des souverains d'Espagne",
+      "Il cherche une route vers l'Asie par l'ouest, en sous-estimant la taille de la Terre",
+      "Parti en août 1492 avec trois navires, il atteint les Bahamas le 12 octobre 1492",
+      "Il croit jusqu'à sa mort être arrivé en Asie (« les Indes ») ; d'où le nom d'« Indiens »",
+      "Son voyage ouvre la colonisation européenne des Amériques",
+      "Conséquences dramatiques pour les populations amérindiennes : conquête, travail forcé, épidémies"
+    ],
+    "notions": [
+      "grandes découvertes",
+      "Nouveau Monde",
+      "colonisation",
+      "échange colombien"
+    ],
+    "pieges": [
+      "Croire qu'on pensait alors que la Terre était plate : sa rotondité était admise"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Vikings en Amérique vers l'an 1000"
+    ]
+  }
+}

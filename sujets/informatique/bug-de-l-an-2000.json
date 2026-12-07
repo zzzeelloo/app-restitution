@@ -1,0 +1,37 @@
+{
+  "id": "bug-de-l-an-2000",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "evenement",
+  "titre": "Le bug de l'an 2000",
+  "consigne": "Racontez ce qu'était le « bug de l'an 2000 », pourquoi il inquiétait et ce qui s'est passé.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Bug de l'an 2000 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bug_de_l'an_2000",
+      "licence": "CC BY-SA",
+      "a_lire": "Origine, préparation et conséquences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Beaucoup de vieux programmes stockaient les années sur deux chiffres (« 99 » pour 1999) pour économiser de la mémoire",
+      "Au passage à 2000, « 00 » risquait d'être compris comme 1900 : erreurs de calcul de dates, d'intérêts, d'âges",
+      "Les entreprises et les États ont dépensé des centaines de milliards de dollars pour corriger les programmes",
+      "Le 1er janvier 2000, il n'y a eu que des incidents mineurs",
+      "Débat : la catastrophe a-t-elle été évitée grâce aux corrections, ou le risque était-il exagéré ?"
+    ],
+    "notions": [
+      "date",
+      "code hérité",
+      "maintenance logicielle"
+    ],
+    "pieges": [
+      "Conclure que le danger était imaginaire : beaucoup de défauts ont été corrigés à temps"
+    ],
+    "pour_aller_plus_loin": [
+      "Le problème de l'an 2038 pour certains systèmes"
+    ]
+  }
+}

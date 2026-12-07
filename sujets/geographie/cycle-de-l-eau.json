@@ -1,0 +1,45 @@
+{
+  "id": "cycle-de-l-eau",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "Le cycle de l'eau",
+  "consigne": "Expliquez le cycle de l'eau et ses grandes étapes.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Cycle de l'eau – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cycle_de_l'eau",
+      "licence": "CC BY-SA",
+      "a_lire": "Étapes"
+    },
+    {
+      "titre": "Évapotranspiration – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89vapotranspiration",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'eau circule en permanence entre les océans, l'atmosphère et les terres",
+      "Évaporation : sous l'effet du soleil, l'eau des océans devient vapeur ; les plantes en rejettent aussi (transpiration)",
+      "Condensation : en altitude, la vapeur refroidit et forme des nuages",
+      "Précipitations : pluie, neige, grêle",
+      "Ruissellement et infiltration : l'eau rejoint les rivières, les nappes souterraines, puis la mer",
+      "Plus de 97 % de l'eau de la Terre est salée ; l'eau douce est surtout dans les glaces et les nappes"
+    ],
+    "notions": [
+      "évaporation",
+      "condensation",
+      "précipitations",
+      "nappe phréatique"
+    ],
+    "pieges": [
+      "Croire que l'eau « disparaît » : sa quantité totale reste à peu près constante"
+    ],
+    "pour_aller_plus_loin": [
+      "Les effets du réchauffement sur le cycle de l'eau"
+    ]
+  }
+}

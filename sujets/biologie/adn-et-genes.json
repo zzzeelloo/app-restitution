@@ -1,0 +1,46 @@
+{
+  "id": "adn-et-genes",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "L'ADN et les gènes",
+  "consigne": "Expliquez ce qu'est l'ADN, ce qu'est un gène et comment l'information génétique se transmet.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Acide désoxyribonucléique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+      "licence": "CC BY-SA",
+      "a_lire": "Structure et fonction"
+    },
+    {
+      "titre": "Gène – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/G%C3%A8ne",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'ADN est une longue molécule en double hélice, présente dans le noyau de presque toutes nos cellules",
+      "L'information y est écrite avec quatre « lettres » (les bases A, T, C, G)",
+      "Un gène est un morceau d'ADN qui sert le plus souvent de recette pour fabriquer une protéine",
+      "L'ADN est rangé en chromosomes : 23 paires chez l'être humain",
+      "On reçoit la moitié de ses chromosomes de chaque parent",
+      "Une mutation est une modification de la séquence d'ADN"
+    ],
+    "notions": [
+      "double hélice",
+      "gène",
+      "chromosome",
+      "protéine",
+      "mutation"
+    ],
+    "pieges": [
+      "Croire qu'un gène = un caractère : la plupart des caractères dépendent de nombreux gènes et de l'environnement"
+    ],
+    "pour_aller_plus_loin": [
+      "Les ciseaux génétiques CRISPR-Cas9"
+    ]
+  }
+}

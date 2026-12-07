@@ -1,0 +1,45 @@
+{
+  "id": "bases-de-donnees",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "Les bases de données",
+  "consigne": "Expliquez ce qu'est une base de données et pourquoi presque toutes les applications en utilisent une.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Base de données – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et types"
+    },
+    {
+      "titre": "Base de données relationnelle – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une base de données est un ensemble organisé d'informations, stocké pour être retrouvé et modifié efficacement",
+      "Le modèle le plus répandu est relationnel : des tables avec lignes et colonnes, reliées entre elles",
+      "On l'interroge avec un langage de requête, le plus connu étant SQL",
+      "Un logiciel spécialisé (SGBD) gère l'accès, la cohérence et la sécurité des données",
+      "Exemples : comptes d'un réseau social, catalogue d'un site marchand, dossiers d'une banque",
+      "Il existe d'autres modèles (« NoSQL ») pour des données très volumineuses ou peu structurées"
+    ],
+    "notions": [
+      "table",
+      "requête",
+      "SQL",
+      "SGBD"
+    ],
+    "pieges": [
+      "Confondre une base de données et un simple tableur"
+    ],
+    "pour_aller_plus_loin": [
+      "Les transactions et le principe ACID"
+    ]
+  }
+}

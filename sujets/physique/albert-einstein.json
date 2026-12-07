@@ -1,0 +1,45 @@
+{
+  "id": "albert-einstein",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "personnage",
+  "titre": "Albert Einstein",
+  "consigne": "Présentez Albert Einstein, ses grandes théories et ce qu'elles ont changé.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Albert Einstein – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Albert_Einstein",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Relativité générale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_g%C3%A9n%C3%A9rale",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Physicien né en Allemagne en 1879, mort aux États-Unis en 1955",
+      "1905, « année miraculeuse » : relativité restreinte, E = mc², explication de l'effet photoélectrique",
+      "1915 : relativité générale, une nouvelle théorie de la gravitation comme courbure de l'espace-temps",
+      "Prix Nobel de physique 1921, pour l'effet photoélectrique (et non pour la relativité)",
+      "Juif et pacifiste, il fuit le nazisme pour les États-Unis en 1933"
+    ],
+    "notions": [
+      "relativité restreinte",
+      "relativité générale",
+      "effet photoélectrique",
+      "E = mc²"
+    ],
+    "pieges": [
+      "Dire qu'il était mauvais élève en maths : c'est une légende",
+      "Croire qu'il a inventé la bombe atomique"
+    ],
+    "pour_aller_plus_loin": [
+      "Sa lettre de 1939 à Roosevelt sur l'arme atomique"
+    ]
+  }
+}

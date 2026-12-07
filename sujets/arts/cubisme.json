@@ -1,0 +1,45 @@
+{
+  "id": "cubisme",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "Le cubisme",
+  "consigne": "Expliquez ce qu'est le cubisme et pourquoi il a révolutionné la peinture.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Cubisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cubisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Phases et artistes"
+    },
+    {
+      "titre": "Les Demoiselles d'Avignon – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d'Avignon",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mouvement né vers 1907-1908, autour de Pablo Picasso et Georges Braque",
+      "Il rompt avec la perspective : un objet est montré sous plusieurs angles à la fois",
+      "Les formes sont décomposées en facettes géométriques",
+      "Les Demoiselles d'Avignon (1907) de Picasso en sont un point de départ",
+      "Cubisme analytique (formes éclatées, couleurs sourdes) puis synthétique (collages, papiers collés)",
+      "Inspiré notamment par Cézanne et par les arts d'Afrique et d'Océanie"
+    ],
+    "notions": [
+      "facettes",
+      "points de vue multiples",
+      "collage",
+      "avant-garde"
+    ],
+    "pieges": [
+      "Penser que le cubisme consiste à peindre des cubes"
+    ],
+    "pour_aller_plus_loin": [
+      "Le collage avec Nature morte à la chaise cannée (1912)"
+    ]
+  }
+}

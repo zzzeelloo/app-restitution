@@ -1,0 +1,45 @@
+{
+  "id": "le-baroque",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "Le baroque",
+  "consigne": "Expliquez ce qu'est le style baroque, dans les arts et en musique.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Baroque – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Baroque",
+      "licence": "CC BY-SA",
+      "a_lire": "Caractéristiques"
+    },
+    {
+      "titre": "Musique baroque – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Musique_baroque",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Style né en Italie vers 1600, qui se diffuse en Europe jusqu'au milieu du XVIIIe siècle",
+      "Il recherche le mouvement, l'émotion, le spectaculaire, les contrastes",
+      "Il est lié à la Contre-Réforme : l'Église catholique veut toucher les fidèles",
+      "Peinture : contrastes forts d'ombre et de lumière (clair-obscur) chez le Caravage, Rubens",
+      "Architecture et sculpture : courbes, décors abondants (Bernin à Rome)",
+      "Musique : Monteverdi, Vivaldi, Bach, Haendel ; naissance de l'opéra"
+    ],
+    "notions": [
+      "mouvement",
+      "clair-obscur",
+      "Contre-Réforme",
+      "opéra"
+    ],
+    "pieges": [
+      "Confondre baroque et classicisme français (Versailles mélange les deux)"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Quatre Saisons de Vivaldi"
+    ]
+  }
+}

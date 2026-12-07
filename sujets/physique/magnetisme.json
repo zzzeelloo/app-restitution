@@ -1,0 +1,45 @@
+{
+  "id": "magnetisme",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "Le magnétisme",
+  "consigne": "Expliquez ce qu'est le magnétisme, d'où viennent les aimants et quel lien il a avec l'électricité.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Magnétisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Magn%C3%A9tisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et histoire"
+    },
+    {
+      "titre": "Électromagnétisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lectromagn%C3%A9tisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un aimant a deux pôles, nord et sud : les pôles opposés s'attirent, les pôles identiques se repoussent",
+      "Un aimant crée autour de lui un champ magnétique, que l'on peut visualiser avec de la limaille de fer ou une boussole",
+      "Un courant électrique crée un champ magnétique (Ørsted, 1820) : électricité et magnétisme sont liés",
+      "Un champ magnétique variable crée un courant (induction, Faraday) : c'est le principe des alternateurs et dynamos",
+      "La Terre se comporte comme un immense aimant, ce qui oriente les boussoles"
+    ],
+    "notions": [
+      "champ magnétique",
+      "pôle",
+      "électroaimant",
+      "induction",
+      "boussole"
+    ],
+    "pieges": [
+      "Croire que le pôle Nord géographique est un pôle nord magnétique : c'est en fait un pôle sud magnétique"
+    ],
+    "pour_aller_plus_loin": [
+      "Le champ magnétique terrestre qui nous protège du vent solaire"
+    ]
+  }
+}

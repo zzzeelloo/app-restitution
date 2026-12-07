@@ -1,0 +1,45 @@
+{
+  "id": "energie-et-conservation",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "L'énergie et sa conservation",
+  "consigne": "Expliquez ce qu'est l'énergie, sous quelles formes elle existe et pourquoi on dit qu'elle se conserve.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Énergie (physique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_(physique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et formes d'énergie"
+    },
+    {
+      "titre": "Conservation de l'énergie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Conservation_de_l'%C3%A9nergie",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'énergie mesure la capacité d'un système à produire un travail, de la chaleur ou un mouvement ; elle s'exprime en joules",
+      "Elle existe sous plusieurs formes : cinétique (mouvement), potentielle (position), thermique, chimique, électrique, nucléaire…",
+      "Elle ne se crée ni ne se perd : elle se transforme d'une forme à une autre (conservation de l'énergie)",
+      "À chaque transformation, une partie devient de la chaleur peu utilisable : c'est le rendement",
+      "« Produire » ou « consommer » de l'énergie veut en réalité dire la convertir"
+    ],
+    "notions": [
+      "joule",
+      "énergie cinétique",
+      "énergie potentielle",
+      "rendement",
+      "puissance"
+    ],
+    "pieges": [
+      "Confondre énergie (en joules ou kWh) et puissance (en watts, l'énergie par seconde)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le lien avec l'entropie : pourquoi l'énergie se « dégrade »"
+    ]
+  }
+}

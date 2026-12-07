@@ -1,0 +1,44 @@
+{
+  "id": "premiers-pas-sur-la-lune",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "evenement",
+  "titre": "Les premiers pas sur la Lune (1969)",
+  "consigne": "Racontez la mission Apollo 11 et expliquez son contexte et sa portée.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Apollo 11 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Apollo_11",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement de la mission"
+    },
+    {
+      "titre": "Course à l'espace – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Course_%C3%A0_l'espace",
+      "licence": "CC BY-SA",
+      "a_lire": "Contexte de la guerre froide"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le 21 juillet 1969 (heure française), Neil Armstrong puis Buzz Aldrin marchent sur la Lune ; Michael Collins reste en orbite",
+      "Mission Apollo 11 de la NASA, lancée par la fusée Saturn V",
+      "Contexte : la course à l'espace entre États-Unis et URSS pendant la guerre froide (Spoutnik 1957, Gagarine 1961)",
+      "Kennedy avait fixé en 1961 l'objectif d'aller sur la Lune avant la fin de la décennie",
+      "Six missions Apollo ont posé douze astronautes sur la Lune jusqu'en 1972"
+    ],
+    "notions": [
+      "NASA",
+      "Apollo",
+      "course à l'espace",
+      "guerre froide"
+    ],
+    "pieges": [
+      "Prendre au sérieux la théorie du « faux alunissage » : les preuves sont nombreuses (échantillons, réflecteurs laser)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le programme Artemis de retour sur la Lune"
+    ]
+  }
+}

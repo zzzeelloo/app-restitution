@@ -1,7 +1,7 @@
 {
   "id": "nucleaire",
-  "famille": "societe",
-  "domaine": "actualite",
+  "famille": "sciences",
+  "domaine": "physique",
   "format": "question",
   "titre": "Quels sont les enjeux du nucléaire ?",
   "consigne": "Expliquez la place du nucléaire dans la production d'électricité, puis ses atouts et ses limites.",

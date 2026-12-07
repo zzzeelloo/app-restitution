@@ -1,0 +1,45 @@
+{
+  "id": "construction-notre-dame",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "evenement",
+  "titre": "La construction de Notre-Dame de Paris",
+  "consigne": "Racontez la construction de Notre-Dame de Paris et ce qu'elle dit de l'architecture gothique.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Cathédrale Notre-Dame de Paris – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+      "licence": "CC BY-SA",
+      "a_lire": "Construction et histoire"
+    },
+    {
+      "titre": "Architecture gothique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Architecture_gothique",
+      "licence": "CC BY-SA",
+      "a_lire": "Caractéristiques"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Construction lancée en 1163 par l'évêque Maurice de Sully, achevée pour l'essentiel vers le milieu du XIVe siècle",
+      "C'est un chef-d'œuvre de l'art gothique : voûtes sur croisée d'ogives, grands vitraux, rosaces",
+      "Les arcs-boutants reportent le poids des voûtes vers l'extérieur et permettent de grands murs percés",
+      "Le chantier mobilise des générations d'artisans",
+      "Au XIXe siècle, Viollet-le-Duc la restaure et ajoute la flèche, après le succès du roman de Victor Hugo",
+      "Incendiée en 2019, elle rouvre en décembre 2024 après une reconstruction"
+    ],
+    "notions": [
+      "gothique",
+      "arc-boutant",
+      "croisée d'ogives",
+      "vitrail"
+    ],
+    "pieges": [
+      "Croire que la flèche détruite en 2019 datait du Moyen Âge"
+    ],
+    "pour_aller_plus_loin": [
+      "Notre-Dame de Paris de Victor Hugo (1831)"
+    ]
+  }
+}

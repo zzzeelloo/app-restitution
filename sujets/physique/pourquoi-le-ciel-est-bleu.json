@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-le-ciel-est-bleu",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "question",
+  "titre": "Pourquoi le ciel est-il bleu ?",
+  "consigne": "Expliquez pourquoi le ciel est bleu le jour et rouge-orangé au coucher du soleil.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Diffusion Rayleigh – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Diffusion_Rayleigh",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et couleur du ciel"
+    },
+    {
+      "titre": "Lumière blanche – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lumi%C3%A8re_blanche",
+      "licence": "CC BY-SA",
+      "a_lire": "La lumière du Soleil, mélange de couleurs"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La lumière du Soleil est blanche : un mélange de toutes les couleurs",
+      "Les molécules de l'air diffusent la lumière dans toutes les directions, beaucoup plus le bleu que le rouge (diffusion Rayleigh)",
+      "Où qu'on regarde, on reçoit donc surtout de la lumière bleue diffusée : le ciel paraît bleu",
+      "Au coucher du soleil, la lumière traverse beaucoup plus d'atmosphère : le bleu est dispersé en route, il reste le rouge et l'orange",
+      "Sans atmosphère, comme sur la Lune, le ciel est noir"
+    ],
+    "notions": [
+      "diffusion Rayleigh",
+      "longueur d'onde",
+      "spectre lumineux",
+      "atmosphère"
+    ],
+    "pieges": [
+      "Dire que le ciel reflète la mer : c'est faux",
+      "Se demander pourquoi pas violet : le Soleil en émet moins et l'œil y est moins sensible"
+    ],
+    "pour_aller_plus_loin": [
+      "Pourquoi les nuages sont blancs"
+    ]
+  }
+}

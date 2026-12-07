@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-dort-on",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "question",
+  "titre": "Pourquoi dort-on ?",
+  "consigne": "Expliquez ce qui se passe pendant le sommeil et ce que l'on sait de son utilité.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Sommeil – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sommeil",
+      "licence": "CC BY-SA",
+      "a_lire": "Cycles et fonctions"
+    },
+    {
+      "titre": "Rythme circadien – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Rythme_circadien",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le sommeil est organisé en cycles d'environ 90 minutes : sommeil léger, profond, et paradoxal (où l'on rêve le plus)",
+      "Il est réglé par une horloge interne d'environ 24 h (rythme circadien), sensible à la lumière, et par la pression de sommeil qui monte pendant l'éveil",
+      "Il sert à récupérer physiquement et à consolider la mémoire et les apprentissages",
+      "Il aide le cerveau à éliminer des déchets produits pendant l'éveil",
+      "Le manque de sommeil diminue l'attention et augmente le risque de nombreuses maladies",
+      "Toutes ses fonctions ne sont pas encore comprises"
+    ],
+    "notions": [
+      "rythme circadien",
+      "sommeil paradoxal",
+      "mélatonine",
+      "consolidation de la mémoire"
+    ],
+    "pieges": [
+      "Croire que le cerveau « s'éteint » la nuit : il est très actif"
+    ],
+    "pour_aller_plus_loin": [
+      "Les écrans le soir et la mélatonine"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ondes-et-son",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "Les ondes et le son",
+  "consigne": "Expliquez ce qu'est une onde, puis comment le son se propage jusqu'à notre oreille.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Onde – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Onde",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Son (physique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Son_(physique)",
+      "licence": "CC BY-SA",
+      "a_lire": "Propagation et vitesse du son"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une onde transporte de l'énergie sans transporter de matière (comme une ola dans un stade)",
+      "Le son est une vibration qui se propage de proche en proche dans un milieu : air, eau, solide",
+      "Il ne se propage pas dans le vide",
+      "Dans l'air, il va à environ 340 m/s ; plus vite dans l'eau et dans les solides",
+      "La fréquence (en hertz) donne la hauteur du son ; l'amplitude donne son intensité",
+      "L'oreille humaine perçoit environ de 20 Hz à 20 000 Hz"
+    ],
+    "notions": [
+      "fréquence",
+      "amplitude",
+      "hertz",
+      "décibel",
+      "propagation"
+    ],
+    "pieges": [
+      "Croire que les explosions font du bruit dans l'espace"
+    ],
+    "pour_aller_plus_loin": [
+      "L'effet Doppler : pourquoi la sirène change de son quand l'ambulance passe"
+    ]
+  }
+}

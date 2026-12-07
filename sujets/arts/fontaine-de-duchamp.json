@@ -1,0 +1,45 @@
+{
+  "id": "fontaine-de-duchamp",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "question",
+  "titre": "Un urinoir peut-il être une œuvre d'art ? (la Fontaine de Duchamp)",
+  "consigne": "Expliquez ce qu'est la Fontaine de Duchamp et pourquoi elle a changé la définition de l'art.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Fontaine (Duchamp) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire de l'œuvre"
+    },
+    {
+      "titre": "Ready-made – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ready-made",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "En 1917, Marcel Duchamp envoie un urinoir signé « R. Mutt » à une exposition new-yorkaise",
+      "L'objet est refusé, alors que l'exposition promettait d'accepter tout le monde",
+      "C'est un « ready-made » : un objet manufacturé choisi par l'artiste, sans être fabriqué par lui",
+      "L'œuvre déplace la question : c'est le choix et le contexte qui font l'art, pas le savoir-faire",
+      "L'original est perdu ; des répliques sont faites dans les années 1960",
+      "Elle est souvent citée comme l'une des œuvres les plus influentes du XXe siècle"
+    ],
+    "notions": [
+      "ready-made",
+      "art conceptuel",
+      "contexte",
+      "Dada"
+    ],
+    "pieges": [
+      "Réduire l'œuvre à une provocation sans idée"
+    ],
+    "pour_aller_plus_loin": [
+      "L'attribution discutée de l'œuvre à Elsa von Freytag-Loringhoven"
+    ]
+  }
+}

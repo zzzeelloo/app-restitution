@@ -1,0 +1,46 @@
+{
+  "id": "guerre-froide",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "notion",
+  "titre": "La guerre froide",
+  "consigne": "Expliquez ce qu'a été la guerre froide, ses grandes étapes et pourquoi on l'appelle « froide ».",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Guerre froide – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Guerre_froide",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et chronologie"
+    },
+    {
+      "titre": "Rideau de fer – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Rideau_de_fer",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Rivalité entre les États-Unis et l'URSS de 1947 à 1991, après leur victoire commune sur l'Allemagne nazie",
+      "Deux modèles s'opposent : démocratie libérale et capitalisme contre régime communiste à parti unique",
+      "« Froide » car les deux superpuissances ne se combattent jamais directement, notamment par peur de l'arme nucléaire",
+      "Elle passe par des crises (Berlin, Cuba en 1962), des guerres indirectes (Corée, Vietnam, Afghanistan) et la course aux armements et à l'espace",
+      "L'Europe est coupée en deux par le « rideau de fer »",
+      "Elle se termine avec la chute du mur de Berlin (1989) et la disparition de l'URSS (1991)"
+    ],
+    "notions": [
+      "bloc de l'Ouest",
+      "bloc de l'Est",
+      "dissuasion nucléaire",
+      "rideau de fer",
+      "OTAN"
+    ],
+    "pieges": [
+      "Croire qu'il n'y a pas eu de morts : les conflits indirects ont été très meurtriers"
+    ],
+    "pour_aller_plus_loin": [
+      "La crise des missiles de Cuba (1962)"
+    ]
+  }
+}

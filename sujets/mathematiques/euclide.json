@@ -1,0 +1,45 @@
+{
+  "id": "euclide",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "personnage",
+  "titre": "Euclide",
+  "consigne": "Présentez Euclide et l'importance de ses Éléments dans l'histoire des mathématiques.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Euclide – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Euclide",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvre"
+    },
+    {
+      "titre": "Éléments d'Euclide – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9ments_d'Euclide",
+      "licence": "CC BY-SA",
+      "a_lire": "Contenu et postérité"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Mathématicien grec ayant vécu à Alexandrie vers 300 av. J.-C. ; on sait très peu de choses de sa vie",
+      "Ses Éléments rassemblent les connaissances mathématiques de son époque en 13 livres",
+      "Méthode : partir de définitions et d'axiomes, et en déduire des théorèmes par démonstration",
+      "Résultats célèbres : infinité des nombres premiers, algorithme d'Euclide (calcul du PGCD)",
+      "Les Éléments ont servi de manuel pendant plus de 2 000 ans",
+      "Le cinquième postulat (des parallèles) a conduit, au XIXe siècle, aux géométries non euclidiennes"
+    ],
+    "notions": [
+      "axiome",
+      "postulat",
+      "géométrie euclidienne",
+      "algorithme d'Euclide"
+    ],
+    "pieges": [
+      "Croire qu'Euclide a tout inventé : il a surtout organisé les savoirs de ses prédécesseurs"
+    ],
+    "pour_aller_plus_loin": [
+      "Les géométries non euclidiennes"
+    ]
+  }
+}

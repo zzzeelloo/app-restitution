@@ -1,0 +1,45 @@
+{
+  "id": "naissance-de-l-euro",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "evenement",
+  "titre": "La naissance de l'euro (1999-2002)",
+  "consigne": "Racontez la création de l'euro et expliquez ses avantages et ses difficultés.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Euro – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Euro",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et fonctionnement"
+    },
+    {
+      "titre": "Zone euro – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Zone_euro",
+      "licence": "CC BY-SA",
+      "a_lire": "Pays membres"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Décidé par le traité de Maastricht (1992)",
+      "Le 1er janvier 1999, l'euro devient la monnaie de 11 pays, d'abord pour les comptes et les marchés",
+      "Les pièces et billets circulent à partir du 1er janvier 2002",
+      "La Banque centrale européenne fixe la politique monétaire de la zone",
+      "Avantages : fin des frais de change, prix comparables, stabilité",
+      "Difficulté : une même politique monétaire pour des économies différentes (révélée par la crise de la dette en 2010)"
+    ],
+    "notions": [
+      "union monétaire",
+      "BCE",
+      "traité de Maastricht",
+      "critères de convergence"
+    ],
+    "pieges": [
+      "Croire que tous les pays de l'Union européenne ont adopté l'euro (le Danemark ou la Suède, par exemple, ne l'ont pas)"
+    ],
+    "pour_aller_plus_loin": [
+      "L'arrivée de la Croatie dans la zone euro en 2023"
+    ]
+  }
+}

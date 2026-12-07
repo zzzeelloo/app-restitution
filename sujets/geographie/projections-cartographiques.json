@@ -1,0 +1,45 @@
+{
+  "id": "projections-cartographiques",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "comment-ca-marche",
+  "titre": "Comment on aplatit la Terre sur une carte (les projections)",
+  "consigne": "Expliquez pourquoi toute carte du monde déforme la réalité et présentez quelques projections.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Projection cartographique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Projection_cartographique",
+      "licence": "CC BY-SA",
+      "a_lire": "Types"
+    },
+    {
+      "titre": "Projection de Mercator – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Projection_de_Mercator",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "On ne peut pas aplatir une sphère sans la déformer : toute carte fait des choix",
+      "Certaines projections conservent les angles, d'autres les surfaces, aucune les deux",
+      "La projection de Mercator (1569) conserve les angles, utile pour la navigation, mais agrandit fortement les régions proches des pôles",
+      "Sur Mercator, le Groenland paraît aussi grand que l'Afrique, qui est en réalité environ 14 fois plus grande",
+      "La projection de Peters conserve les surfaces mais déforme les formes",
+      "Le choix d'une projection et du centre de la carte influence notre vision du monde"
+    ],
+    "notions": [
+      "projection",
+      "Mercator",
+      "déformation",
+      "conservation des surfaces"
+    ],
+    "pieges": [
+      "Croire qu'il existe une carte plane parfaitement exacte"
+    ],
+    "pour_aller_plus_loin": [
+      "Le site The True Size Of pour comparer la taille des pays"
+    ]
+  }
+}

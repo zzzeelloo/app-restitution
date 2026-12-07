@@ -1,0 +1,45 @@
+{
+  "id": "le-cloud",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "Le cloud",
+  "consigne": "Expliquez ce qu'est le « cloud » concrètement, ses avantages et ses inconvénients.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Cloud computing – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cloud_computing",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, modèles et enjeux"
+    },
+    {
+      "titre": "Centre de données – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le cloud désigne l'utilisation, via Internet, de serveurs distants pour stocker des données ou faire tourner des logiciels",
+      "Ces serveurs sont regroupés dans de grands centres de données (datacenters)",
+      "Avantages : accès de partout, pas de matériel à gérer, capacité ajustable selon les besoins",
+      "Inconvénients : dépendance à Internet et au fournisseur, questions de confidentialité et de souveraineté",
+      "Les centres de données consomment beaucoup d'électricité et d'eau (refroidissement)",
+      "Le marché est dominé par quelques grandes entreprises (Amazon, Microsoft, Google)"
+    ],
+    "notions": [
+      "serveur",
+      "centre de données",
+      "stockage en ligne",
+      "souveraineté numérique"
+    ],
+    "pieges": [
+      "Croire que le cloud est immatériel : ce sont des machines bien réelles"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Cloud Act américain et l'accès aux données"
+    ]
+  }
+}

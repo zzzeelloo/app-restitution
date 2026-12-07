@@ -1,0 +1,45 @@
+{
+  "id": "croissance-exponentielle",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "La croissance exponentielle",
+  "consigne": "Expliquez ce qu'est une croissance exponentielle et pourquoi notre intuition la sous-estime.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Croissance exponentielle – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Croissance_exponentielle",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et exemples"
+    },
+    {
+      "titre": "Problème de l'échiquier de Sissa – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_l'%C3%A9chiquier_de_Sissa",
+      "licence": "CC BY-SA",
+      "a_lire": "La légende des grains sur l'échiquier"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une grandeur croît de façon exponentielle quand elle est multipliée par le même facteur à intervalles réguliers (elle double tous les X jours, par exemple)",
+      "Au début, la croissance paraît lente, puis elle explose",
+      "Légende de l'échiquier de Sissa : un grain sur la première case, deux sur la deuxième, quatre sur la troisième… on dépasse de loin toute la production mondiale de blé",
+      "Exemples : épidémie à ses débuts, intérêts composés, population de bactéries",
+      "Notre intuition est linéaire (on ajoute) et sous-estime ce qui se multiplie",
+      "Dans le monde réel, une croissance exponentielle finit par ralentir (ressources limitées)"
+    ],
+    "notions": [
+      "doublement",
+      "croissance linéaire",
+      "intérêts composés",
+      "facteur multiplicatif"
+    ],
+    "pieges": [
+      "Confondre « exponentiel » et simplement « très rapide »"
+    ],
+    "pour_aller_plus_loin": [
+      "La loi de Moore en informatique"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "leonard-de-vinci",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "personnage",
+  "titre": "Léonard de Vinci",
+  "consigne": "Présentez Léonard de Vinci, artiste et savant de la Renaissance.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Léonard de Vinci – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et œuvres"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Artiste et savant italien (1452-1519), figure de la Renaissance",
+      "Peintre de la Joconde et de la Cène",
+      "Il s'intéresse à tout : anatomie, mécanique, optique, hydraulique, botanique",
+      "Ses carnets contiennent des milliers de pages de dessins et de notes, écrites en miroir",
+      "Il imagine des machines volantes, sans les réaliser",
+      "Invité par François Ier, il finit sa vie en France, au Clos Lucé près d'Amboise"
+    ],
+    "notions": [
+      "Renaissance",
+      "sfumato",
+      "carnets",
+      "anatomie"
+    ],
+    "pieges": [
+      "Lui attribuer des inventions qu'il n'a fait qu'esquisser"
+    ],
+    "pour_aller_plus_loin": [
+      "L'Homme de Vitruve"
+    ]
+  }
+}

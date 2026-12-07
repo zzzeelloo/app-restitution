@@ -1,0 +1,45 @@
+{
+  "id": "la-perspective",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "notion",
+  "titre": "La perspective",
+  "consigne": "Expliquez ce qu'est la perspective et comment elle a été inventée à la Renaissance.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Perspective (représentation) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Perspective_(repr%C3%A9sentation)",
+      "licence": "CC BY-SA",
+      "a_lire": "Types de perspective"
+    },
+    {
+      "titre": "Filippo Brunelleschi – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Filippo_Brunelleschi",
+      "licence": "CC BY-SA",
+      "a_lire": "L'expérience de Florence"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La perspective permet de représenter la profondeur sur une surface plane",
+      "Perspective linéaire : les lignes parallèles qui s'éloignent convergent vers un point de fuite, sur la ligne d'horizon",
+      "Elle est mise au point à Florence au début du XVe siècle par Brunelleschi, puis théorisée par Alberti",
+      "Les objets lointains sont représentés plus petits",
+      "Perspective atmosphérique : les lointains deviennent plus flous et plus bleutés (Léonard de Vinci)",
+      "Au Moyen Âge, la taille des personnages dépendait plutôt de leur importance"
+    ],
+    "notions": [
+      "point de fuite",
+      "ligne d'horizon",
+      "profondeur",
+      "Renaissance"
+    ],
+    "pieges": [
+      "Croire que les peintres du Moyen Âge ne savaient pas dessiner : ils suivaient d'autres conventions"
+    ],
+    "pour_aller_plus_loin": [
+      "La perspective dans les jeux vidéo et la 3D"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "keynes",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "personnage",
+  "titre": "John Maynard Keynes",
+  "consigne": "Présentez Keynes et ce que ses idées ont changé dans la façon de lutter contre les crises.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "John Maynard Keynes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et pensée"
+    },
+    {
+      "titre": "Keynésianisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Keyn%C3%A9sianisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Principes"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Économiste britannique (1883-1946)",
+      "Dans sa Théorie générale (1936), écrite après la crise de 1929, il explique que le chômage peut durer si la demande est trop faible",
+      "Le marché ne revient pas toujours seul au plein emploi",
+      "L'État doit alors relancer l'économie par la dépense publique et la baisse des taux",
+      "Ses idées inspirent les politiques économiques d'après-guerre",
+      "Il participe à la conférence de Bretton Woods (1944), qui organise le système monétaire international"
+    ],
+    "notions": [
+      "demande globale",
+      "relance",
+      "plein emploi",
+      "Bretton Woods"
+    ],
+    "pieges": [
+      "Croire qu'il prônait un déficit permanent : il le voulait surtout en période de crise"
+    ],
+    "pour_aller_plus_loin": [
+      "Le retour des politiques keynésiennes après 2008 et pendant la Covid"
+    ]
+  }
+}

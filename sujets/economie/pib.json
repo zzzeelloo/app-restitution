@@ -1,0 +1,40 @@
+{
+  "id": "pib",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "Le PIB",
+  "consigne": "Expliquez ce que mesure le PIB, comment on l'utilise et ce qu'il ne mesure pas.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Produit intérieur brut – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Produit_int%C3%A9rieur_brut",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, calcul et limites"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le produit intérieur brut mesure la valeur de tout ce qui est produit dans un pays en un an",
+      "On le calcule en additionnant les valeurs ajoutées des entreprises et administrations",
+      "Sa variation d'une année sur l'autre est la croissance économique",
+      "Le PIB par habitant sert à comparer le niveau de vie moyen entre pays",
+      "Il ne mesure pas les inégalités, le travail domestique et bénévole, ni les dégâts sur l'environnement",
+      "D'autres indicateurs le complètent : indice de développement humain (IDH), empreinte écologique"
+    ],
+    "notions": [
+      "valeur ajoutée",
+      "croissance",
+      "PIB par habitant",
+      "IDH"
+    ],
+    "pieges": [
+      "Croire que le PIB mesure le bien-être",
+      "Confondre PIB et richesse accumulée (patrimoine)"
+    ],
+    "pour_aller_plus_loin": [
+      "Le rapport Stiglitz-Sen-Fitoussi (2009)"
+    ]
+  }
+}

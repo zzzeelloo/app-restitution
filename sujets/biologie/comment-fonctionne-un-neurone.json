@@ -1,0 +1,45 @@
+{
+  "id": "comment-fonctionne-un-neurone",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment fonctionne un neurone",
+  "consigne": "Expliquez comment un neurone transmet une information et comment les neurones communiquent entre eux.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Neurone – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Neurone",
+      "licence": "CC BY-SA",
+      "a_lire": "Structure"
+    },
+    {
+      "titre": "Synapse – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Synapse",
+      "licence": "CC BY-SA",
+      "a_lire": "Transmission synaptique"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le neurone est la cellule du système nerveux ; le cerveau humain en compte environ 86 milliards",
+      "Il reçoit des signaux par ses dendrites et les transmet par un long prolongement, l'axone",
+      "Le long de l'axone, le message circule sous forme de signal électrique (potentiel d'action)",
+      "Entre deux neurones, la synapse : le signal électrique devient chimique, grâce à des neurotransmetteurs",
+      "Les connexions se renforcent ou s'affaiblissent avec l'usage : c'est la base de l'apprentissage (plasticité)"
+    ],
+    "notions": [
+      "axone",
+      "dendrite",
+      "synapse",
+      "neurotransmetteur",
+      "plasticité cérébrale"
+    ],
+    "pieges": [
+      "Croire qu'on n'utilise que 10 % de son cerveau"
+    ],
+    "pour_aller_plus_loin": [
+      "La myéline et la vitesse de l'influx nerveux"
+    ]
+  }
+}

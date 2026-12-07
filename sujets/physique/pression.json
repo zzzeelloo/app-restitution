@@ -1,0 +1,45 @@
+{
+  "id": "pression",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "La pression",
+  "consigne": "Expliquez ce qu'est la pression et donnez des exemples de la vie quotidienne où elle joue un rôle.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Pression – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pression",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et définition"
+    },
+    {
+      "titre": "Pression atmosphérique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pression_atmosph%C3%A9rique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La pression est une force répartie sur une surface : P = F / S, en pascals",
+      "À force égale, plus la surface est petite, plus la pression est grande (un clou, une aiguille, un talon aiguille)",
+      "L'air exerce une pression : environ 1 013 hPa au niveau de la mer, qui diminue en altitude",
+      "Dans l'eau, la pression augmente avec la profondeur (environ 1 bar de plus tous les 10 m)",
+      "Les différences de pression font bouger les fluides : vent, ventouse, paille"
+    ],
+    "notions": [
+      "force",
+      "surface",
+      "pascal",
+      "pression atmosphérique",
+      "hectopascal"
+    ],
+    "pieges": [
+      "Croire qu'on « aspire » le liquide avec une paille : c'est la pression de l'air qui le pousse"
+    ],
+    "pour_aller_plus_loin": [
+      "Pourquoi l'eau bout à moins de 100 °C en montagne"
+    ]
+  }
+}

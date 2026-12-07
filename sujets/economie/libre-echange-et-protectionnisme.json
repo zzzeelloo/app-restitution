@@ -1,0 +1,46 @@
+{
+  "id": "libre-echange-et-protectionnisme",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "Libre-échange et protectionnisme",
+  "consigne": "Expliquez la différence entre libre-échange et protectionnisme et les arguments de chaque camp.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Libre-échange – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Libre-%C3%A9change",
+      "licence": "CC BY-SA",
+      "a_lire": "Arguments et histoire"
+    },
+    {
+      "titre": "Protectionnisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Protectionnisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Arguments et outils"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le libre-échange vise à supprimer les obstacles aux échanges entre pays",
+      "Argument principal (Ricardo) : chaque pays gagne à se spécialiser dans ce qu'il fait relativement le mieux (avantage comparatif)",
+      "Le protectionnisme protège la production nationale : droits de douane, quotas, normes",
+      "Arguments protectionnistes : protéger des industries naissantes ou stratégiques, l'emploi, réagir à une concurrence jugée déloyale",
+      "Risque : représailles et guerres commerciales, comme dans les années 1930",
+      "L'Organisation mondiale du commerce (OMC) encadre les règles depuis 1995"
+    ],
+    "notions": [
+      "droit de douane",
+      "avantage comparatif",
+      "OMC",
+      "quota",
+      "guerre commerciale"
+    ],
+    "pieges": [
+      "Présenter l'un ou l'autre comme toujours bon : les économistes nuancent selon les situations"
+    ],
+    "pour_aller_plus_loin": [
+      "Les guerres commerciales récentes entre États-Unis et Chine"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "libre-arbitre",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "Le libre arbitre",
+  "consigne": "Expliquez ce qu'est le libre arbitre et les arguments de ceux qui en doutent.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Libre arbitre – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Libre_arbitre",
+      "licence": "CC BY-SA",
+      "a_lire": "Positions philosophiques"
+    },
+    {
+      "titre": "Déterminisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9terminisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le libre arbitre est la capacité de choisir par soi-même, sans y être contraint",
+      "Descartes le considère comme une évidence, que l'on éprouve en soi",
+      "Le déterminisme objecte que tout événement, y compris nos choix, a des causes qui le rendent nécessaire",
+      "Spinoza : les hommes se croient libres parce qu'ils ignorent les causes qui les déterminent",
+      "D'autres pensent que liberté et déterminisme sont compatibles : être libre, c'est agir selon ses propres raisons",
+      "La question est essentielle pour la responsabilité morale et pénale"
+    ],
+    "notions": [
+      "déterminisme",
+      "responsabilité",
+      "volonté",
+      "compatibilisme"
+    ],
+    "pieges": [
+      "Confondre libre arbitre et absence de toute contrainte extérieure"
+    ],
+    "pour_aller_plus_loin": [
+      "Les expériences de Benjamin Libet en neurosciences"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "paradoxe-monty-hall",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "question",
+  "titre": "Le paradoxe de Monty Hall : pourquoi faut-il changer de porte ?",
+  "consigne": "Expliquez le problème de Monty Hall et pourquoi changer de porte double les chances de gagner.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Problème de Monty Hall – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé et solution"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Trois portes : une voiture derrière l'une, une chèvre derrière les deux autres ; le joueur en choisit une",
+      "Le présentateur, qui sait tout, ouvre toujours une autre porte cachant une chèvre, puis propose de changer",
+      "Le premier choix a 1 chance sur 3 d'être le bon ; il reste 2 chances sur 3 que la voiture soit ailleurs",
+      "En ouvrant une porte perdante, le présentateur concentre ces 2/3 sur la porte restante : changer fait gagner 2 fois sur 3",
+      "L'intuition « 50/50 » est fausse parce que le présentateur n'ouvre pas une porte au hasard"
+    ],
+    "notions": [
+      "probabilité conditionnelle",
+      "information",
+      "équiprobabilité"
+    ],
+    "pieges": [
+      "Croire qu'avec deux portes restantes, c'est forcément une chance sur deux"
+    ],
+    "pour_aller_plus_loin": [
+      "La version avec 100 portes, qui rend la solution évidente"
+    ]
+  }
+}

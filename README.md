@@ -101,7 +101,8 @@ npm run build     # static export into out/
 Create `sujets/<domain>/<id>.json`. The file name must match `id` and the folder must
 match `domaine`. The format is defined by the schema in
 [`src/lib/sujet.ts`](src/lib/sujet.ts); the existing files are good examples. Then run
-`npm test`: one of the tests validates the whole `sujets/` folder.
+`npm test`: one of the tests validates the whole `sujets/` folder. `npm run liens` checks
+that every reference link still answers (optionally for one domain: `npm run liens -- arts`).
 
 ## Roadmap
 
@@ -110,5 +111,6 @@ match `domaine`. The format is defined by the schema in
 - [x] Topic catalogue, random draw with filters, topic switch
 - [x] Visual identity (Culturizz) and the topic wheel
 - [x] History with frozen scores
-- [ ] Testing with real users, then about 50 topics across 10 domains
+- [x] Catalogue of 210 topics across 10 domains, with a link checker
+- [ ] Testing with real users
 - [ ] V2: AI-assisted feedback on the explanation (the research itself stays AI-free)

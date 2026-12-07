@@ -1,0 +1,43 @@
+{
+  "id": "grace-hopper",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "personnage",
+  "titre": "Grace Hopper",
+  "consigne": "Présentez Grace Hopper et ses apports à la programmation.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Grace Hopper – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Grace_Hopper",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "COBOL – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/COBOL",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Informaticienne américaine (1906-1992), officière de la marine des États-Unis, devenue contre-amiral",
+      "Elle programme l'un des premiers ordinateurs, le Harvard Mark I, pendant la Seconde Guerre mondiale",
+      "Elle développe l'un des premiers compilateurs, qui traduit un langage proche de l'anglais en instructions machine",
+      "Elle joue un rôle clé dans la création du langage COBOL (1959), longtemps dominant en gestion",
+      "Elle a popularisé l'anecdote du « bug » (le papillon de nuit retrouvé dans un relais en 1947)"
+    ],
+    "notions": [
+      "compilateur",
+      "langage de programmation",
+      "COBOL"
+    ],
+    "pieges": [
+      "Dire qu'elle a inventé le mot « bug »"
+    ],
+    "pour_aller_plus_loin": [
+      "COBOL, toujours utilisé dans les banques"
+    ]
+  }
+}

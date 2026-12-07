@@ -1,0 +1,45 @@
+{
+  "id": "naissance-du-web",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "evenement",
+  "titre": "La naissance du Web (Tim Berners-Lee, 1989)",
+  "consigne": "Racontez la naissance du World Wide Web et expliquez en quoi il se distingue d'Internet.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "World Wide Web – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/World_Wide_Web",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et principe"
+    },
+    {
+      "titre": "Tim Berners-Lee – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "En 1989, au CERN près de Genève, Tim Berners-Lee propose un système pour partager des documents reliés par des liens",
+      "Il invente les trois briques du Web : les adresses (URL), le langage des pages (HTML) et le protocole d'échange (HTTP)",
+      "Le premier site web est mis en ligne en 1991",
+      "En 1993, le CERN place le Web dans le domaine public : n'importe qui peut l'utiliser librement",
+      "Le Web est un service qui fonctionne sur Internet, réseau beaucoup plus ancien (années 1960-1970)"
+    ],
+    "notions": [
+      "hypertexte",
+      "URL",
+      "HTML",
+      "HTTP",
+      "navigateur"
+    ],
+    "pieges": [
+      "Confondre le Web et Internet"
+    ],
+    "pour_aller_plus_loin": [
+      "Le navigateur Mosaic (1993), qui a popularisé le Web"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lumiere-onde-ou-particule",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "question",
+  "titre": "La lumière est-elle une onde ou une particule ?",
+  "consigne": "Expliquez pourquoi les physiciens ont longtemps hésité entre onde et particule pour la lumière, et ce qu'on en pense aujourd'hui.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Dualité onde-corpuscule – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dualit%C3%A9_onde-corpuscule",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et historique"
+    },
+    {
+      "titre": "Effet photoélectrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Effet_photo%C3%A9lectrique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et explication d'Einstein"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Newton voyait la lumière comme des particules ; Huygens puis Young (fentes, 1801) ont montré qu'elle se comporte comme une onde (interférences)",
+      "Au XIXe siècle, Maxwell montre que la lumière est une onde électromagnétique",
+      "L'effet photoélectrique, expliqué par Einstein en 1905, montre que la lumière échange de l'énergie par paquets : les photons",
+      "La physique quantique tranche : la lumière n'est ni l'un ni l'autre, elle montre un aspect ou l'autre selon l'expérience (dualité onde-particule)",
+      "Cette dualité vaut aussi pour la matière, comme les électrons"
+    ],
+    "notions": [
+      "photon",
+      "interférences",
+      "onde électromagnétique",
+      "effet photoélectrique",
+      "physique quantique"
+    ],
+    "pieges": [
+      "Croire que la question a une réponse simple « onde » ou « particule »"
+    ],
+    "pour_aller_plus_loin": [
+      "L'expérience des fentes de Young avec un seul photon à la fois"
+    ]
+  }
+}

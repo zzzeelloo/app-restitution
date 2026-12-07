@@ -1,0 +1,45 @@
+{
+  "id": "metropolisation",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "La métropolisation",
+  "consigne": "Expliquez ce qu'est la métropolisation et pourquoi les grandes villes concentrent tant de pouvoir.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Métropolisation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A9tropolisation",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition"
+    },
+    {
+      "titre": "Ville mondiale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ville_mondiale",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La métropolisation est la concentration des populations, des activités et des pouvoirs dans les plus grandes villes",
+      "Les métropoles concentrent les sièges d'entreprises, la finance, la recherche, les universités, la culture",
+      "Elles sont reliées entre elles par les aéroports, les réseaux et les flux financiers",
+      "Les « villes mondiales » (New York, Londres, Tokyo, Paris) dominent l'économie mondiale",
+      "Elle peut creuser l'écart avec les villes moyennes et les campagnes",
+      "Elle entraîne aussi des problèmes : prix du logement, embouteillages, inégalités"
+    ],
+    "notions": [
+      "métropole",
+      "ville mondiale",
+      "mondialisation",
+      "périurbanisation"
+    ],
+    "pieges": [
+      "Croire que métropole veut seulement dire « très peuplée »"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Grand Paris"
+    ]
+  }
+}

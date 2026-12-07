@@ -1,0 +1,43 @@
+{
+  "id": "le-zero",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Le zéro",
+  "consigne": "Expliquez l'histoire du zéro et pourquoi son invention a été si importante.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Zéro – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ro",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et propriétés"
+    },
+    {
+      "titre": "Numération de position – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_de_position",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le zéro a deux rôles : chiffre qui marque une place vide (dans 205) et nombre à part entière (la quantité nulle)",
+      "Les Babyloniens utilisaient un signe pour une place vide ; les Mayas aussi avaient un zéro",
+      "Les mathématiciens indiens en font un nombre avec ses règles de calcul (Brahmagupta, VIIe siècle)",
+      "Il arrive en Europe par les savants arabes, puis Fibonacci (1202)",
+      "Avec la numération de position, il rend les calculs écrits beaucoup plus simples qu'avec les chiffres romains, qui n'ont pas de zéro"
+    ],
+    "notions": [
+      "numération de position",
+      "chiffres indo-arabes",
+      "nombre nul"
+    ],
+    "pieges": [
+      "Confondre « rien » et « zéro » : le zéro est un nombre avec des propriétés précises"
+    ],
+    "pour_aller_plus_loin": [
+      "Pourquoi on ne peut pas diviser par zéro"
+    ]
+  }
+}

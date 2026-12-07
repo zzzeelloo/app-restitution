@@ -1,0 +1,44 @@
+{
+  "id": "binaire",
+  "famille": "technologie",
+  "domaine": "informatique",
+  "format": "notion",
+  "titre": "Le binaire",
+  "consigne": "Expliquez ce qu'est le système binaire et pourquoi les ordinateurs l'utilisent.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Système binaire – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe et conversion"
+    },
+    {
+      "titre": "Bit – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bit",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le binaire est une façon d'écrire les nombres avec seulement deux chiffres, 0 et 1",
+      "Chaque position vaut une puissance de 2 (1, 2, 4, 8…) : 1011 en binaire vaut 8 + 2 + 1 = 11",
+      "Un bit est un chiffre binaire ; un octet compte 8 bits, soit 256 valeurs possibles",
+      "Les ordinateurs l'utilisent car il est simple et fiable de distinguer deux états électriques (courant ou pas)",
+      "Tout est codé en binaire : nombres, textes (chaque caractère a un code), images, sons"
+    ],
+    "notions": [
+      "bit",
+      "octet",
+      "base 2",
+      "codage"
+    ],
+    "pieges": [
+      "Confondre octet et bit (Mo et Mb)"
+    ],
+    "pour_aller_plus_loin": [
+      "L'hexadécimal, utilisé pour écrire le binaire de façon compacte"
+    ]
+  }
+}

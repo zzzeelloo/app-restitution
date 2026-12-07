@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-des-deserts",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "question",
+  "titre": "Pourquoi y a-t-il des déserts ?",
+  "consigne": "Expliquez les différentes raisons pour lesquelles certaines régions sont des déserts.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Désert – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert",
+      "licence": "CC BY-SA",
+      "a_lire": "Types et causes"
+    },
+    {
+      "titre": "Cellule de Hadley – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cellule_de_Hadley",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un désert est une région qui reçoit très peu de précipitations (moins de 250 mm par an environ)",
+      "Les grands déserts chauds (Sahara, Arabie, Australie) se trouvent vers 30° de latitude, où l'air sec redescend (cellules de Hadley)",
+      "Certains déserts sont éloignés de toute mer : l'air y arrive sec (Gobi)",
+      "D'autres sont abrités derrière des montagnes qui bloquent la pluie (effet de foehn)",
+      "Des courants marins froids le long des côtes créent aussi des déserts (Atacama, Namib)",
+      "Il existe des déserts froids, comme l'Antarctique, le plus grand désert du monde"
+    ],
+    "notions": [
+      "aridité",
+      "cellule de Hadley",
+      "courant froid",
+      "désert froid"
+    ],
+    "pieges": [
+      "Croire qu'un désert est forcément chaud et couvert de sable"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Sahara vert, il y a environ 6 000 ans"
+    ]
+  }
+}

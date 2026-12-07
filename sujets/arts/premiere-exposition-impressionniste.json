@@ -1,0 +1,45 @@
+{
+  "id": "premiere-exposition-impressionniste",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "evenement",
+  "titre": "La première exposition impressionniste (1874)",
+  "consigne": "Racontez la première exposition impressionniste et pourquoi elle a marqué l'histoire de l'art.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Première exposition des peintres impressionnistes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_exposition_des_peintres_impressionnistes",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement"
+    },
+    {
+      "titre": "Salon de Paris – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Salon_de_Paris",
+      "licence": "CC BY-SA",
+      "a_lire": "Le système officiel"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "À l'époque, pour être reconnu, un peintre devait être accepté au Salon officiel, très conservateur",
+      "En avril 1874, un groupe d'artistes refusés organise sa propre exposition à Paris, dans l'ancien atelier du photographe Nadar",
+      "Une trentaine d'artistes exposent, dont Monet, Renoir, Degas, Pissarro, Cézanne et Berthe Morisot",
+      "Le critique Louis Leroy se moque du tableau de Monet « Impression, soleil levant » et parle d'« impressionnistes »",
+      "Le succès est faible, mais le groupe expose huit fois jusqu'en 1886",
+      "C'est un tournant : les artistes s'organisent hors des institutions"
+    ],
+    "notions": [
+      "Salon officiel",
+      "indépendance",
+      "critique",
+      "Nadar"
+    ],
+    "pieges": [
+      "Croire que le mot « impressionniste » a été choisi par les peintres eux-mêmes"
+    ],
+    "pour_aller_plus_loin": [
+      "Le Salon des refusés de 1863"
+    ]
+  }
+}

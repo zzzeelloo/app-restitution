@@ -1,0 +1,45 @@
+{
+  "id": "imprimerie-gutenberg",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "L'invention de l'imprimerie par Gutenberg",
+  "consigne": "Racontez l'invention de l'imprimerie à caractères mobiles et ses conséquences.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Johannes Gutenberg – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et invention"
+    },
+    {
+      "titre": "Imprimerie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Imprimerie",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Vers 1450, à Mayence, Johannes Gutenberg met au point l'imprimerie à caractères métalliques mobiles",
+      "Il combine plusieurs techniques : caractères en métal réutilisables, presse, encre adaptée",
+      "La Bible de Gutenberg (vers 1455) est l'un des premiers grands livres imprimés",
+      "Les livres deviennent beaucoup moins chers et plus nombreux",
+      "L'imprimerie accélère la diffusion des idées : humanisme, Réforme protestante, sciences",
+      "Des caractères mobiles existaient déjà en Chine et en Corée, des siècles plus tôt"
+    ],
+    "notions": [
+      "caractères mobiles",
+      "presse",
+      "livre",
+      "diffusion du savoir"
+    ],
+    "pieges": [
+      "Dire que Gutenberg a inventé l'impression en général"
+    ],
+    "pour_aller_plus_loin": [
+      "Le rôle de l'imprimerie dans la Réforme de Luther"
+    ]
+  }
+}

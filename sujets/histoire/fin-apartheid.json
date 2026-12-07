@@ -1,0 +1,45 @@
+{
+  "id": "fin-apartheid",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "La fin de l'apartheid en Afrique du Sud",
+  "consigne": "Expliquez ce qu'était l'apartheid et comment il a pris fin.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Apartheid – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Apartheid",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et fin"
+    },
+    {
+      "titre": "Nelson Mandela – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'apartheid est un régime de ségrégation raciale officiel en Afrique du Sud, de 1948 au début des années 1990",
+      "La population est classée par « race » ; la majorité noire est privée de droits politiques et séparée (logement, écoles, mariages)",
+      "Le Congrès national africain (ANC) lutte contre le régime ; beaucoup de militants sont emprisonnés",
+      "Pressions internationales (sanctions, boycott) et révoltes intérieures affaiblissent le régime",
+      "En 1990, le président Frederik de Klerk libère Nelson Mandela et légalise l'ANC",
+      "1994 : premières élections multiraciales, Mandela devient président"
+    ],
+    "notions": [
+      "ségrégation",
+      "ANC",
+      "sanctions internationales",
+      "réconciliation"
+    ],
+    "pieges": [
+      "Croire que les inégalités ont disparu avec l'apartheid"
+    ],
+    "pour_aller_plus_loin": [
+      "La Commission vérité et réconciliation"
+    ]
+  }
+}

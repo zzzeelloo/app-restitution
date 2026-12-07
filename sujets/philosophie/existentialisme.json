@@ -1,0 +1,46 @@
+{
+  "id": "existentialisme",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "L'existentialisme",
+  "consigne": "Expliquez l'idée centrale de l'existentialisme et ses conséquences sur la liberté et la responsabilité.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Existentialisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Existentialisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Thèses et auteurs"
+    },
+    {
+      "titre": "L'existentialisme est un humanisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/L'existentialisme_est_un_humanisme",
+      "licence": "CC BY-SA",
+      "a_lire": "La conférence de Sartre"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Courant philosophique du XXe siècle, popularisé en France après 1945 par Jean-Paul Sartre",
+      "Formule clé : « l'existence précède l'essence » : l'homme n'a pas de nature fixée d'avance, il se définit par ses actes",
+      "L'homme est donc radicalement libre, « condamné à être libre »",
+      "Cette liberté entraîne une responsabilité totale, source d'angoisse",
+      "La « mauvaise foi » consiste à se mentir pour fuir sa liberté",
+      "Autres figures : Simone de Beauvoir, et, avant eux, Kierkegaard"
+    ],
+    "notions": [
+      "existence",
+      "essence",
+      "liberté",
+      "responsabilité",
+      "mauvaise foi"
+    ],
+    "pieges": [
+      "Ranger Camus parmi les existentialistes sans nuance : il refusait l'étiquette"
+    ],
+    "pour_aller_plus_loin": [
+      "Huis clos de Sartre : « l'enfer, c'est les autres »"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "la-verite",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "La vérité",
+  "consigne": "Expliquez ce qu'est la vérité, comment on peut la définir et la reconnaître.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Vérité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/V%C3%A9rit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Théories de la vérité"
+    },
+    {
+      "titre": "Post-vérité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Post-v%C3%A9rit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Classiquement, un énoncé est vrai s'il correspond à la réalité (vérité-correspondance)",
+      "Autre critère : la cohérence avec les autres connaissances admises",
+      "Distinguer la vérité (ce qui est) de la croyance ou de l'opinion (ce qu'on tient pour vrai)",
+      "En sciences, on admet des vérités provisoires, qui peuvent être révisées par de nouvelles preuves",
+      "Le scepticisme doute qu'on puisse jamais atteindre une vérité certaine",
+      "L'expression « post-vérité » désigne un débat public où les émotions comptent plus que les faits"
+    ],
+    "notions": [
+      "correspondance",
+      "opinion",
+      "preuve",
+      "scepticisme"
+    ],
+    "pieges": [
+      "Conclure trop vite que « chacun a sa vérité » : on confond alors vérité et opinion"
+    ],
+    "pour_aller_plus_loin": [
+      "L'allégorie de la caverne de Platon"
+    ]
+  }
+}

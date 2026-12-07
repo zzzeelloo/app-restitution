@@ -1,0 +1,45 @@
+{
+  "id": "les-frontieres",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "notion",
+  "titre": "Les frontières",
+  "consigne": "Expliquez ce qu'est une frontière, comment elles se tracent et quels rôles elles jouent.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Frontière – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re",
+      "licence": "CC BY-SA",
+      "a_lire": "Types et fonctions"
+    },
+    {
+      "titre": "Espace Schengen – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Espace_Schengen",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une frontière est une limite qui sépare deux États et marque la fin de leur souveraineté",
+      "Certaines suivent des éléments naturels (fleuves, montagnes), d'autres sont tracées à la règle (Afrique, Moyen-Orient)",
+      "Beaucoup sont le résultat de guerres, de traités ou de la colonisation",
+      "Fonctions : contrôle des personnes et des marchandises, défense, affirmation de l'identité nationale",
+      "Certaines s'ouvrent (espace Schengen), d'autres se ferment par des murs",
+      "Les zones frontalières sont aussi des lieux d'échanges"
+    ],
+    "notions": [
+      "souveraineté",
+      "État",
+      "Schengen",
+      "conférence de Berlin"
+    ],
+    "pieges": [
+      "Croire que les frontières « naturelles » s'imposent d'elles-mêmes : elles résultent toujours d'un choix politique"
+    ],
+    "pour_aller_plus_loin": [
+      "La frontière entre les États-Unis et le Mexique"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "qu-est-ce-que-le-temps",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "question",
+  "titre": "Qu'est-ce que le temps ?",
+  "consigne": "Présentez les grandes manières de penser le temps, en philosophie et en physique.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Temps – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Temps",
+      "licence": "CC BY-SA",
+      "a_lire": "Approches philosophiques et physiques"
+    },
+    {
+      "titre": "Henri Bergson – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Henri_Bergson",
+      "licence": "CC BY-SA",
+      "a_lire": "La durée"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Saint Augustin : « Si personne ne me le demande, je le sais ; si je veux l'expliquer, je ne le sais plus »",
+      "Le passé n'est plus, le futur n'est pas encore : le temps semble n'exister qu'au présent",
+      "Pour Newton, le temps est absolu, le même pour tous",
+      "Pour Einstein, il est relatif : il s'écoule différemment selon la vitesse et la gravité",
+      "Bergson oppose le temps mesuré des horloges à la durée vécue par la conscience",
+      "Pour Kant, le temps est une forme de notre perception, pas une chose dans le monde"
+    ],
+    "notions": [
+      "durée",
+      "présent",
+      "temps absolu",
+      "temps relatif"
+    ],
+    "pieges": [
+      "Confondre le temps et sa mesure (l'horloge)"
+    ],
+    "pour_aller_plus_loin": [
+      "La flèche du temps et l'entropie"
+    ]
+  }
+}

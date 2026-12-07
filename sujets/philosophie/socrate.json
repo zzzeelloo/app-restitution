@@ -1,0 +1,45 @@
+{
+  "id": "socrate",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "personnage",
+  "titre": "Socrate",
+  "consigne": "Présentez Socrate, sa méthode et pourquoi il est considéré comme un père de la philosophie.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Socrate – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Socrate",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et méthode"
+    },
+    {
+      "titre": "Maïeutique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFeutique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe athénien (vers 470-399 av. J.-C.)",
+      "Il n'a rien écrit : on le connaît surtout par les dialogues de son élève Platon",
+      "Sa méthode : interroger ses interlocuteurs pour leur montrer les contradictions de leurs opinions (ironie), puis les aider à trouver la vérité eux-mêmes (maïeutique)",
+      "Formule associée : « Je sais que je ne sais rien »",
+      "« Connais-toi toi-même » : il fait de l'homme et de la morale le cœur de la philosophie",
+      "Accusé d'impiété et de corruption de la jeunesse, il est condamné à boire la ciguë"
+    ],
+    "notions": [
+      "maïeutique",
+      "ironie socratique",
+      "dialogue",
+      "Platon"
+    ],
+    "pieges": [
+      "Lui attribuer avec certitude les idées que Platon lui fait dire"
+    ],
+    "pour_aller_plus_loin": [
+      "L'Apologie de Socrate de Platon"
+    ]
+  }
+}

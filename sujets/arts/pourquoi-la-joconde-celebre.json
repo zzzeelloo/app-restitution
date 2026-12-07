@@ -1,0 +1,45 @@
+{
+  "id": "pourquoi-la-joconde-celebre",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "question",
+  "titre": "Pourquoi la Joconde est-elle si célèbre ?",
+  "consigne": "Expliquez les raisons artistiques et historiques de la célébrité de la Joconde.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "La Joconde – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/La_Joconde",
+      "licence": "CC BY-SA",
+      "a_lire": "Histoire et célébrité"
+    },
+    {
+      "titre": "Sfumato – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sfumato",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Portrait peint par Léonard de Vinci au début du XVIe siècle, probablement Lisa Gherardini",
+      "Qualités artistiques : le sfumato (contours estompés), le sourire ambigu, le paysage en arrière-plan",
+      "Elle entre dans les collections royales françaises puis au Louvre",
+      "Son vol en 1911 par Vincenzo Peruggia fait la une des journaux du monde entier",
+      "Elle est ensuite reprise, parodiée (Duchamp, Warhol) et devient une icône de la culture populaire",
+      "Sa célébrité vient autant de son histoire que de sa peinture"
+    ],
+    "notions": [
+      "sfumato",
+      "portrait",
+      "Renaissance",
+      "icône"
+    ],
+    "pieges": [
+      "Croire qu'elle a toujours été le tableau le plus célèbre du monde"
+    ],
+    "pour_aller_plus_loin": [
+      "L.H.O.O.Q. de Duchamp (1919)"
+    ]
+  }
+}

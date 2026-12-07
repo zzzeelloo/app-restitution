@@ -1,0 +1,45 @@
+{
+  "id": "emmanuel-kant",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "personnage",
+  "titre": "Emmanuel Kant",
+  "consigne": "Présentez Emmanuel Kant et ses grandes questions.",
+  "niveau": 3,
+  "references": [
+    {
+      "titre": "Emmanuel Kant – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Emmanuel_Kant",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et pensée"
+    },
+    {
+      "titre": "Impératif catégorique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Imp%C3%A9ratif_cat%C3%A9gorique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Philosophe allemand (1724-1804), figure majeure des Lumières",
+      "Il résume la philosophie en quatre questions : que puis-je savoir ? que dois-je faire ? que m'est-il permis d'espérer ? qu'est-ce que l'homme ?",
+      "Critique de la raison pure (1781) : on ne connaît les choses que telles qu'elles nous apparaissent, à travers les formes de notre esprit",
+      "En morale, l'impératif catégorique : agir seulement selon une règle qu'on pourrait vouloir voir appliquée par tous",
+      "Traiter l'humanité toujours comme une fin, jamais seulement comme un moyen",
+      "Qu'est-ce que les Lumières ? : « Ose te servir de ton propre entendement »"
+    ],
+    "notions": [
+      "impératif catégorique",
+      "Lumières",
+      "autonomie",
+      "phénomène"
+    ],
+    "pieges": [
+      "Croire que sa morale juge les actions à leurs conséquences : c'est l'intention et la règle qui comptent"
+    ],
+    "pour_aller_plus_loin": [
+      "Son projet de paix perpétuelle"
+    ]
+  }
+}

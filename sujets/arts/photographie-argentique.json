@@ -1,0 +1,45 @@
+{
+  "id": "photographie-argentique",
+  "famille": "culture",
+  "domaine": "arts",
+  "format": "comment-ca-marche",
+  "titre": "Comment marche la photographie argentique",
+  "consigne": "Expliquez comment une photo est obtenue sur pellicule, de la prise de vue au tirage.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Photographie argentique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Photographie_argentique",
+      "licence": "CC BY-SA",
+      "a_lire": "Principe"
+    },
+    {
+      "titre": "Histoire de la photographie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_photographie",
+      "licence": "CC BY-SA",
+      "a_lire": "Débuts"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'appareil laisse entrer la lumière par l'objectif pendant un temps court (vitesse d'obturation)",
+      "La pellicule contient des cristaux de sels d'argent sensibles à la lumière",
+      "La lumière modifie ces cristaux : l'image est d'abord invisible (« image latente »)",
+      "Au développement, un bain chimique transforme les cristaux exposés en argent noir ; on obtient un négatif",
+      "Le tirage consiste à projeter le négatif sur un papier sensible pour obtenir le positif",
+      "Histoire : Niépce (vers 1826), Daguerre (1839), puis la pellicule souple de Kodak"
+    ],
+    "notions": [
+      "sels d'argent",
+      "négatif",
+      "développement",
+      "exposition"
+    ],
+    "pieges": [
+      "Croire que l'image apparaît directement sur la pellicule au moment de la prise"
+    ],
+    "pour_aller_plus_loin": [
+      "Le retour de l'argentique chez les jeunes photographes"
+    ]
+  }
+}

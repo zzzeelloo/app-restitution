@@ -1,0 +1,45 @@
+{
+  "id": "biodiversite",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "notion",
+  "titre": "La biodiversité",
+  "consigne": "Expliquez ce qu'est la biodiversité, pourquoi elle est importante et ce qui la menace.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Biodiversité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Biodiversit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction, niveaux et menaces"
+    },
+    {
+      "titre": "Extinction de l'Holocène – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Extinction_de_l'Holoc%C3%A8ne",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La biodiversité est la diversité du vivant à trois niveaux : gènes, espèces et écosystèmes",
+      "Environ 2 millions d'espèces sont décrites, sans doute beaucoup plus existent",
+      "Elle rend des services essentiels : pollinisation, sols fertiles, eau propre, médicaments",
+      "Principales menaces : destruction des milieux, surexploitation, changement climatique, pollutions, espèces invasives",
+      "Les espèces disparaissent aujourd'hui bien plus vite que le rythme naturel : on parle d'une sixième extinction"
+    ],
+    "notions": [
+      "espèce",
+      "écosystème",
+      "extinction",
+      "pollinisation",
+      "espèce invasive"
+    ],
+    "pieges": [
+      "Réduire la biodiversité aux grands animaux emblématiques"
+    ],
+    "pour_aller_plus_loin": [
+      "Les rapports de l'IPBES, le « GIEC de la biodiversité »"
+    ]
+  }
+}

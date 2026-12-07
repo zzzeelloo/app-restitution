@@ -1,0 +1,45 @@
+{
+  "id": "l-attention",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "L'attention",
+  "consigne": "Expliquez ce qu'est l'attention, ses limites et ce qui la perturbe.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Attention – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Attention",
+      "licence": "CC BY-SA",
+      "a_lire": "Types d'attention"
+    },
+    {
+      "titre": "Cécité d'inattention – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/C%C3%A9cit%C3%A9_d'inattention",
+      "licence": "CC BY-SA",
+      "a_lire": "L'expérience du gorille"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "L'attention est la capacité à sélectionner certaines informations et à en ignorer d'autres",
+      "On distingue attention sélective, attention soutenue (dans la durée) et attention partagée",
+      "Nos ressources attentionnelles sont limitées : le « multitâche » revient surtout à alterner rapidement, avec une perte d'efficacité",
+      "Cécité d'inattention : concentrés sur une tâche, on peut ne pas voir un événement pourtant évident (expérience du gorille, 1999)",
+      "Les notifications et interruptions coûtent du temps pour se reconcentrer",
+      "L'attention se travaille : réduire les distractions, faire des pauses"
+    ],
+    "notions": [
+      "attention sélective",
+      "multitâche",
+      "cécité d'inattention",
+      "concentration"
+    ],
+    "pieges": [
+      "Croire qu'on peut faire deux tâches exigeantes en même temps sans perte"
+    ],
+    "pour_aller_plus_loin": [
+      "L'économie de l'attention"
+    ]
+  }
+}

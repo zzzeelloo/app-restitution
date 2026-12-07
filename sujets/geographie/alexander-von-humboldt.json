@@ -1,0 +1,39 @@
+{
+  "id": "alexander-von-humboldt",
+  "famille": "societe",
+  "domaine": "geographie",
+  "format": "personnage",
+  "titre": "Alexander von Humboldt",
+  "consigne": "Présentez Alexander von Humboldt et son apport à la géographie et à l'écologie.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Alexander von Humboldt – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Alexander_von_Humboldt",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Naturaliste et explorateur prussien (1769-1859)",
+      "De 1799 à 1804, il explore l'Amérique latine avec le botaniste Aimé Bonpland",
+      "Il gravit le Chimborazo et décrit la répartition des plantes selon l'altitude",
+      "Il voit la nature comme un ensemble où tout est lié, ce qui en fait un précurseur de l'écologie",
+      "Il remarque déjà l'impact de la déforestation sur le climat local",
+      "Son œuvre Cosmos tente une description complète du monde physique"
+    ],
+    "notions": [
+      "naturaliste",
+      "exploration",
+      "étagement de la végétation",
+      "écologie"
+    ],
+    "pieges": [
+      "Le présenter comme un simple aventurier"
+    ],
+    "pour_aller_plus_loin": [
+      "Le courant de Humboldt, au large du Pérou"
+    ]
+  }
+}

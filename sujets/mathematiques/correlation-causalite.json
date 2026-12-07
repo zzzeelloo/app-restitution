@@ -1,0 +1,44 @@
+{
+  "id": "correlation-causalite",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "question",
+  "titre": "Pourquoi une corrélation n'est-elle pas une causalité ?",
+  "consigne": "Expliquez ce qu'est une corrélation et pourquoi deux choses liées statistiquement ne sont pas forcément cause et effet.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Corrélation (statistiques) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Corr%C3%A9lation_(statistiques)",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Corrélation n'implique pas causalité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Corr%C3%A9lation_n'implique_pas_causalit%C3%A9",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction et exemples"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Deux grandeurs sont corrélées quand elles varient ensemble (l'une monte quand l'autre monte, par exemple)",
+      "Cela ne prouve pas que l'une cause l'autre",
+      "Un troisième facteur peut causer les deux : les ventes de glaces et les noyades augmentent toutes deux en été",
+      "Le lien peut être inversé, ou n'être qu'une coïncidence sur beaucoup de données",
+      "Pour établir une cause, on utilise des expériences contrôlées, comme l'essai randomisé en médecine"
+    ],
+    "notions": [
+      "corrélation",
+      "causalité",
+      "facteur de confusion",
+      "essai randomisé"
+    ],
+    "pieges": [
+      "Conclure qu'il n'y a jamais de lien de cause : une corrélation peut aussi refléter une vraie causalité"
+    ],
+    "pour_aller_plus_loin": [
+      "Les corrélations absurdes de Tyler Vigen"
+    ]
+  }
+}

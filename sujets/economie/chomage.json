@@ -1,0 +1,39 @@
+{
+  "id": "chomage",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "Le chômage",
+  "consigne": "Expliquez ce qu'est le chômage, comment on le mesure et quelles en sont les principales causes.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Chômage – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ch%C3%B4mage",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition, mesure et types"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un chômeur, au sens du Bureau international du travail, est sans emploi, disponible et en recherche active d'emploi",
+      "Le taux de chômage est la part des chômeurs dans la population active (en emploi ou au chômage)",
+      "Chômage conjoncturel : lié à un ralentissement de l'économie",
+      "Chômage structurel : lié à l'inadéquation entre les compétences recherchées et disponibles, aux évolutions technologiques",
+      "Chômage frictionnel : temps de passage normal entre deux emplois",
+      "Il a des coûts humains (pauvreté, isolement) et économiques"
+    ],
+    "notions": [
+      "population active",
+      "chômage structurel",
+      "chômage conjoncturel",
+      "BIT"
+    ],
+    "pieges": [
+      "Confondre chômeurs et inactifs (étudiants, retraités ne sont pas des chômeurs)"
+    ],
+    "pour_aller_plus_loin": [
+      "La différence entre chiffres de l'Insee et de France Travail"
+    ]
+  }
+}

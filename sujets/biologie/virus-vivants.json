@@ -1,0 +1,46 @@
+{
+  "id": "virus-vivants",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "question",
+  "titre": "Les virus sont-ils vivants ?",
+  "consigne": "Expliquez ce qu'est un virus et pourquoi les biologistes débattent de son statut de vivant.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Virus – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Virus",
+      "licence": "CC BY-SA",
+      "a_lire": "Structure et cycle de réplication"
+    },
+    {
+      "titre": "Vie – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Vie",
+      "licence": "CC BY-SA",
+      "a_lire": "Définitions du vivant"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un virus est formé de matériel génétique (ADN ou ARN) entouré d'une coque de protéines",
+      "Il est bien plus petit qu'une bactérie et n'a pas de cellule",
+      "Il ne peut pas se reproduire seul : il doit entrer dans une cellule et détourner sa machinerie pour se faire copier",
+      "Hors d'une cellule, il n'a aucune activité (pas de métabolisme)",
+      "Mais il possède des gènes, mute et évolue par sélection naturelle",
+      "Selon la définition du vivant qu'on choisit, il est classé à la frontière du vivant"
+    ],
+    "notions": [
+      "capside",
+      "ARN",
+      "réplication",
+      "parasite",
+      "métabolisme"
+    ],
+    "pieges": [
+      "Confondre virus et bactérie, et croire que les antibiotiques agissent sur les virus"
+    ],
+    "pour_aller_plus_loin": [
+      "Les virus géants, comme le Mimivirus"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "impots-et-redistribution",
+  "famille": "societe",
+  "domaine": "economie",
+  "format": "notion",
+  "titre": "Les impôts et la redistribution",
+  "consigne": "Expliquez à quoi servent les impôts, les grands types d'impôts et comment ils réduisent les inégalités.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Impôt – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Imp%C3%B4t",
+      "licence": "CC BY-SA",
+      "a_lire": "Fonctions et types"
+    },
+    {
+      "titre": "Redistribution des revenus – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Redistribution_des_revenus",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Les impôts financent les services publics : école, santé, sécurité, routes",
+      "Impôts directs (sur le revenu, sur les sociétés) et indirects (TVA, payée dans le prix)",
+      "Un impôt progressif prélève une part plus grande sur les revenus élevés (l'impôt sur le revenu)",
+      "La TVA est le premier impôt en recettes en France",
+      "La redistribution passe aussi par les prestations sociales (allocations, aides au logement…)",
+      "Après redistribution, les inégalités de niveau de vie sont nettement plus faibles qu'avant"
+    ],
+    "notions": [
+      "impôt progressif",
+      "TVA",
+      "prestations sociales",
+      "prélèvements obligatoires"
+    ],
+    "pieges": [
+      "Croire que passer dans une tranche supérieure fait baisser son revenu : seule la part au-dessus du seuil est taxée plus"
+    ],
+    "pour_aller_plus_loin": [
+      "Le consentement à l'impôt"
+    ]
+  }
+}

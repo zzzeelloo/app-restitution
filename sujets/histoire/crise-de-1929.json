@@ -1,0 +1,46 @@
+{
+  "id": "crise-de-1929",
+  "famille": "societe",
+  "domaine": "histoire",
+  "format": "evenement",
+  "titre": "La crise de 1929",
+  "consigne": "Racontez le krach boursier de 1929 et expliquez comment il est devenu une crise mondiale.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Krach de 1929 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Krach_de_1929",
+      "licence": "CC BY-SA",
+      "a_lire": "Déroulement"
+    },
+    {
+      "titre": "Grande Dépression – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Grande_D%C3%A9pression",
+      "licence": "CC BY-SA",
+      "a_lire": "Conséquences"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Dans les années 1920, l'économie américaine est en plein essor et la spéculation boursière s'emballe, souvent à crédit",
+      "Le 24 octobre 1929 (« jeudi noir »), la Bourse de New York s'effondre",
+      "Faillites de banques, chute de la production et du commerce, chômage massif (environ 25 % aux États-Unis en 1933)",
+      "La crise se propage au monde par les prêts américains et le protectionnisme",
+      "Roosevelt lance le New Deal à partir de 1933",
+      "En Allemagne, la misère favorise l'arrivée d'Hitler au pouvoir en 1933"
+    ],
+    "notions": [
+      "krach",
+      "spéculation",
+      "Grande Dépression",
+      "New Deal",
+      "protectionnisme"
+    ],
+    "pieges": [
+      "Confondre le krach (un événement boursier) et la Grande Dépression (la crise de plusieurs années)"
+    ],
+    "pour_aller_plus_loin": [
+      "Keynes et la naissance de la macroéconomie"
+    ]
+  }
+}

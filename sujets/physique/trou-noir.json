@@ -1,0 +1,45 @@
+{
+  "id": "trou-noir",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "question",
+  "titre": "Qu'est-ce qu'un trou noir ?",
+  "consigne": "Expliquez ce qu'est un trou noir, comment il se forme et comment on peut l'observer alors qu'il n'émet pas de lumière.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Trou noir – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Trou_noir",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction, formation et observation"
+    },
+    {
+      "titre": "Horizon des événements – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Horizon_des_%C3%A9v%C3%A9nements",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un trou noir est une région où la gravité est si forte que rien, pas même la lumière, ne peut en sortir",
+      "Sa frontière s'appelle l'horizon des événements",
+      "Il se forme notamment quand une étoile très massive s'effondre sur elle-même en fin de vie",
+      "Il existe des trous noirs supermassifs au centre des galaxies, dont la nôtre (Sagittarius A*)",
+      "On le repère par ses effets : matière chauffée qui l'entoure, étoiles en orbite, ondes gravitationnelles",
+      "Première image d'un trou noir en 2019 (galaxie M87, Event Horizon Telescope)"
+    ],
+    "notions": [
+      "horizon des événements",
+      "effondrement gravitationnel",
+      "supermassif",
+      "relativité générale"
+    ],
+    "pieges": [
+      "Croire qu'un trou noir « aspire » tout comme un aspirateur : de loin, il attire comme n'importe quelle masse"
+    ],
+    "pour_aller_plus_loin": [
+      "Le rayonnement de Hawking"
+    ]
+  }
+}

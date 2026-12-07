@@ -1,0 +1,45 @@
+{
+  "id": "le-bonheur",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "notion",
+  "titre": "Le bonheur",
+  "consigne": "Expliquez ce qu'est le bonheur selon quelques grands philosophes et s'il peut être recherché.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Bonheur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bonheur",
+      "licence": "CC BY-SA",
+      "a_lire": "Approches philosophiques"
+    },
+    {
+      "titre": "Épicurisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89picurisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le bonheur est un état de satisfaction durable, différent du plaisir, qui est passager",
+      "Pour Aristote, c'est le but de toute vie humaine, atteint par l'exercice de la vertu",
+      "Épicure : le bonheur est l'absence de trouble ; il faut choisir les plaisirs simples et naturels",
+      "Les stoïciens : être heureux, c'est accepter ce qui ne dépend pas de nous",
+      "Kant : le bonheur est un idéal de l'imagination, trop vague pour guider la morale",
+      "Débat : le bonheur est-il une affaire individuelle ou dépend-il de la société ?"
+    ],
+    "notions": [
+      "plaisir",
+      "vertu",
+      "ataraxie",
+      "eudémonisme"
+    ],
+    "pieges": [
+      "Présenter l'épicurisme comme la recherche de tous les plaisirs : c'est l'inverse"
+    ],
+    "pour_aller_plus_loin": [
+      "La psychologie positive et la mesure du bonheur"
+    ]
+  }
+}

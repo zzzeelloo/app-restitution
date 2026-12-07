@@ -1,0 +1,46 @@
+{
+  "id": "electricite",
+  "famille": "sciences",
+  "domaine": "physique",
+  "format": "notion",
+  "titre": "L'électricité : courant, tension, résistance",
+  "consigne": "Expliquez ce qu'est un courant électrique et le rôle de la tension et de la résistance, avec une image simple.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Courant électrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Courant_%C3%A9lectrique",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    },
+    {
+      "titre": "Loi d'Ohm – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Loi_d'Ohm",
+      "licence": "CC BY-SA",
+      "a_lire": "Énoncé"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Le courant électrique est un déplacement de charges, le plus souvent d'électrons dans un métal",
+      "L'intensité (en ampères) mesure la quantité de charges qui passe par seconde",
+      "La tension (en volts) est ce qui « pousse » les charges, comme une différence de hauteur pour l'eau",
+      "La résistance (en ohms) freine le courant ; loi d'Ohm : U = R × I",
+      "Un circuit doit être fermé pour que le courant circule"
+    ],
+    "notions": [
+      "intensité",
+      "tension",
+      "résistance",
+      "loi d'Ohm",
+      "circuit"
+    ],
+    "pieges": [
+      "Confondre tension et intensité",
+      "Croire que les électrons vont très vite : ils avancent lentement, c'est le signal qui est quasi instantané"
+    ],
+    "pour_aller_plus_loin": [
+      "Courant continu et courant alternatif : la « guerre des courants » Edison–Tesla"
+    ]
+  }
+}

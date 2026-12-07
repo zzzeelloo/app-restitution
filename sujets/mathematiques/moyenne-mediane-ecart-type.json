@@ -1,0 +1,45 @@
+{
+  "id": "moyenne-mediane-ecart-type",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Moyenne, médiane, écart-type",
+  "consigne": "Expliquez la différence entre moyenne et médiane et ce que mesure l'écart-type, avec un exemple concret.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Médiane (statistiques) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A9diane_(statistiques)",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et comparaison avec la moyenne"
+    },
+    {
+      "titre": "Écart type – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89cart_type",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La moyenne : on additionne toutes les valeurs et on divise par leur nombre",
+      "La médiane : la valeur du milieu quand on range les données ; la moitié est au-dessus, la moitié en dessous",
+      "La moyenne est sensible aux valeurs extrêmes, pas la médiane (exemple : les salaires, où quelques très hauts salaires tirent la moyenne vers le haut)",
+      "L'écart-type mesure la dispersion : en moyenne, à quelle distance les valeurs sont-elles de la moyenne",
+      "Deux séries peuvent avoir la même moyenne et des dispersions très différentes"
+    ],
+    "notions": [
+      "moyenne",
+      "médiane",
+      "dispersion",
+      "écart-type",
+      "valeur extrême"
+    ],
+    "pieges": [
+      "Dire « la moitié des gens gagnent plus que le salaire moyen » : c'est la médiane qui dit ça"
+    ],
+    "pour_aller_plus_loin": [
+      "Les quartiles et la boîte à moustaches"
+    ]
+  }
+}

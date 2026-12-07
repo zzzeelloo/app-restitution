@@ -1,0 +1,45 @@
+{
+  "id": "la-memoire",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "notion",
+  "titre": "La mémoire",
+  "consigne": "Expliquez comment fonctionne la mémoire humaine et ses différentes formes.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Mémoire (psychologie) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_(psychologie)",
+      "licence": "CC BY-SA",
+      "a_lire": "Les différents types de mémoire"
+    },
+    {
+      "titre": "Hippocampe (cerveau) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Hippocampe_(cerveau)",
+      "licence": "CC BY-SA",
+      "a_lire": "Rôle dans la mémoire"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "La mémoire permet d'encoder, de stocker et de récupérer des informations",
+      "Mémoire sensorielle (quelques fractions de seconde), mémoire de travail (quelques secondes, environ 7 éléments) et mémoire à long terme",
+      "La mémoire à long terme comprend la mémoire des faits et des souvenirs (déclarative) et celle des savoir-faire (procédurale, comme faire du vélo)",
+      "L'hippocampe joue un rôle clé pour former de nouveaux souvenirs",
+      "Le sommeil aide à consolider les souvenirs",
+      "Un souvenir est reconstruit à chaque rappel : il peut être déformé, voire faux"
+    ],
+    "notions": [
+      "encodage",
+      "mémoire de travail",
+      "mémoire à long terme",
+      "consolidation"
+    ],
+    "pieges": [
+      "Croire que la mémoire enregistre les événements comme une caméra"
+    ],
+    "pour_aller_plus_loin": [
+      "Le cas du patient H.M., privé d'hippocampe"
+    ]
+  }
+}

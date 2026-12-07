@@ -1,0 +1,45 @@
+{
+  "id": "charles-darwin",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "personnage",
+  "titre": "Charles Darwin",
+  "consigne": "Présentez Charles Darwin, son voyage et sa théorie de l'évolution.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Charles Darwin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Charles_Darwin",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "L'Origine des espèces – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/L'Origine_des_esp%C3%A8ces",
+      "licence": "CC BY-SA",
+      "a_lire": "Contenu et réception"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Naturaliste anglais (1809-1882)",
+      "Voyage de cinq ans autour du monde sur le Beagle (1831-1836), dont les îles Galápagos",
+      "Il observe la variation des espèces d'une île à l'autre (pinsons, tortues)",
+      "En 1859, il publie De l'origine des espèces, qui expose la sélection naturelle",
+      "Alfred Russel Wallace était arrivé à la même idée au même moment",
+      "Sa théorie fait scandale, puis devient le fondement de la biologie moderne"
+    ],
+    "notions": [
+      "sélection naturelle",
+      "Galápagos",
+      "évolution",
+      "ancêtre commun"
+    ],
+    "pieges": [
+      "Lui attribuer la formule « la loi du plus fort » : il parle d'adaptation au milieu"
+    ],
+    "pour_aller_plus_loin": [
+      "Darwin ignorait la génétique : la synthèse moderne au XXe siècle"
+    ]
+  }
+}

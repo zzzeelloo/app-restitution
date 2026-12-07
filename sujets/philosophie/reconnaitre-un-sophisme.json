@@ -1,0 +1,47 @@
+{
+  "id": "reconnaitre-un-sophisme",
+  "famille": "idees",
+  "domaine": "philosophie",
+  "format": "comment-ca-marche",
+  "titre": "Comment reconnaître un sophisme",
+  "consigne": "Expliquez ce qu'est un sophisme et présentez quelques exemples courants pour apprendre à les repérer.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Sophisme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sophisme",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et liste"
+    },
+    {
+      "titre": "Argument ad hominem – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Argument_ad_hominem",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Un sophisme est un raisonnement qui paraît valide mais ne l'est pas",
+      "Attaque personnelle (ad hominem) : critiquer la personne plutôt que son argument",
+      "Homme de paille : déformer la position adverse pour la réfuter plus facilement",
+      "Faux dilemme : présenter deux options comme les seules possibles",
+      "Pente glissante : affirmer sans preuve qu'une étape mènera forcément à une catastrophe",
+      "Appel à la popularité : « tout le monde le pense, donc c'est vrai »",
+      "Les repérer permet de mieux débattre et de résister à la manipulation"
+    ],
+    "notions": [
+      "argumentation",
+      "validité",
+      "ad hominem",
+      "homme de paille",
+      "faux dilemme"
+    ],
+    "pieges": [
+      "Croire qu'un argument contenant un sophisme a forcément une conclusion fausse"
+    ],
+    "pour_aller_plus_loin": [
+      "Les Sophistes dans la Grèce antique"
+    ]
+  }
+}

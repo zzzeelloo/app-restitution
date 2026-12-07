@@ -1,0 +1,45 @@
+{
+  "id": "courbe-de-l-oubli",
+  "famille": "societe",
+  "domaine": "psychologie",
+  "format": "comment-ca-marche",
+  "titre": "Comment on apprend et on oublie (la courbe de l'oubli)",
+  "consigne": "Expliquez la courbe de l'oubli et les méthodes qui aident à mieux retenir.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Courbe de l'oubli – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Courbe_de_l'oubli",
+      "licence": "CC BY-SA",
+      "a_lire": "Ebbinghaus"
+    },
+    {
+      "titre": "Répétition espacée – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9p%C3%A9tition_espac%C3%A9e",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Hermann Ebbinghaus (1885) apprend des syllabes sans sens et mesure ce qu'il oublie",
+      "L'oubli est très rapide au début (une grande partie en un jour), puis ralentit",
+      "Chaque révision ralentit l'oubli suivant",
+      "Répétition espacée : réviser à intervalles de plus en plus longs",
+      "Se tester (récupération active) est plus efficace que relire",
+      "Le sommeil et le fait de relier la nouvelle information à ce qu'on sait déjà aident à retenir"
+    ],
+    "notions": [
+      "courbe de l'oubli",
+      "répétition espacée",
+      "récupération active",
+      "consolidation"
+    ],
+    "pieges": [
+      "Croire que relire plusieurs fois de suite suffit"
+    ],
+    "pour_aller_plus_loin": [
+      "Les cartes mémoire (flashcards) et les applications comme Anki"
+    ]
+  }
+}

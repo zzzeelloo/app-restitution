@@ -1,0 +1,44 @@
+{
+  "id": "fractales",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "notion",
+  "titre": "Les fractales",
+  "consigne": "Expliquez ce qu'est une fractale et où l'on en trouve dans la nature.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Fractale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fractale",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition et exemples"
+    },
+    {
+      "titre": "Flocon de Koch – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Flocon_de_Koch",
+      "licence": "CC BY-SA",
+      "a_lire": "Construction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Une fractale est une figure qui se ressemble à toutes les échelles : un morceau agrandi ressemble au tout (autosimilarité)",
+      "On les obtient souvent en répétant indéfiniment la même règle (flocon de Koch, triangle de Sierpiński)",
+      "Le flocon de Koch a un périmètre infini mais une aire finie",
+      "Le terme est proposé par Benoît Mandelbrot en 1975",
+      "On en trouve des approximations dans la nature : chou romanesco, fougères, côtes, éclairs, vaisseaux sanguins"
+    ],
+    "notions": [
+      "autosimilarité",
+      "itération",
+      "dimension fractale",
+      "Mandelbrot"
+    ],
+    "pieges": [
+      "Croire que les objets naturels sont des fractales parfaites : l'autosimilarité s'arrête à une certaine échelle"
+    ],
+    "pour_aller_plus_loin": [
+      "L'ensemble de Mandelbrot"
+    ]
+  }
+}

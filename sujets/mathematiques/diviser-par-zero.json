@@ -1,0 +1,45 @@
+{
+  "id": "diviser-par-zero",
+  "famille": "sciences",
+  "domaine": "mathematiques",
+  "format": "question",
+  "titre": "Pourquoi ne peut-on pas diviser par zéro ?",
+  "consigne": "Expliquez pourquoi la division par zéro n'a pas de sens en mathématiques.",
+  "niveau": 1,
+  "references": [
+    {
+      "titre": "Division par zéro – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Division_par_z%C3%A9ro",
+      "licence": "CC BY-SA",
+      "a_lire": "Explications"
+    },
+    {
+      "titre": "Division – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Division",
+      "licence": "CC BY-SA",
+      "a_lire": "Définition"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Diviser a par b, c'est chercher le nombre qui, multiplié par b, donne a (6 / 2 = 3 car 3 × 2 = 6)",
+      "Pour 5 / 0, il faudrait un nombre qui, multiplié par 0, donne 5 : il n'en existe aucun",
+      "Pour 0 / 0, tous les nombres conviendraient : le résultat n'est pas déterminé",
+      "Diviser par des nombres de plus en plus proches de 0 donne des résultats de plus en plus grands, sans limite",
+      "Accepter la division par zéro permettrait de « démontrer » des absurdités comme 1 = 2"
+    ],
+    "notions": [
+      "division",
+      "multiplication",
+      "indéterminé",
+      "limite",
+      "infini"
+    ],
+    "pieges": [
+      "Dire que 5 / 0 = l'infini : l'infini n'est pas un nombre ordinaire"
+    ],
+    "pour_aller_plus_loin": [
+      "Le traitement de la division par zéro par les ordinateurs"
+    ]
+  }
+}

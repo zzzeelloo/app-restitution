@@ -1,0 +1,45 @@
+{
+  "id": "rosalind-franklin",
+  "famille": "sciences",
+  "domaine": "biologie",
+  "format": "personnage",
+  "titre": "Rosalind Franklin",
+  "consigne": "Présentez Rosalind Franklin et son rôle dans la découverte de la structure de l'ADN.",
+  "niveau": 2,
+  "references": [
+    {
+      "titre": "Rosalind Franklin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Rosalind_Franklin",
+      "licence": "CC BY-SA",
+      "a_lire": "Biographie et travaux"
+    },
+    {
+      "titre": "Photo 51 – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Photo_51",
+      "licence": "CC BY-SA",
+      "a_lire": "Introduction"
+    }
+  ],
+  "corrige": {
+    "points_cles": [
+      "Chimiste britannique (1920-1958), spécialiste de la cristallographie aux rayons X",
+      "En 1952, son équipe obtient la « photo 51 », une image de l'ADN par diffraction des rayons X",
+      "Ces données ont été montrées à Watson et Crick sans son accord ; elles les ont aidés à proposer la double hélice en 1953",
+      "Elle meurt d'un cancer à 37 ans",
+      "Le Nobel 1962 est attribué à Watson, Crick et Wilkins ; il n'est pas décerné à titre posthume",
+      "Elle est devenue un symbole de l'invisibilisation des femmes en science"
+    ],
+    "notions": [
+      "ADN",
+      "double hélice",
+      "diffraction des rayons X",
+      "cristallographie"
+    ],
+    "pieges": [
+      "Dire qu'elle aurait dû recevoir le Nobel de 1962 : elle était morte, et le Nobel n'est pas posthume"
+    ],
+    "pour_aller_plus_loin": [
+      "Ses travaux sur les virus, notamment celui de la mosaïque du tabac"
+    ]
+  }
+}
