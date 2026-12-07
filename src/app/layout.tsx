@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
+import EffetsEncre from "@/components/EffetsEncre";
 import Logo from "@/components/Logo";
 import "./globals.css";
 
@@ -37,9 +38,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${grotesk.variable} ${garamond.variable} ${mono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <EffetsEncre />
         <header className="border-b-2 border-encre">
           <nav className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-3">
-            <Link href="/" aria-label="Culturizz, accueil">
+            <Link href="/" aria-label="Culturizz, accueil" className="transition-transform hover:-rotate-2">
               <Logo />
             </Link>
             <ul className="flex items-center gap-4 font-mono text-xs uppercase tracking-widest sm:gap-6">
@@ -57,7 +59,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </nav>
         </header>
 
-        <div className="flex flex-1 flex-col">{children}</div>
+        <div className="contenu flex flex-1 flex-col">{children}</div>
 
         <footer className="mt-12 border-t border-encre">
           <p className="meta mx-auto w-full max-w-5xl px-4 py-4">

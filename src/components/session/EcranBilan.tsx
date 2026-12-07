@@ -4,6 +4,7 @@ import { useState } from "react";
 import { CRITERES, detailScore, type Note } from "@/lib/score";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import LecteurRestitution from "./LecteurRestitution";
 import type { Envoyer } from "./SessionApp";
 import { Alerte, boutonPrincipal, Ecran, EnTeteSujet, TitreSection } from "./ui";
@@ -24,7 +25,7 @@ type Enregistrement = "pret" | "en-cours" | "erreur";
 function Tampon({ total }: { total: number }) {
   return (
     <p
-      className="flex size-32 shrink-0 -rotate-6 flex-col items-center justify-center rounded-full border-4 border-double border-signal text-signal-fonce"
+      className="flex size-32 shrink-0 -rotate-6 animate-tampon flex-col items-center justify-center rounded-full border-4 border-double border-signal text-signal-fonce"
       aria-label={`Score : ${total} sur 20`}
     >
       <span className="font-mono text-5xl font-semibold leading-none tabular-nums">{total}</span>
@@ -50,7 +51,8 @@ export default function EcranBilan({ sujet, session, envoyer, terminer }: Props)
             {CRITERES.length} notés)
           </p>
         </div>
-        <Tampon total={score.total} />
+        {/* key = score : à chaque changement, le tampon est réimprimé (animation rejouée). */}
+        <Tampon key={score.total} total={score.total} />
       </header>
 
       <div className="grid gap-10 lg:grid-cols-[3fr_2fr]">
@@ -63,10 +65,26 @@ export default function EcranBilan({ sujet, session, envoyer, terminer }: Props)
                   <label className="option items-start gap-3 p-3">
                     <input
                       type="checkbox"
-                      className="mt-1 size-4 shrink-0 accent-signal"
+                      className="sr-only"
                       checked={session.pointsCoches.includes(index)}
                       onChange={() => envoyer({ type: "BASCULER_POINT", index })}
                     />
+                    {/* Case dessinée : la coche rouge se trace quand on coche (globals.css). */}
+                    <svg
+                      viewBox="0 0 20 20"
+                      className="coche mt-0.5 size-5 shrink-0 overflow-visible border-2 border-current"
+                      aria-hidden
+                    >
+                      <path
+                        d="M3 10.5 L8 15.5 L19 1"
+                        pathLength={1}
+                        fill="none"
+                        stroke="var(--color-signal)"
+                        strokeWidth={3.5}
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
                     <span className="font-mono text-sm opacity-70">
                       {String(index + 1).padStart(2, "0")}
                     </span>
@@ -182,7 +200,13 @@ export default function EcranBilan({ sujet, session, envoyer, terminer }: Props)
             }
           }}
         >
-          {enregistrement === "en-cours" ? "Enregistrement…" : "Terminer et enregistrer →"}
+          {enregistrement === "en-cours" ? (
+            "Enregistrement…"
+          ) : (
+            <>
+              Terminer et enregistrer <Fleche />
+            </>
+          )}
         </button>
         {enregistrement === "erreur" && (
           <Alerte>

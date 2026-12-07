@@ -2,6 +2,7 @@
 
 import { MAX_RECOMMENCEMENTS, peutRecommencer, type Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import LecteurRestitution from "./LecteurRestitution";
 import type { Envoyer } from "./SessionApp";
 import { boutonPrincipal, boutonSecondaire, Ecran, EnTeteSujet } from "./ui";
@@ -44,7 +45,7 @@ export default function EcranReecoute({ sujet, session, envoyer }: Props) {
           className={`${boutonPrincipal} px-8 py-4 text-lg`}
           onClick={() => envoyer({ type: "VOIR_CORRIGE" })}
         >
-          Voir le corrigé →
+          Voir le corrigé <Fleche />
         </button>
         {peutRecommencer(session) && (
           <button

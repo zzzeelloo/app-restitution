@@ -49,14 +49,16 @@ export function NotesEnLecture({ notes }: { notes: string }) {
 }
 
 const SEUIL_ALERTE_MS = 60_000;
+const SEUIL_URGENCE_MS = 10_000;
 
 export function Chrono({ restantMs, libelle }: { restantMs: number; libelle: string }) {
   const alerte = restantMs <= SEUIL_ALERTE_MS;
+  const urgence = restantMs <= SEUIL_URGENCE_MS;
   return (
     <div
       className={`flex shrink-0 flex-col items-end border-2 px-3 py-1 transition-colors ${
         alerte ? "border-signal bg-signal text-encre" : "border-encre"
-      }`}
+      } ${urgence ? "animate-tremble" : ""}`}
       role="timer"
       aria-label={libelle}
     >

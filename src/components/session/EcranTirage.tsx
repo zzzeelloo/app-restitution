@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { useMemo, useRef, useState, type CSSProperties } from "react";
 import { couleurDomaine } from "@/lib/couleurs";
+import { genererEclats, type Eclat } from "@/lib/eclats";
 import { libelleDomaine } from "@/lib/libelles";
-import { numeroDossier, rotationCible, TOURS_PAR_LANCER } from "@/lib/roue";
+import { numeroDossier, toursPourVitesse, TOURS_PAR_LANCER } from "@/lib/roue";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import {
@@ -14,7 +15,9 @@ import {
   tirerSujet,
   type Filtres,
 } from "@/lib/tirage";
-import Roue, { DUREE_LANCER_MS } from "./Roue";
+import Fleche from "../Fleche";
+import Souligne from "../Souligne";
+import Roue, { type Lancer } from "./Roue";
 import type { Envoyer } from "./SessionApp";
 import { BadgesSujet, boutonPrincipal, boutonSecondaire, Ecran } from "./ui";
 
@@ -30,6 +33,32 @@ function mouvementReduit(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
+/** Les éclats de papier lancés à l'arrivée, au-dessus de l'aiguille. */
+function Eclats({ eclats }: { eclats: readonly Eclat[] }) {
+  return (
+    <div className="pointer-events-none absolute left-1/2 top-[2%] z-10" aria-hidden>
+      {eclats.map((e, i) => (
+        <span
+          key={i}
+          className="eclat"
+          style={
+            {
+              "--dx": `${e.dx}px`,
+              "--monte": `${e.monte}px`,
+              "--tombe": `${e.tombe}px`,
+              "--r": `${e.rotation}deg`,
+              "--delai": `${e.delai}ms`,
+              width: e.largeur,
+              height: e.hauteur,
+              backgroundColor: e.couleur,
+            } as CSSProperties
+          }
+        />
+      ))}
+    </div>
+  );
+}
+
 export default function EcranTirage({ catalogue, session, sujet, envoyer }: Props) {
   const { filtres } = session;
   const parts = filtrerSujets(catalogue, filtres);
@@ -37,15 +66,12 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
   // Le catalogue est trié par id : la place d'un sujet donne son numéro de dossier.
   const numeros = useMemo(() => new Map(catalogue.map((s, i) => [s.id, i + 1])), [catalogue]);
 
-  // La rotation est un détail d'affichage : elle reste dans l'écran, pas dans la
-  // session. Au chargement, la roue montre directement le sujet déjà tiré.
-  const [rotation, setRotation] = useState(() => {
-    const indice = parts.findIndex((s) => s.id === session.sujetId);
-    return indice < 0 ? 0 : rotationCible(0, indice, parts.length, 0);
-  });
+  // L'animation est un détail d'affichage : elle reste dans l'écran, pas dans la session.
+  const [lancerEnCours, setLancer] = useState<Lancer | null>(null);
   const [enRotation, setEnRotation] = useState(false);
-  const minuteur = useRef<ReturnType<typeof setTimeout>>(undefined);
-  useEffect(() => () => clearTimeout(minuteur.current), []);
+  const [eclats, setEclats] = useState<{ numero: number; liste: Eclat[] } | null>(null);
+  /** Le sujet tiré, envoyé à la machine à états seulement à l'arrêt de la roue. */
+  const tireEnAttente = useRef<Sujet | null>(null);
 
   // Peut-on tirer quelque chose de différent du sujet affiché ?
   const autrePossible = tirerSujet(catalogue, filtres, session.sujetId) !== null;
@@ -54,38 +80,49 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
     envoyer({ type: "FILTRER", filtres: nouveaux });
   }
 
-  function lancer() {
+  /** `vitesse` : celle du geste si on a lancé la roue à la main, sinon null (bouton). */
+  function lancer(vitesse: number | null = null) {
+    if (enRotation) return;
     // Le hasard est ici, dans l'écran ; la machine à états reçoit le résultat.
     const tire = tirerSujet(catalogue, filtres, session.sujetId);
     if (!tire) return;
-    const indice = parts.findIndex((s) => s.id === tire.id);
-
-    if (mouvementReduit()) {
-      setRotation(rotationCible(rotation, indice, parts.length, 0));
-      envoyer({ type: "TIRER", sujetId: tire.id });
-      return;
-    }
-    // Pas toujours pile au milieu de la part : la roue paraît plus naturelle.
-    const decalage = (Math.random() - 0.5) * 0.7;
-    setRotation(rotationCible(rotation, indice, parts.length, TOURS_PAR_LANCER, decalage));
+    tireEnAttente.current = tire;
+    setEclats(null);
     setEnRotation(true);
-    // Le résultat n'est annoncé (et sauvegardé) qu'à l'arrêt de la roue.
-    minuteur.current = setTimeout(() => {
-      setEnRotation(false);
-      envoyer({ type: "TIRER", sujetId: tire.id });
-    }, DUREE_LANCER_MS);
+    setLancer((precedent) => ({
+      numero: (precedent?.numero ?? 0) + 1,
+      indice: parts.findIndex((s) => s.id === tire.id),
+      nombre: parts.length,
+      tours: vitesse === null ? TOURS_PAR_LANCER : toursPourVitesse(vitesse),
+      // Pas toujours pile au milieu de la part : la roue paraît plus naturelle.
+      decalage: (Math.random() - 0.5) * 0.7,
+      vitesse,
+    }));
+  }
+
+  function arrivee() {
+    const tire = tireEnAttente.current;
+    tireEnAttente.current = null;
+    setEnRotation(false);
+    if (!tire) return;
+    envoyer({ type: "TIRER", sujetId: tire.id });
+    if (!mouvementReduit()) {
+      const { fond } = couleurDomaine(tire.domaine);
+      const couleurs = [fond, fond, "#20201E", "#F8F6F0", "#E64B35", "#B8B5AC"];
+      setEclats((e) => ({ numero: (e?.numero ?? 0) + 1, liste: genererEclats(26, couleurs) }));
+    }
   }
 
   const tous = filtres.domaines.length === 0;
   const puce =
-    "flex items-center gap-2 border border-encre px-3 py-1.5 font-mono text-xs uppercase tracking-wider transition-transform hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-40";
+    "puce flex items-center gap-2 border border-encre px-3 py-1.5 font-mono text-xs uppercase tracking-wider transition-transform hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-40";
 
   return (
     <Ecran large>
       <header className="flex flex-col gap-3">
         <p className="surtitre">01 — Tirage</p>
         <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
-          Faites tourner la <span className="annotation">roue</span>.
+          Faites tourner la <Souligne>roue</Souligne>.
         </h1>
         <p className="max-w-xl font-serif text-xl italic leading-snug text-encre/80">
           Choisissez les domaines qui vous tentent : la roue ne contiendra que leurs sujets.
@@ -94,13 +131,19 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
       </header>
 
       <div className="grid items-start gap-10 lg:grid-cols-2">
-        <Roue
-          sujets={parts}
-          numeros={numeros}
-          rotation={rotation}
-          enRotation={enRotation}
-          sujetId={session.sujetId}
-        />
+        <div className="relative">
+          <Roue
+            sujets={parts}
+            numeros={numeros}
+            sujetId={session.sujetId}
+            enRotation={enRotation}
+            lancer={lancerEnCours}
+            peutLancer={autrePossible}
+            demanderLancer={lancer}
+            arrivee={arrivee}
+          />
+          {eclats && <Eclats key={eclats.numero} eclats={eclats.liste} />}
+        </div>
 
         <div className="flex flex-col gap-6">
           <fieldset className="flex flex-col gap-3" disabled={enRotation}>
@@ -163,12 +206,12 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
                   className={boutonPrincipal}
                   onClick={() => envoyer({ type: "CHOISIR_SUJET" })}
                 >
-                  Choisir ce sujet →
+                  Choisir ce sujet <Fleche />
                 </button>
                 <button
                   type="button"
                   className={boutonSecondaire}
-                  onClick={lancer}
+                  onClick={() => lancer()}
                   disabled={!autrePossible}
                 >
                   Relancer la roue
@@ -182,7 +225,7 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
             <button
               type="button"
               className={`${boutonPrincipal} self-start px-8 py-4 text-lg`}
-              onClick={lancer}
+              onClick={() => lancer()}
               disabled={enRotation || parts.length === 0}
             >
               {enRotation ? "La roue tourne…" : "Lancer la roue"}

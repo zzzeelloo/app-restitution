@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { MAX_RECOMMENCEMENTS, type Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import { Alerte, boutonPrincipal, Ecran, EnTeteSujet, NotesEnLecture } from "./ui";
 
 type Props = {
@@ -51,7 +52,7 @@ export default function EcranPreparation({ sujet, session, alerteMicro, commence
         onClick={onCommencer}
         disabled={enCours}
       >
-        Je commence →
+        Je commence <Fleche />
       </button>
     </Ecran>
   );

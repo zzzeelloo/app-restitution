@@ -22,6 +22,44 @@
 
   --animate-entree: entree 0.35s ease-out both;
   --animate-tampon: tampon 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  --animate-monte: monte 0.7s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
+  --animate-tremble: tremble 0.5s ease-in-out infinite;
+
+  /* Un mot qui sort de sous la ligne, comme un titre de une qu'on dévoile. */
+  @keyframes monte {
+    from {
+      transform: translateY(105%);
+    }
+    to {
+      transform: none;
+    }
+  }
+
+  @keyframes pop {
+    0% {
+      transform: scale(1);
+    }
+    40% {
+      transform: scale(1.12) rotate(-2deg);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes tremble {
+    0%,
+    100% {
+      transform: none;
+    }
+    25% {
+      transform: rotate(-1.5deg);
+    }
+    75% {
+      transform: rotate(1.5deg);
+    }
+  }
 
   @keyframes entree {
     from {
@@ -55,6 +93,15 @@ html {
 body {
   font-family: var(--font-sans);
   position: relative;
+}
+
+/* Conteneur des pages (layout.tsx). Un carré qui tourne déborde en diagonale, et
+   les éclats volent sur les côtés : on coupe ce qui dépasse, sans barre de
+   défilement. `clip` (et non `hidden`) ne crée pas de zone de défilement, donc
+   `position: sticky` marche encore. (Sur <body>, la règle serait transmise à
+   la fenêtre, où `clip` ne fait rien.) */
+.contenu {
+  overflow-x: clip;
 }
 
 /* Grain de papier : un bruit très léger posé sur toute la page. */
@@ -172,15 +219,6 @@ body::before {
     box-shadow: inset 0 0 0 1px var(--color-electrique);
   }
 
-  /* Annotation : un trait rouge tracé à la main sous un mot. */
-  .annotation {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 40 3, 90 11, 140 5 S 190 6, 198 4' fill='none' stroke='%23E64B35' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: 0 100%;
-    background-size: 100% 0.35em;
-    padding-bottom: 0.08em;
-  }
-
   /* Option cochable (durée, notes de la grille) : l'état coché est encré. */
   .option {
     display: flex;
@@ -199,6 +237,135 @@ body::before {
   .option:has(:focus-visible) {
     outline: 3px solid var(--color-electrique);
     outline-offset: 2px;
+  }
+}
+
+/* ─── Micro-interactions ─────────────────────────────────────────────────── */
+
+/* Tache d'encre au clic sur un bouton : elle part de l'endroit cliqué
+   (--x, --y posés par EffetsEncre.tsx) et s'étale. */
+.btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn.tache::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: var(--x);
+  top: var(--y);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.3;
+  transform: translate(-50%, -50%) scale(0);
+  animation: tache 0.55s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes tache {
+  to {
+    transform: translate(-50%, -50%) scale(40);
+    opacity: 0;
+  }
+}
+/* La flèche des boutons glisse vers la droite au survol. */
+.fleche {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.btn:not(:disabled):hover .fleche,
+a:hover > .fleche {
+  transform: translateX(5px);
+}
+
+/* Trait de surligneur rouge qui se trace tout seul (Souligne.tsx). */
+.trace {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: trace 0.8s cubic-bezier(0.6, 0, 0.3, 1) var(--delai, 0.3s) forwards;
+}
+@keyframes trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Fiche de papier : au survol, elle se soulève et pivote un peu, comme épinglée. */
+.papier-survol {
+  transition:
+    transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1),
+    box-shadow 0.25s;
+}
+.papier-survol:hover {
+  transform: translateY(-4px) rotate(-0.8deg);
+  box-shadow: 5px 6px 0 var(--color-encre);
+}
+.papier-survol:nth-child(even):hover {
+  transform: translateY(-4px) rotate(0.8deg);
+}
+
+/* Étiquette de domaine : petit rebond quand on la coche. */
+.puce[aria-pressed="true"] {
+  animation: var(--animate-pop);
+}
+
+/* Roue : la part survolée s'avance ; à l'arrêt, la part tirée sort de la roue. */
+.roue-part {
+  transition:
+    transform 0.3s cubic-bezier(0.3, 1.5, 0.5, 1),
+    opacity 0.4s;
+}
+.roue:not([data-occupee]) .roue-part:hover {
+  transform: translate(var(--dx), var(--dy));
+}
+.roue .roue-part-choisie {
+  transform: translate(calc(var(--dx) * 2), calc(var(--dy) * 2));
+}
+.roue .roue-part-eteinte {
+  opacity: 0.35;
+}
+
+/* Éclats de papier lancés à l'arrivée de la roue. */
+.eclat {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 1px solid var(--color-encre);
+  animation: eclat 1.4s cubic-bezier(0.2, 0.6, 0.35, 1) var(--delai) both;
+}
+@keyframes eclat {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3);
+    opacity: 1;
+  }
+  35% {
+    transform: translate(calc(-50% + var(--dx) * 0.6), var(--monte)) rotate(calc(var(--r) * 0.4));
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--dx)), var(--tombe)) rotate(var(--r));
+    opacity: 0;
+  }
+}
+
+/* Case à cocher dessinée à la main : la coche se trace quand on coche. */
+.coche path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.35s cubic-bezier(0.6, 0, 0.3, 1);
+}
+:has(> input:checked) > .coche path {
+  stroke-dashoffset: 0;
+}
+
+/* Apparition au défilement, là où le navigateur sait le faire (sinon : visible tout de suite). */
+@supports (animation-timeline: view()) {
+  .apparait {
+    animation: entree linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
   }
 }
 

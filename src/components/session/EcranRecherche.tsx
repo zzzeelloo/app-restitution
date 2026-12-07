@@ -1,6 +1,7 @@
 import { formaterDuree } from "@/lib/chrono";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import type { Envoyer } from "./SessionApp";
 import {
   BadgesSujet,
@@ -39,7 +40,7 @@ export default function EcranRecherche({ sujet, session, restantMs, envoyer, cha
           <BadgesSujet sujet={sujet} />
           <ol className="flex flex-col gap-3">
             {sujet.references.map((reference, i) => (
-              <li key={reference.url} className="carte flex gap-4">
+              <li key={reference.url} className="carte papier-survol flex gap-4">
                 <span className="font-mono text-sm font-semibold text-signal-fonce">
                   {String(i + 1).padStart(2, "0")}
                 </span>
@@ -79,7 +80,7 @@ export default function EcranRecherche({ sujet, session, restantMs, envoyer, cha
           className={`${boutonPrincipal} px-8 py-4 text-lg`}
           onClick={() => envoyer({ type: "PRET" })}
         >
-          Je suis prêt →
+          Je suis prêt <Fleche />
         </button>
         {changement && (
           <button type="button" className={boutonSecondaire} onClick={changement.changer}>

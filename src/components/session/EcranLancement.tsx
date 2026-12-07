@@ -5,6 +5,7 @@ import { effacerAudios } from "@/lib/audio";
 import { couperMicro, demanderMicro, type StatutMicro } from "@/lib/micro";
 import type { DureeRestitution, Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import Fleche from "../Fleche";
 import Jauge from "./Jauge";
 import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
 import {
@@ -72,7 +73,7 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         </legend>
         <div className="mt-3 grid grid-cols-2 gap-3">
           {DUREES.map((duree) => (
-            <label key={duree} className="option flex-col items-start gap-1 p-4">
+            <label key={duree} className="option papier-survol flex-col items-start gap-1 p-4">
               <input
                 type="radio"
                 name="duree"
@@ -153,8 +154,9 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         disabled={statut === "inconnu"}
       >
         {statut === "inconnu" || statut === "autorise"
-          ? "Démarrer les 30 minutes →"
-          : "Démarrer (restitution à l'écrit) →"}
+          ? "Démarrer les 30 minutes"
+          : "Démarrer (restitution à l'écrit)"}{" "}
+        <Fleche />
       </button>
     </Ecran>
   );

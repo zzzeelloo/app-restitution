@@ -5,6 +5,8 @@ import { useEffect, useState } from "react";
 import { resumer, type EntreeHistorique } from "@/lib/historique";
 import { effacerHistorique, listerHistorique } from "@/lib/stockage-historique";
 import { Alerte, boutonPrincipal, boutonSecondaire, Ecran } from "../session/ui";
+import Fleche from "../Fleche";
+import Souligne from "../Souligne";
 import CarteSession from "./CarteSession";
 
 type Etat =
@@ -52,7 +54,7 @@ export default function HistoriqueApp() {
       <header className="flex flex-col gap-3">
         <p className="surtitre">Archives personnelles</p>
         <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
-          Vos <span className="annotation">sessions</span>.
+          Vos <Souligne>sessions</Souligne>.
         </h1>
         <p className="font-serif text-xl italic text-encre/80">
           Tout reste sur cet appareil, dans ce navigateur.
@@ -90,7 +92,7 @@ function Contenu({
           apparaîtra ici avec son score.
         </p>
         <Link href="/session" className={`${boutonPrincipal} self-start`}>
-          Lancer la roue →
+          Lancer la roue <Fleche />
         </Link>
       </div>
     );
@@ -106,7 +108,7 @@ function Contenu({
       </section>
 
       <Link href="/session" className={`${boutonPrincipal} self-start`}>
-        Nouvelle session →
+        Nouvelle session <Fleche />
       </Link>
 
       <ul className="flex flex-col gap-3">
