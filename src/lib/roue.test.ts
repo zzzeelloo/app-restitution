@@ -3,6 +3,8 @@ import {
   angleAuTemps,
   cheminPart,
   dureePlan,
+  groupesDomaines,
+  modeEtiquettes,
   pasRessort,
   planLancer,
   ressortAuRepos,
@@ -117,5 +119,25 @@ describe("pasRessort", () => {
     expect(etat.angle).toBeLessThan(0);
     for (let i = 0; i < 120; i++) etat = pasRessort(etat, 1 / 60);
     expect(ressortAuRepos(etat)).toBe(true);
+  });
+});
+
+describe("modeEtiquettes et groupesDomaines", () => {
+  it("titres, puis numéros, puis domaines quand la roue se remplit", () => {
+    expect(modeEtiquettes(12)).toBe("titres");
+    expect(modeEtiquettes(24)).toBe("titres");
+    expect(modeEtiquettes(40)).toBe("numeros");
+    expect(modeEtiquettes(210)).toBe("domaines");
+  });
+
+  it("regroupe les parts consécutives d'un même domaine", () => {
+    const parts = ["arts", "arts", "biologie", "economie", "economie", "economie"].map(
+      (domaine) => ({ domaine }),
+    );
+    expect(groupesDomaines(parts)).toEqual([
+      { domaine: "arts", debut: 0, nombre: 2 },
+      { domaine: "biologie", debut: 2, nombre: 1 },
+      { domaine: "economie", debut: 3, nombre: 3 },
+    ]);
   });
 });

@@ -49,6 +49,8 @@ export class MoteurRoue {
     private readonly rotor: HTMLElement,
     private readonly aiguille: HTMLElement,
     angle: number,
+    /** Appelé quand une autre part passe sous l'aiguille (pour l'afficher en direct). */
+    private readonly surPart: (indice: number) => void = () => {},
   ) {
     this.angle = angle;
     this.appliquer();
@@ -65,12 +67,14 @@ export class MoteurRoue {
   changerNombre(nombre: number): void {
     this.nombre = Math.max(1, nombre);
     this.part = partSousLePointeur(this.angle, this.nombre);
+    this.surPart(this.part);
   }
 
   /** Place la roue sans animation (mouvement réduit). */
   placer(angle: number): void {
     this.angle = angle;
     this.part = partSousLePointeur(angle, this.nombre);
+    this.surPart(this.part);
     this.appliquer();
   }
 
@@ -157,6 +161,7 @@ export class MoteurRoue {
     if (part !== this.part && this.nombre > 1) {
       impulsion = -Math.sign(this.angle - avant) * PICHENETTE;
       this.part = part;
+      this.surPart(part);
     }
     this.ressort = pasRessort(this.ressort, dt, impulsion);
     this.appliquer();

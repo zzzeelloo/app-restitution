@@ -7,8 +7,33 @@
 // La roue tourne d'un angle `rotation` (sens horaire). Le point de la roue qui
 // se trouve sous le pointeur est donc à l'angle -rotation (modulo 360).
 
-/** Au-delà, les titres ne tiennent plus : on écrit le numéro du dossier. */
-export const SEUIL_TITRES = 16;
+/** Jusqu'à ce nombre de parts, le titre de chaque sujet tient dans sa part. */
+export const SEUIL_TITRES = 24;
+/** Au-delà, même les numéros se chevauchent : on écrit le nom des domaines. */
+export const SEUIL_NUMEROS = 48;
+
+export type Etiquettes = "titres" | "numeros" | "domaines";
+
+/** Ce qu'on écrit sur la roue, selon le nombre de parts. */
+export function modeEtiquettes(nombre: number): Etiquettes {
+  if (nombre <= SEUIL_TITRES) return "titres";
+  if (nombre <= SEUIL_NUMEROS) return "numeros";
+  return "domaines";
+}
+
+/** Un domaine occupe une suite de parts consécutives (les sujets sont triés par domaine). */
+export type Groupe = { domaine: string; debut: number; nombre: number };
+
+/** Regroupe les parts consécutives d'un même domaine. */
+export function groupesDomaines(sujets: readonly { domaine: string }[]): Groupe[] {
+  const groupes: Groupe[] = [];
+  sujets.forEach((s, i) => {
+    const dernier = groupes.at(-1);
+    if (dernier && dernier.domaine === s.domaine) dernier.nombre += 1;
+    else groupes.push({ domaine: s.domaine, debut: i, nombre: 1 });
+  });
+  return groupes;
+}
 
 /** Tours complets ajoutés à chaque lancer, pour le spectacle. */
 export const TOURS_PAR_LANCER = 5;

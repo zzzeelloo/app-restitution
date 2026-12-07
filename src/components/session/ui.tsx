@@ -12,11 +12,20 @@ export const boutonSecondaire = "btn btn-secondaire";
 export const carte = "carte";
 
 /** Conteneur d'un écran : il apparaît en glissant légèrement (sauf mouvement réduit). */
-export function Ecran({ children, large = false }: { children: ReactNode; large?: boolean }) {
+export function Ecran({
+  children,
+  large = false,
+  plein = false,
+}: {
+  children: ReactNode;
+  large?: boolean;
+  /** Encore plus large : pour le tirage, où la roue a besoin de place. */
+  plein?: boolean;
+}) {
   return (
     <main
       className={`mx-auto flex w-full animate-entree flex-col gap-8 px-4 py-8 sm:py-10 ${
-        large ? "max-w-5xl" : "max-w-2xl"
+        plein ? "max-w-7xl" : large ? "max-w-5xl" : "max-w-2xl"
       }`}
     >
       {children}

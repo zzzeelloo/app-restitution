@@ -2,14 +2,17 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { couleurDomaine } from "@/lib/couleurs";
+import { libelleDomaine } from "@/lib/libelles";
 import {
   cheminPart,
+  groupesDomaines,
   milieuPart,
+  modeEtiquettes,
   numeroDossier,
   planLancer,
   planRetour,
   rotationCible,
-  SEUIL_TITRES,
+  taillePart,
   tronquer,
 } from "@/lib/roue";
 import type { Sujet } from "@/lib/sujet";
@@ -51,7 +54,8 @@ const LONGUEUR_ETIQUETTE = 72;
 
 /** Taille du texte et longueur max d'un titre, selon le nombre de parts. */
 function typo(nombre: number): { taille: number; max: number } {
-  const taille = nombre <= 4 ? 8 : nombre <= 8 ? 6.5 : nombre <= 12 ? 5.5 : 4.6;
+  const taille =
+    nombre <= 4 ? 8 : nombre <= 8 ? 6.5 : nombre <= 12 ? 5.5 : nombre <= 24 ? 4.6 : 4.2;
   // Une lettre fait à peu près 0,55 fois la taille du texte en largeur.
   return { taille, max: Math.floor(LONGUEUR_ETIQUETTE / (taille * 0.55)) };
 }
@@ -75,8 +79,10 @@ export default function Roue({
   arrivee,
 }: Props) {
   const nombre = sujets.length;
-  const titres = nombre <= SEUIL_TITRES;
+  const etiquettes = modeEtiquettes(nombre);
+  const titres = etiquettes === "titres";
   const { taille, max } = typo(nombre);
+  const groupes = etiquettes === "domaines" ? groupesDomaines(sujets) : [];
   const resultat = !enRotation && sujetId !== null;
 
   // Au chargement, la roue montre directement le sujet déjà tiré.
@@ -91,12 +97,29 @@ export default function Roue({
   const aiguille = useRef<HTMLDivElement>(null);
   const moteur = useRef<MoteurRoue | null>(null);
 
+  // Le lecteur sous la roue affiche en direct le sujet sous l'aiguille. Il change
+  // jusqu'à 60 fois par seconde : le moteur écrit directement dans le DOM.
+  const lecteurPuce = useRef<HTMLSpanElement>(null);
+  const lecteurNumero = useRef<HTMLSpanElement>(null);
+  const lecteurTitre = useRef<HTMLSpanElement>(null);
+  const partsCourantes = useRef(sujets);
+  useEffect(() => {
+    partsCourantes.current = sujets;
+  });
+
   useEffect(() => {
     if (!rotor.current || !aiguille.current) return;
-    const m = new MoteurRoue(rotor.current, aiguille.current, angleInitial);
+    const afficher = (indice: number) => {
+      const sujet = partsCourantes.current[indice];
+      if (!sujet || !lecteurTitre.current || !lecteurNumero.current || !lecteurPuce.current) return;
+      lecteurTitre.current.textContent = sujet.titre;
+      lecteurNumero.current.textContent = `N° ${numeroDossier(numeros.get(sujet.id) ?? 0)}`;
+      lecteurPuce.current.style.backgroundColor = couleurDomaine(sujet.domaine).fond;
+    };
+    const m = new MoteurRoue(rotor.current, aiguille.current, angleInitial, afficher);
     moteur.current = m;
     return () => m.detruire();
-  }, [angleInitial]);
+  }, [angleInitial, numeros]);
 
   useEffect(() => {
     moteur.current?.changerNombre(nombre);
@@ -128,7 +151,14 @@ export default function Roue({
     if (!lancer || !m) return;
     const sens = lancer.vitesse !== null && lancer.vitesse < 0 ? -1 : 1;
     const depart = m.angleActuel;
-    const cible = rotationCible(depart, lancer.indice, lancer.nombre, lancer.tours, lancer.decalage, sens);
+    const cible = rotationCible(
+      depart,
+      lancer.indice,
+      lancer.nombre,
+      lancer.tours,
+      lancer.decalage,
+      sens,
+    );
     const fin = () => surArrivee.current();
     if (mouvementReduit()) {
       m.placer(cible);
@@ -168,7 +198,7 @@ export default function Roue({
 
   return (
     <div className="flex flex-col items-center gap-3">
-      <div ref={cadre} className="relative aspect-square w-full max-w-[460px]">
+      <div ref={cadre} className="relative aspect-square w-full max-w-[min(680px,74vh)]">
         {/* Ombre « imprimée » décalée, sous la roue. */}
         <div className="absolute inset-[1%] translate-x-2 translate-y-2 rounded-full bg-encre" />
 
@@ -178,7 +208,10 @@ export default function Roue({
           className={`absolute inset-0 rounded-full will-change-transform ${
             enRotation ? "" : saisie ? "cursor-grabbing" : "cursor-grab"
           }`}
-          style={{ transform: `rotate(${angleInitial}deg)`, touchAction: "pan-y" }}
+          style={{
+            transform: `rotate(${angleInitial}deg)`,
+            touchAction: "pan-y",
+          }}
           onPointerDown={saisir}
           onPointerMove={(e) => moteur.current?.glisser(e.clientX, e.clientY)}
           onPointerUp={lacher}
@@ -189,7 +222,12 @@ export default function Roue({
             className="roue size-full select-none"
             data-occupee={enRotation || saisie || undefined}
           >
-            <circle r={104} fill="var(--color-papier)" stroke="var(--color-encre)" strokeWidth={3} />
+            <circle
+              r={104}
+              fill="var(--color-papier)"
+              stroke="var(--color-encre)"
+              strokeWidth={3}
+            />
             {sujets.map((sujet, i) => {
               const { fond, texte } = couleurDomaine(sujet.domaine);
               const angle = milieuPart(i, nombre);
@@ -220,18 +258,61 @@ export default function Roue({
                     stroke="var(--color-papier)"
                     strokeWidth={nombre > 30 ? 0.4 : 0.8}
                   />
-                  <text
-                    transform={`rotate(${gauche ? angle + 90 : angle - 90})`}
-                    x={gauche ? -(RAYON - 7) : RAYON - 7}
-                    textAnchor={gauche ? "start" : "end"}
-                    dominantBaseline="central"
-                    fill={texte}
-                    fontSize={taille}
-                    fontWeight={titres ? 600 : 500}
-                    fontFamily={titres ? "var(--font-sans)" : "var(--font-mono)"}
-                  >
-                    {etiquette}
-                  </text>
+                  {etiquettes !== "domaines" && (
+                    <text
+                      transform={`rotate(${gauche ? angle + 90 : angle - 90})`}
+                      x={gauche ? -(RAYON - 7) : RAYON - 7}
+                      textAnchor={gauche ? "start" : "end"}
+                      dominantBaseline="central"
+                      fill={texte}
+                      fontSize={taille}
+                      fontWeight={titres ? 600 : 500}
+                      fontFamily={titres ? "var(--font-sans)" : "var(--font-mono)"}
+                    >
+                      {etiquette}
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+            {/* Roue pleine : un trait épais entre les domaines, et leur nom en travers. */}
+            {groupes.map((g) => {
+              const debut = g.debut * taillePart(nombre);
+              const rad = (debut * Math.PI) / 180;
+              const milieu = (g.debut + g.nombre / 2) * taillePart(nombre);
+              const gauche = milieu > 180;
+              const { texte } = couleurDomaine(g.domaine);
+              const largeur = g.nombre * taillePart(nombre);
+              return (
+                <g key={`groupe-${g.domaine}`} className="pointer-events-none">
+                  {groupes.length > 1 && (
+                    <line
+                      x1={0}
+                      y1={0}
+                      x2={Math.sin(rad) * RAYON}
+                      y2={-Math.cos(rad) * RAYON}
+                      stroke="var(--color-papier)"
+                      strokeWidth={1.6}
+                    />
+                  )}
+                  {largeur >= 12 && (
+                    <text
+                      transform={`rotate(${gauche ? milieu + 90 : milieu - 90})`}
+                      x={gauche ? -(RAYON - 8) : RAYON - 8}
+                      textAnchor={gauche ? "start" : "end"}
+                      dominantBaseline="central"
+                      fill={texte}
+                      fontSize={largeur >= 24 ? 6.4 : 5}
+                      fontWeight={600}
+                      fontFamily="var(--font-mono)"
+                      letterSpacing={0.8}
+                      paintOrder="stroke"
+                      stroke={couleurDomaine(g.domaine).fond}
+                      strokeWidth={2.4}
+                    >
+                      {libelleDomaine(g.domaine).toUpperCase()}
+                    </text>
+                  )}
                 </g>
               );
             })}
@@ -283,6 +364,18 @@ export default function Roue({
             </svg>
           </div>
         </div>
+      </div>
+      {/* Lecteur : le sujet sous l'aiguille, mis à jour par le moteur pendant la rotation. */}
+      <div
+        aria-hidden
+        className="flex w-full max-w-[min(680px,74vh)] items-center gap-3 border-2 border-encre bg-papier-clair px-4 py-3 shadow-[4px_4px_0_var(--color-encre)]"
+      >
+        <span ref={lecteurPuce} className="size-3.5 shrink-0 border border-encre" />
+        <span
+          ref={lecteurNumero}
+          className="shrink-0 font-mono text-xs uppercase tracking-wider text-encre/70"
+        />
+        <span ref={lecteurTitre} className="truncate font-bold" />
       </div>
       <p className="meta" aria-hidden>
         Cliquez, ou attrapez la roue et lancez-la

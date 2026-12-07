@@ -16,6 +16,7 @@ import {
   type Filtres,
 } from "@/lib/tirage";
 import Fleche from "../Fleche";
+import Bandeau, { type LancerBandeau } from "./Bandeau";
 import Souligne from "../Souligne";
 import Roue, { type Lancer } from "./Roue";
 import type { Envoyer } from "./SessionApp";
@@ -31,6 +32,18 @@ type Props = {
 
 function mouvementReduit(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/** Deux façons de tirer au sort ; c'est un réglage d'affichage, gardé d'une visite à l'autre. */
+type ModeTirage = "roue" | "bandeau";
+const CLE_MODE = "restitution:reglage:tirage";
+
+function lireMode(): ModeTirage {
+  try {
+    return localStorage.getItem(CLE_MODE) === "bandeau" ? "bandeau" : "roue";
+  } catch {
+    return "roue";
+  }
 }
 
 /** Les éclats de papier lancés à l'arrivée, au-dessus de l'aiguille. */
@@ -67,14 +80,28 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
   const numeros = useMemo(() => new Map(catalogue.map((s, i) => [s.id, i + 1])), [catalogue]);
 
   // L'animation est un détail d'affichage : elle reste dans l'écran, pas dans la session.
+  const [mode, setMode] = useState<ModeTirage>(lireMode);
   const [lancerEnCours, setLancer] = useState<Lancer | null>(null);
+  const [lancerBandeau, setLancerBandeau] = useState<LancerBandeau | null>(null);
   const [enRotation, setEnRotation] = useState(false);
-  const [eclats, setEclats] = useState<{ numero: number; liste: Eclat[] } | null>(null);
+  const [eclats, setEclats] = useState<{
+    numero: number;
+    liste: Eclat[];
+  } | null>(null);
   /** Le sujet tiré, envoyé à la machine à états seulement à l'arrêt de la roue. */
   const tireEnAttente = useRef<Sujet | null>(null);
 
   // Peut-on tirer quelque chose de différent du sujet affiché ?
   const autrePossible = tirerSujet(catalogue, filtres, session.sujetId) !== null;
+
+  function changerMode(nouveau: ModeTirage) {
+    setMode(nouveau);
+    try {
+      localStorage.setItem(CLE_MODE, nouveau);
+    } catch {
+      // Stockage indisponible (navigation privée) : le choix vaut pour cette visite.
+    }
+  }
 
   function filtrer(nouveaux: Filtres) {
     envoyer({ type: "FILTRER", filtres: nouveaux });
@@ -89,6 +116,14 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
     tireEnAttente.current = tire;
     setEclats(null);
     setEnRotation(true);
+    if (mode === "bandeau") {
+      setLancerBandeau((precedent) => ({
+        numero: (precedent?.numero ?? 0) + 1,
+        sujetId: tire.id,
+        decalage: (Math.random() - 0.5) * 0.8,
+      }));
+      return;
+    }
     setLancer((precedent) => ({
       numero: (precedent?.numero ?? 0) + 1,
       indice: parts.findIndex((s) => s.id === tire.id),
@@ -109,7 +144,10 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
     if (!mouvementReduit()) {
       const { fond } = couleurDomaine(tire.domaine);
       const couleurs = [fond, fond, "#20201E", "#F8F6F0", "#E64B35", "#B8B5AC"];
-      setEclats((e) => ({ numero: (e?.numero ?? 0) + 1, liste: genererEclats(26, couleurs) }));
+      setEclats((e) => ({
+        numero: (e?.numero ?? 0) + 1,
+        liste: genererEclats(26, couleurs),
+      }));
     }
   }
 
@@ -117,37 +155,82 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
   const puce =
     "puce flex items-center gap-2 border border-encre px-3 py-1.5 font-mono text-xs uppercase tracking-wider transition-transform hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-40";
 
+  const roue = mode === "roue";
+  const nomTirage = roue ? "la roue" : "le défilement";
+
   return (
-    <Ecran large>
-      <header className="flex flex-col gap-3">
-        <p className="surtitre">01 — Tirage</p>
-        <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
-          Faites tourner la <Souligne>roue</Souligne>.
-        </h1>
-        <p className="max-w-xl font-serif text-xl italic leading-snug text-encre/80">
-          Choisissez les domaines qui vous tentent : la roue ne contiendra que leurs sujets.
-          Relancez autant que vous voulez avant de commencer la recherche.
-        </p>
+    <Ecran plein>
+      <header className="flex flex-wrap items-end justify-between gap-6">
+        <div className="flex flex-col gap-3">
+          <p className="surtitre">01 — Tirage</p>
+          <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
+            {roue ? (
+              <>
+                Faites tourner la <Souligne>roue</Souligne>.
+              </>
+            ) : (
+              <>
+                Faites défiler les <Souligne>dossiers</Souligne>.
+              </>
+            )}
+          </h1>
+          <p className="max-w-xl font-serif text-xl italic leading-snug text-encre/80">
+            Choisissez les domaines qui vous tentent : seuls leurs sujets seront tirés. Relancez
+            autant que vous voulez avant de commencer la recherche.
+          </p>
+        </div>
+        <div className="flex border-2 border-encre" role="group" aria-label="Façon de tirer">
+          {(["roue", "bandeau"] as const).map((m) => (
+            <button
+              key={m}
+              type="button"
+              aria-pressed={mode === m}
+              disabled={enRotation}
+              onClick={() => changerMode(m)}
+              className={`px-4 py-2 font-mono text-xs uppercase tracking-wider transition-colors disabled:opacity-50 ${
+                mode === m ? "bg-encre text-papier" : "bg-papier-clair hover:bg-papier"
+              }`}
+            >
+              {m === "roue" ? "Roue" : "Défilement"}
+            </button>
+          ))}
+        </div>
       </header>
 
-      <div className="grid items-start gap-10 lg:grid-cols-2">
+      <div
+        className={`grid items-start gap-10 ${
+          roue ? "lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]" : ""
+        }`}
+      >
         <div className="relative">
-          <Roue
-            sujets={parts}
-            numeros={numeros}
-            sujetId={session.sujetId}
-            enRotation={enRotation}
-            lancer={lancerEnCours}
-            peutLancer={autrePossible}
-            demanderLancer={lancer}
-            arrivee={arrivee}
-          />
+          {!roue ? (
+            <Bandeau
+              sujets={parts}
+              numeros={numeros}
+              sujetId={session.sujetId}
+              enRotation={enRotation}
+              lancer={lancerBandeau}
+              arrivee={arrivee}
+            />
+          ) : (
+            <Roue
+              sujets={parts}
+              numeros={numeros}
+              sujetId={session.sujetId}
+              enRotation={enRotation}
+              lancer={lancerEnCours}
+              peutLancer={autrePossible}
+              demanderLancer={lancer}
+              arrivee={arrivee}
+            />
+          )}
           {eclats && <Eclats key={eclats.numero} eclats={eclats.liste} />}
         </div>
 
-        <div className="flex flex-col gap-6">
+        {/* En mode défilement, le bandeau prend toute la largeur : filtres et résultat se partagent la ligne dessous. */}
+        <div className={roue ? "flex flex-col gap-6" : "grid items-start gap-8 lg:grid-cols-2"}>
           <fieldset className="flex flex-col gap-3" disabled={enRotation}>
-            <legend className="meta mb-3">Domaines dans la roue</legend>
+            <legend className="meta mb-3">Domaines tirés au sort</legend>
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -181,12 +264,12 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
               })}
             </div>
             <p className="meta" aria-live="polite">
-              {parts.length} sujet{parts.length > 1 ? "s" : ""} dans la roue
+              {parts.length} sujet{parts.length > 1 ? "s" : ""} en jeu
             </p>
           </fieldset>
 
           <p className="sr-only" aria-live="polite">
-            {enRotation ? "La roue tourne…" : sujet ? `Sujet tiré : ${sujet.titre}` : ""}
+            {enRotation ? "Tirage en cours…" : sujet ? `Sujet tiré : ${sujet.titre}` : ""}
           </p>
 
           {sujet && !enRotation ? (
@@ -214,12 +297,10 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
                   onClick={() => lancer()}
                   disabled={!autrePossible}
                 >
-                  Relancer la roue
+                  Relancer {nomTirage}
                 </button>
               </div>
-              {!autrePossible && (
-                <p className="meta">C&apos;est le seul sujet dans la roue.</p>
-              )}
+              {!autrePossible && <p className="meta">C&apos;est le seul sujet en jeu.</p>}
             </section>
           ) : (
             <button
@@ -228,7 +309,7 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
               onClick={() => lancer()}
               disabled={enRotation || parts.length === 0}
             >
-              {enRotation ? "La roue tourne…" : "Lancer la roue"}
+              {enRotation ? "Tirage en cours…" : `Lancer ${nomTirage}`}
             </button>
           )}
         </div>
