@@ -35,10 +35,10 @@ export default function LecteurAudio({ cle, charger, messageAbsent }: Props) {
   }, [cle, charger]);
 
   if (chargement?.cle !== cle) {
-    return <p className="text-sm text-neutral-500">Chargement de l&apos;enregistrement…</p>;
+    return <p className="meta">Chargement de l&apos;enregistrement…</p>;
   }
   if (chargement.url === null) {
-    return <p className="text-sm text-neutral-500">{messageAbsent}</p>;
+    return <p className="meta">{messageAbsent}</p>;
   }
   return <audio controls src={chargement.url} className="w-full" />;
 }

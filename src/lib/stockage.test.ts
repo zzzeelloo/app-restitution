@@ -34,6 +34,11 @@ describe("decoderSession", () => {
     expect(decoderSession(JSON.stringify(avecSujet("sujet-supprime")), existe)).toBeNull();
   });
 
+  it("renvoie null pour des filtres à l'ancien format", () => {
+    const session = { ...nouvelleSession(), filtres: { domaine: null, format: null } };
+    expect(decoderSession(JSON.stringify(session), existe)).toBeNull();
+  });
+
   it("renvoie null si une phase après le tirage n'a pas de sujet", () => {
     const session = { ...nouvelleSession(), phase: "recherche" };
     expect(decoderSession(JSON.stringify(session), existe)).toBeNull();

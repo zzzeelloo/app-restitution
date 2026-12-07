@@ -11,7 +11,7 @@ import {
 } from "./session";
 
 const T0 = 1_000_000;
-const FILTRES = { domaine: "mathematiques", format: null };
+const FILTRES = { domaines: ["mathematiques"] };
 
 function enchainer(session: Session, ...evenements: Evenement[]): Session {
   return evenements.reduce(transition, session);

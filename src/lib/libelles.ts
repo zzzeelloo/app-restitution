@@ -10,7 +10,7 @@ export const LIBELLES_FORMAT: Record<Format, string> = {
   evenement: "Événement",
 };
 
-const LIBELLES_DOMAINE: Record<string, string> = {
+export const LIBELLES_DOMAINE: Record<string, string> = {
   actualite: "Actualité",
   arts: "Arts",
   biologie: "Biologie",

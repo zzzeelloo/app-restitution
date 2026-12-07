@@ -1,15 +1,15 @@
 import Link from "next/link";
+import { EtiquetteDomaine } from "@/components/session/ui";
 import { chargerCatalogue } from "@/lib/catalogue";
-import { libelleDomaine } from "@/lib/libelles";
 import { domainesDisponibles } from "@/lib/tirage";
 
 const ETAPES = [
   {
-    titre: "Un sujet tiré au sort",
-    texte: "Une question, une notion, un personnage, un événement… Filtrez si vous voulez.",
+    titre: "La roue choisit",
+    texte: "Une question, une notion, un personnage, un événement, dans les domaines qui vous tentent.",
   },
-  { titre: "30 minutes de recherche", texte: "Avec les sources proposées ou ailleurs, mais sans IA." },
-  { titre: "2 ou 5 minutes à l'oral", texte: "Vous restituez ce que vous avez compris, à voix haute." },
+  { titre: "30 minutes pour chercher", texte: "Avec les sources proposées ou ailleurs, mais sans IA." },
+  { titre: "2 ou 5 minutes pour raconter", texte: "À voix haute, ce que vous avez compris." },
   { titre: "Le corrigé", texte: "Vous comparez et vous vous notez sur une grille simple." },
 ];
 
@@ -19,61 +19,63 @@ export default function Accueil() {
   const domaines = domainesDisponibles(catalogue);
 
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-10 px-4 py-12 sm:py-20">
-      <header className="flex flex-col gap-4">
-        <p className="text-sm font-medium uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
-          Restitution
-        </p>
-        <h1 className="text-3xl font-semibold leading-tight sm:text-4xl">
-          Apprenez en cherchant vous-même, puis expliquez-le à voix haute.
+    <main className="mx-auto flex w-full max-w-5xl flex-1 animate-entree flex-col gap-16 px-4 py-12 sm:py-20">
+      <header className="flex flex-col gap-6">
+        <p className="surtitre">Recherche sans IA · {catalogue.length} dossiers</p>
+        <h1 className="text-5xl font-bold uppercase leading-[0.9] tracking-tight sm:text-8xl">
+          Cherche.
+          <br />
+          <span className="annotation">Comprends.</span>
+          <br />
+          Raconte.
         </h1>
-        <p className="text-neutral-600 dark:text-neutral-400">
-          Pas d&apos;IA, pas de réponse toute faite : c&apos;est en cherchant et en restituant
-          qu&apos;on retient.
+        <p className="max-w-xl font-serif text-2xl italic leading-snug">
+          Pas d&apos;IA, pas de réponse toute faite : c&apos;est en cherchant vous-même puis en
+          expliquant à voix haute qu&apos;on retient vraiment.
         </p>
+        <div className="flex flex-wrap items-center gap-4">
+          <Link href="/session" className="btn btn-principal px-8 py-4 text-lg">
+            Lancer la roue →
+          </Link>
+          <Link href="/historique" className="btn btn-secondaire">
+            Mon historique
+          </Link>
+        </div>
       </header>
 
-      <ol className="grid gap-4 sm:grid-cols-2">
-        {ETAPES.map((etape, i) => (
-          <li
-            key={etape.titre}
-            className="rounded-xl border border-neutral-200 p-4 dark:border-neutral-800"
-          >
-            <p className="text-sm text-neutral-500">{i + 1}</p>
-            <p className="font-medium">{etape.titre}</p>
-            <p className="text-sm text-neutral-600 dark:text-neutral-400">{etape.texte}</p>
-          </li>
-        ))}
-      </ol>
+      <section className="flex flex-col gap-6">
+        <h2 className="flex items-baseline justify-between gap-3 border-b-2 border-encre pb-2">
+          <span className="text-2xl font-bold">Mode d&apos;emploi</span>
+          <span className="meta">{ETAPES.length} étapes</span>
+        </h2>
+        <ol className="grid gap-px border border-encre bg-encre sm:grid-cols-2 lg:grid-cols-4">
+          {ETAPES.map((etape, i) => (
+            <li key={etape.titre} className="flex flex-col gap-2 bg-papier-clair p-5">
+              <p className="font-mono text-3xl font-semibold text-signal">
+                {String(i + 1).padStart(2, "0")}
+              </p>
+              <p className="text-lg font-bold leading-tight">{etape.titre}</p>
+              <p className="text-sm text-encre/75">{etape.texte}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
 
-      <section className="flex flex-col gap-3">
-        <h2 className="font-medium">
-          {catalogue.length} sujets dans {domaines.length} domaines
+      <section className="flex flex-col gap-4">
+        <h2 className="flex items-baseline justify-between gap-3 border-b-2 border-encre pb-2">
+          <span className="text-2xl font-bold">Les domaines</span>
+          <span className="meta">
+            {catalogue.length} sujets · {domaines.length} domaines
+          </span>
         </h2>
         <ul className="flex flex-wrap gap-2">
           {domaines.map((domaine) => (
-            <li
-              key={domaine}
-              className="rounded-full bg-neutral-100 px-3 py-1 text-sm dark:bg-neutral-800"
-            >
-              {libelleDomaine(domaine)}
+            <li key={domaine}>
+              <EtiquetteDomaine domaine={domaine} />
             </li>
           ))}
         </ul>
       </section>
-
-      <Link
-        href="/session"
-        className="self-start rounded-lg bg-indigo-600 px-5 py-3 font-medium text-white hover:bg-indigo-500"
-      >
-        Commencer une session
-      </Link>
-      <Link
-        href="/historique"
-        className="-mt-6 self-start text-sm text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-400"
-      >
-        Voir mon historique
-      </Link>
     </main>
   );
 }

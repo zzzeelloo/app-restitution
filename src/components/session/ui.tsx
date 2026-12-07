@@ -1,26 +1,48 @@
 // Petits éléments d'interface partagés par les écrans de la session.
+// Les styles de base (.btn, .carte, .surtitre…) sont définis dans globals.css.
 
+import type { CSSProperties, ReactNode } from "react";
 import { formaterDuree } from "@/lib/chrono";
+import { couleurDomaine } from "@/lib/couleurs";
 import { LIBELLES_FORMAT, libelleDomaine } from "@/lib/libelles";
 import type { Sujet } from "@/lib/sujet";
 
-export const boutonPrincipal =
-  "rounded-lg bg-indigo-600 px-5 py-3 font-medium text-white hover:bg-indigo-500 disabled:opacity-50";
+export const boutonPrincipal = "btn btn-principal";
+export const boutonSecondaire = "btn btn-secondaire";
+export const carte = "carte";
 
-export const boutonSecondaire =
-  "rounded-lg border border-neutral-300 px-5 py-3 font-medium hover:bg-neutral-100 disabled:opacity-50 dark:border-neutral-700 dark:hover:bg-neutral-900";
+/** Conteneur d'un écran : il apparaît en glissant légèrement (sauf mouvement réduit). */
+export function Ecran({ children, large = false }: { children: ReactNode; large?: boolean }) {
+  return (
+    <main
+      className={`mx-auto flex w-full animate-entree flex-col gap-8 px-4 py-8 sm:py-10 ${
+        large ? "max-w-5xl" : "max-w-2xl"
+      }`}
+    >
+      {children}
+    </main>
+  );
+}
 
-export const carte = "rounded-xl border border-neutral-200 p-4 dark:border-neutral-800";
+/** Titre de section numéroté, façon sommaire de revue : « 01 — Références ». */
+export function TitreSection({ numero, children }: { numero?: string; children: ReactNode }) {
+  return (
+    <h2 className="flex items-baseline gap-3 border-b border-encre pb-1 text-lg font-bold">
+      {numero && <span className="font-mono text-sm font-medium text-signal-fonce">{numero}</span>}
+      {children}
+    </h2>
+  );
+}
 
 /** Les notes de recherche, visibles mais plus modifiables (préparation, restitution). */
 export function NotesEnLecture({ notes }: { notes: string }) {
   return (
-    <section className="flex flex-col gap-2">
-      <h2 className="font-medium">Vos notes</h2>
+    <section className="flex flex-col gap-3">
+      <TitreSection>Vos notes</TitreSection>
       {notes.trim() ? (
-        <p className={`${carte} whitespace-pre-wrap`}>{notes}</p>
+        <p className="carte whitespace-pre-wrap font-mono text-sm leading-relaxed">{notes}</p>
       ) : (
-        <p className="text-sm text-neutral-500">Pas de notes dans l&apos;app.</p>
+        <p className="meta">Pas de notes dans l&apos;app.</p>
       )}
     </section>
   );
@@ -31,11 +53,17 @@ const SEUIL_ALERTE_MS = 60_000;
 export function Chrono({ restantMs, libelle }: { restantMs: number; libelle: string }) {
   const alerte = restantMs <= SEUIL_ALERTE_MS;
   return (
-    <div className="flex flex-col items-end" role="timer" aria-label={libelle}>
-      <span className="text-xs uppercase tracking-wide text-neutral-500">{libelle}</span>
+    <div
+      className={`flex shrink-0 flex-col items-end border-2 px-3 py-1 transition-colors ${
+        alerte ? "border-signal bg-signal text-encre" : "border-encre"
+      }`}
+      role="timer"
+      aria-label={libelle}
+    >
+      <span className="font-mono text-[0.65rem] uppercase tracking-[0.2em]">{libelle}</span>
       <span
         className={`font-mono text-3xl font-semibold tabular-nums sm:text-4xl ${
-          alerte ? "text-red-600 dark:text-red-400" : ""
+          alerte ? "animate-pulse" : ""
         }`}
       >
         {formaterDuree(restantMs)}
@@ -46,32 +74,63 @@ export function Chrono({ restantMs, libelle }: { restantMs: number; libelle: str
 
 export function EnTeteSujet({ titre, consigne }: { titre: string; consigne?: string }) {
   return (
-    <div className="flex min-w-0 flex-col gap-1">
-      <h1 className="text-xl font-semibold leading-tight sm:text-2xl">{titre}</h1>
-      {consigne && <p className="text-sm text-neutral-600 dark:text-neutral-400">{consigne}</p>}
+    <div className="flex min-w-0 flex-col gap-2">
+      <h1 className="text-2xl font-bold leading-[1.05] tracking-tight sm:text-4xl">{titre}</h1>
+      {consigne && (
+        <p className="font-serif text-xl italic leading-snug text-encre/80">{consigne}</p>
+      )}
     </div>
+  );
+}
+
+/** Étiquette d'un domaine, à sa couleur (le nom reste écrit : la couleur ne suffit pas). */
+export function EtiquetteDomaine({ domaine }: { domaine: string }) {
+  const { fond, texte } = couleurDomaine(domaine);
+  const style: CSSProperties = { backgroundColor: fond, color: texte };
+  return (
+    <span className="px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-wider" style={style}>
+      {libelleDomaine(domaine)}
+    </span>
   );
 }
 
 /** Domaine et format du sujet, en petites étiquettes. */
 export function BadgesSujet({ sujet }: { sujet: Sujet }) {
-  const badge = "rounded-full px-3 py-1 text-xs font-medium";
   return (
-    <p className="flex flex-wrap gap-2">
-      <span className={`${badge} bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300`}>
-        {libelleDomaine(sujet.domaine)}
-      </span>
-      <span className={`${badge} bg-neutral-100 dark:bg-neutral-800`}>
+    <p className="flex flex-wrap items-center gap-2">
+      <EtiquetteDomaine domaine={sujet.domaine} />
+      <span className="border border-encre px-2 py-0.5 font-mono text-xs uppercase tracking-wider">
         {LIBELLES_FORMAT[sujet.format]}
       </span>
     </p>
   );
 }
 
+/** Remarque en marge, façon annotation au crayon rouge. */
+export function Annotation({ children }: { children: ReactNode }) {
+  return (
+    <p className="border-l-2 border-signal pl-3 font-serif text-lg italic leading-snug">
+      {children}
+    </p>
+  );
+}
+
 export function ConseilPapier() {
   return (
-    <p className="text-sm text-neutral-600 dark:text-neutral-400">
+    <Annotation>
       Conseil : prenez vos notes sur papier, on retient mieux ce qu&apos;on écrit à la main.
+    </Annotation>
+  );
+}
+
+/** Message d'avertissement (micro indisponible, erreur…). */
+export function Alerte({ children }: { children: ReactNode }) {
+  return (
+    <p className="border-2 border-signal bg-papier-clair px-3 py-2 text-sm" role="status">
+      <span className="mr-2 font-mono text-xs font-semibold uppercase tracking-wider text-signal-fonce">
+        Attention
+      </span>
+      {children}
     </p>
   );
 }

@@ -4,7 +4,7 @@ import SessionApp from "@/components/session/SessionApp";
 import { chargerCatalogue } from "@/lib/catalogue";
 
 export const metadata: Metadata = {
-  title: "Session · Restitution",
+  title: "Session · Culturizz",
 };
 
 // La session vit dans le navigateur (localStorage) : elle ne peut pas être
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function PageSession() {
   const catalogue = chargerCatalogue();
   return (
-    <Suspense fallback={<p className="p-6 text-neutral-500">Chargement de la session…</p>}>
+    <Suspense fallback={<p className="meta p-6">Chargement de la session…</p>}>
       <SessionApp catalogue={catalogue} />
     </Suspense>
   );

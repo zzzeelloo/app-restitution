@@ -4,7 +4,7 @@ import { MAX_RECOMMENCEMENTS, peutRecommencer, type Session } from "@/lib/sessio
 import type { Sujet } from "@/lib/sujet";
 import LecteurRestitution from "./LecteurRestitution";
 import type { Envoyer } from "./SessionApp";
-import { boutonPrincipal, boutonSecondaire, carte, EnTeteSujet } from "./ui";
+import { boutonPrincipal, boutonSecondaire, Ecran, EnTeteSujet } from "./ui";
 
 type Props = {
   sujet: Sujet;
@@ -17,23 +17,23 @@ export default function EcranReecoute({ sujet, session, envoyer }: Props) {
   const oral = session.mode === "oral";
 
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 px-4 py-6">
-      <header className="flex flex-col gap-2">
-        <p className="text-sm font-medium uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
-          {oral ? "Réécoute" : "Relecture"}
-        </p>
+    <Ecran>
+      <header className="flex flex-col gap-3">
+        <p className="surtitre">05 — {oral ? "Réécoute" : "Relecture"}</p>
         <EnTeteSujet titre={sujet.titre} />
       </header>
 
-      <p className="text-neutral-600 dark:text-neutral-400">
+      <p className="border-l-2 border-signal pl-4 font-serif text-2xl italic leading-snug">
         {oral ? "Réécoutez-vous" : "Relisez-vous"} avant de voir le corrigé : qu&apos;avez-vous
         bien expliqué ? Qu&apos;avez-vous oublié ?
       </p>
 
       {oral ? (
-        <LecteurRestitution essai={session.recommencements} />
+        <div className="carte">
+          <LecteurRestitution essai={session.recommencements} />
+        </div>
       ) : (
-        <p className={`${carte} whitespace-pre-wrap`}>
+        <p className="carte whitespace-pre-wrap leading-relaxed">
           {session.texteRestitution.trim() || "Vous n'avez rien écrit."}
         </p>
       )}
@@ -41,10 +41,10 @@ export default function EcranReecoute({ sujet, session, envoyer }: Props) {
       <div className="flex flex-wrap gap-3">
         <button
           type="button"
-          className={boutonPrincipal}
+          className={`${boutonPrincipal} px-8 py-4 text-lg`}
           onClick={() => envoyer({ type: "VOIR_CORRIGE" })}
         >
-          Voir le corrigé
+          Voir le corrigé →
         </button>
         {peutRecommencer(session) && (
           <button
@@ -56,6 +56,6 @@ export default function EcranReecoute({ sujet, session, envoyer }: Props) {
           </button>
         )}
       </div>
-    </main>
+    </Ecran>
   );
 }

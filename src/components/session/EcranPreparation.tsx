@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { MAX_RECOMMENCEMENTS, type Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
-import { boutonPrincipal, carte, EnTeteSujet, NotesEnLecture } from "./ui";
+import { Alerte, boutonPrincipal, Ecran, EnTeteSujet, NotesEnLecture } from "./ui";
 
 type Props = {
   sujet: Sujet;
@@ -28,33 +28,31 @@ export default function EcranPreparation({ sujet, session, alerteMicro, commence
   }
 
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 px-4 py-6">
-      <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
+    <Ecran>
+      <header className="flex flex-col gap-3">
+        <p className="surtitre">
+          04 — Préparation · essai {essai}/{MAX_RECOMMENCEMENTS + 1}
+        </p>
+        <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
+      </header>
 
-      <div className={`${carte} flex flex-col gap-2`}>
-        <p className="text-sm font-medium text-indigo-600 dark:text-indigo-400">
-          Restitution {essai} sur {MAX_RECOMMENCEMENTS + 1}
-        </p>
-        <p>
-          Prenez le temps de relire vos notes et de souffler. Quand vous cliquerez sur « Je
-          commence », le chrono de {session.dureeRestitution} minutes démarrera
-          {oral ? " et votre voix sera enregistrée." : ", et vous écrirez votre restitution."}
-        </p>
-        {alerteMicro && (
-          <p className="text-sm text-amber-700 dark:text-amber-400">{alerteMicro}</p>
-        )}
-      </div>
+      <p className="border-l-2 border-signal pl-4 font-serif text-2xl italic leading-snug">
+        Relisez vos notes, respirez. Quand vous cliquerez sur « Je commence », le chrono de{" "}
+        {session.dureeRestitution} minutes démarrera
+        {oral ? " et votre voix sera enregistrée." : ", et vous écrirez votre restitution."}
+      </p>
+      {alerteMicro && <Alerte>{alerteMicro}</Alerte>}
 
       <NotesEnLecture notes={session.notes} />
 
       <button
         type="button"
-        className={`${boutonPrincipal} self-start`}
+        className={`${boutonPrincipal} self-start px-8 py-4 text-lg`}
         onClick={onCommencer}
         disabled={enCours}
       >
-        Je commence
+        Je commence →
       </button>
-    </main>
+    </Ecran>
   );
 }
