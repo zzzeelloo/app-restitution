@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Fleche from "@/components/Fleche";
+import Logo from "@/components/Logo";
 import { EtiquetteDomaine } from "@/components/session/ui";
 import Souligne from "@/components/Souligne";
 import { chargerCatalogue } from "@/lib/catalogue";
@@ -23,6 +24,7 @@ export default function Accueil() {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-1 animate-entree flex-col gap-16 px-4 py-12 sm:py-20">
       <header className="flex flex-col gap-6">
+        <Logo grand />
         <p className="surtitre">Recherche sans IA · {catalogue.length} dossiers</p>
         <h1 className="text-5xl font-bold uppercase leading-[0.9] tracking-tight sm:text-8xl">
           {["Cherche.", "Comprends.", "Raconte."].map((mot, i) => (
