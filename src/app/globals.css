@@ -448,3 +448,110 @@ a:hover > .fleche {
     animation: none;
   }
 }
+
+/* ─── Banque visuelle : fonds, collages, bords déchirés ─────────────────── */
+
+/* Image de fond sur toute la largeur de la fenêtre, derrière un bloc (le parent
+   a `relative isolate`). Ce qui dépasse est coupé par .contenu. */
+.fond-pleine-largeur {
+  position: absolute;
+  z-index: -1;
+  inset-block: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.voile {
+  position: absolute;
+  inset: 0;
+}
+/* Voiles : l'image reste visible sur les bords, le texte reste lisible au centre. */
+.voile-papier {
+  background: color-mix(in srgb, var(--color-papier) 62%, transparent);
+}
+.voile-gauche {
+  background: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--color-papier) 92%, transparent) 0%,
+    color-mix(in srgb, var(--color-papier) 80%, transparent) 45%,
+    color-mix(in srgb, var(--color-papier) 15%, transparent) 100%
+  );
+}
+
+/* Une illustration collée : tirage photo bordé, un bout de scotch, de travers. */
+.collage {
+  position: relative;
+  border: 2px solid var(--color-encre);
+  background: var(--color-papier-clair);
+  padding: 6px;
+  box-shadow: 5px 5px 0 var(--color-encre);
+  transform: rotate(var(--inclinaison, -1.5deg));
+  transition:
+    transform 0.45s cubic-bezier(0.3, 1.5, 0.5, 1),
+    box-shadow 0.45s;
+}
+.collage::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: -13px;
+  left: 50%;
+  width: 92px;
+  height: 26px;
+  transform: translateX(-50%) rotate(-4deg);
+  background: color-mix(in srgb, var(--color-document) 70%, transparent);
+  border-inline: 1px dashed color-mix(in srgb, var(--color-encre) 30%, transparent);
+}
+.collage img {
+  filter: saturate(0.85) contrast(1.02);
+  transition: filter 0.45s;
+}
+.collage:hover,
+a:hover .collage,
+.papier-survol:hover .collage {
+  transform: rotate(0deg) translateY(-4px) scale(1.02);
+  box-shadow: 8px 9px 0 var(--color-encre);
+}
+.collage:hover img,
+a:hover .collage img,
+.papier-survol:hover .collage img {
+  filter: saturate(1.08) contrast(1.05);
+}
+
+/* Bords de papier déchiré (masques SVG répétés horizontalement). */
+.dechire-haut {
+  --dent: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' preserveAspectRatio='none'%3E%3Cpath d='M0 16V7l7 3 8-6 9 5 7-7 9 6 8-3 9 6 7-7 9 5 7-3 10 4 7-7 9 5 7-3 7 4v9z'/%3E%3C/svg%3E");
+  mask:
+    var(--dent) top / 120px 16px repeat-x,
+    linear-gradient(#000 0 0) bottom / 100% calc(100% - 15px) no-repeat;
+}
+.dechire-bas {
+  --dent-bas: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' preserveAspectRatio='none'%3E%3Cpath d='M0 0v9l7-3 8 6 9-5 7 7 9-6 8 3 9-6 7 7 9-5 7 3 10-4 7 7 9-5 7 3 7-4V0z'/%3E%3C/svg%3E");
+  mask:
+    var(--dent-bas) bottom / 120px 16px repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - 15px) no-repeat;
+}
+.dechire-haut.dechire-bas {
+  mask:
+    var(--dent) top / 120px 16px repeat-x,
+    var(--dent-bas) bottom / 120px 16px repeat-x,
+    linear-gradient(#000 0 0) center / 100% calc(100% - 30px) no-repeat;
+}
+
+/* Une image se dévoile de gauche à droite en arrivant à l'écran, comme un papier qu'on décolle. */
+@supports (animation-timeline: view()) {
+  .devoile {
+    animation: devoile linear both;
+    animation-timeline: view();
+    animation-range: entry 5% entry 55%;
+  }
+}
+@keyframes devoile {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}

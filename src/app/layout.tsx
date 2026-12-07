@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
 import EffetsEncre from "@/components/EffetsEncre";
+import { Fond } from "@/components/Illustration";
 import Logo from "@/components/Logo";
+import { VISUELS } from "@/lib/visuels";
 import "./globals.css";
 
 // Les trois polices de la charte. next/font les télécharge au build et les sert
@@ -41,7 +43,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <EffetsEncre />
         <header className="border-b-2 border-encre">
           <nav className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-3">
-            <Link href="/" aria-label="Culturizz, accueil" className="transition-transform hover:-rotate-2">
+            <Link
+              href="/"
+              aria-label="Culturizz, accueil"
+              className="transition-transform hover:-rotate-2"
+            >
               <Logo />
             </Link>
             <ul className="flex items-center gap-4 font-mono text-xs uppercase tracking-widest sm:gap-6">
@@ -61,9 +67,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
         <div className="contenu flex flex-1 flex-col">{children}</div>
 
-        <footer className="mt-12 border-t border-encre">
-          <p className="meta mx-auto w-full max-w-5xl px-4 py-4">
-            Culturizz — cherche sans IA, raconte de mémoire.
+        {/* Pied de page : une bande de collage déchirée, sur toutes les pages. */}
+        <footer className="relative isolate mt-12 overflow-x-clip py-10">
+          <Fond visuel={VISUELS.fondVertRouge} voile="papier" className="dechire-haut" />
+          <p className="mx-auto w-full max-w-5xl px-4">
+            <span className="meta inline-block -rotate-1 border border-encre bg-papier-clair px-3 py-1.5">
+              Culturizz — cherche sans IA, raconte de mémoire.
+            </span>
           </p>
         </footer>
       </body>

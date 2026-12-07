@@ -5,7 +5,9 @@ import { effacerAudios } from "@/lib/audio";
 import { couperMicro, demanderMicro, type StatutMicro } from "@/lib/micro";
 import type { DureeRestitution, Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
+import { VISUELS } from "@/lib/visuels";
 import Fleche from "../Fleche";
+import { Collage } from "../Illustration";
 import Jauge from "./Jauge";
 import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
 import {
@@ -93,8 +95,8 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         {statut === "inconnu" && (
           <>
             <p>
-              Votre restitution sera enregistrée pour que vous puissiez la réécouter. Elle reste
-              sur votre appareil.
+              Votre restitution sera enregistrée pour que vous puissiez la réécouter. Elle reste sur
+              votre appareil.
             </p>
             <button
               type="button"
@@ -124,7 +126,11 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
               gauche de l&apos;adresse du site, puis réessayez. Sinon, vous ferez votre restitution
               à l&apos;écrit.
             </Alerte>
-            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+            <button
+              type="button"
+              className={`${boutonSecondaire} self-start`}
+              onClick={testerMicro}
+            >
               Réessayer
             </button>
           </>
@@ -135,16 +141,23 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
               Aucun micro utilisable n&apos;a été trouvé. Vous ferez votre restitution à
               l&apos;écrit.
             </Alerte>
-            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+            <button
+              type="button"
+              className={`${boutonSecondaire} self-start`}
+              onClick={testerMicro}
+            >
               Réessayer
             </button>
           </>
         )}
       </section>
 
-      <div className="flex flex-col gap-3">
-        <p>Vous avez ensuite 30 minutes pour chercher, sans IA. Vous pouvez finir plus tôt.</p>
-        <ConseilPapier />
+      <div className="grid items-center gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)]">
+        <div className="flex flex-col gap-3">
+          <p>Vous avez ensuite 30 minutes pour chercher, sans IA. Vous pouvez finir plus tôt.</p>
+          <ConseilPapier />
+        </div>
+        <Collage visuel={VISUELS.bureauRecherche} inclinaison={2} className="aspect-[16/10]" />
       </div>
 
       <button

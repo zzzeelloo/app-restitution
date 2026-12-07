@@ -5,7 +5,9 @@ import { useEffect, useState } from "react";
 import { resumer, type EntreeHistorique } from "@/lib/historique";
 import { effacerHistorique, listerHistorique } from "@/lib/stockage-historique";
 import { Alerte, boutonPrincipal, boutonSecondaire, Ecran } from "../session/ui";
+import { VISUELS } from "@/lib/visuels";
 import Fleche from "../Fleche";
+import { Collage } from "../Illustration";
 import Souligne from "../Souligne";
 import CarteSession from "./CarteSession";
 
@@ -51,14 +53,25 @@ export default function HistoriqueApp() {
 
   return (
     <Ecran>
-      <header className="flex flex-col gap-3">
-        <p className="surtitre">Archives personnelles</p>
-        <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
-          Vos <Souligne>sessions</Souligne>.
-        </h1>
-        <p className="font-serif text-xl italic text-encre/80">
-          Tout reste sur cet appareil, dans ce navigateur.
-        </p>
+      <header className="grid items-center gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)]">
+        <div className="flex flex-col gap-3">
+          <p className="surtitre">Archives personnelles</p>
+          <h1 className="text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
+            Vos{" "}
+            <span className="whitespace-nowrap">
+              <Souligne>sessions</Souligne>.
+            </span>
+          </h1>
+          <p className="font-serif text-xl italic text-encre/80">
+            Tout reste sur cet appareil, dans ce navigateur.
+          </p>
+        </div>
+        <Collage
+          visuel={VISUELS.dossierArchives}
+          inclinaison={2.5}
+          priorite
+          className="aspect-[16/10]"
+        />
       </header>
 
       {etat.statut === "chargement" && <p className="meta">Chargement…</p>}
@@ -86,10 +99,15 @@ function Contenu({
 }) {
   if (entrees.length === 0) {
     return (
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-6">
+        <Collage
+          visuel={VISUELS.salleLecture}
+          inclinaison={-1.5}
+          className="aspect-[16/9] max-w-md"
+        />
         <p>
-          Aucune session pour l&apos;instant. Terminez votre première restitution : elle
-          apparaîtra ici avec son score.
+          Aucune session pour l&apos;instant. Terminez votre première restitution : elle apparaîtra
+          ici avec son score.
         </p>
         <Link href="/session" className={`${boutonPrincipal} self-start`}>
           Lancer la roue <Fleche />
