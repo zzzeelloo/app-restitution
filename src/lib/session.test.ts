@@ -22,7 +22,7 @@ function enPreparation(): Session {
 }
 
 function enRestitution(): Session {
-  return jouer(enPreparation(), { type: "PRET", maintenant: T0 + 10_000 });
+  return jouer(enPreparation(), { type: "FIN_PREPARATION" }, { type: "PRET", maintenant: T0 + 10_000 });
 }
 
 describe("tirage et lancement", () => {
@@ -46,52 +46,58 @@ describe("tirage et lancement", () => {
     expect(s.sujetId).toBeNull();
   });
 
-  it("on choisit la préparation (1 à 3 min) et la transcription", () => {
+  it("on choisit la préparation (15 à 30 min) et la transcription", () => {
     const s = jouer(
       auLancement(),
-      { type: "CHOISIR_PREPARATION", minutes: 3 },
+      { type: "CHOISIR_PREPARATION", minutes: 30 },
       { type: "CHOISIR_TRANSCRIPTION", active: false },
     );
-    expect(s.dureePreparation).toBe(3);
+    expect(s.dureePreparation).toBe(30);
     expect(s.transcriptionActive).toBe(false);
   });
 
   it("démarrer lance le chrono de préparation", () => {
-    const s = jouer(auLancement(), { type: "CHOISIR_PREPARATION", minutes: 1 }, {
+    const s = jouer(auLancement(), { type: "CHOISIR_PREPARATION", minutes: 15 }, {
       type: "DEMARRER",
       maintenant: T0,
       mode: "audio",
     });
     expect(s.phase).toBe("preparation");
     expect(s.mode).toBe("audio");
-    expect(s.finChrono).toBe(T0 + MINUTE_MS);
+    expect(s.finChrono).toBe(T0 + 15 * MINUTE_MS);
   });
 });
 
 describe("préparation", () => {
-  it("à la fin du chrono, l'enregistrement démarre tout seul", () => {
+  it("à la fin du chrono, on attend « Je commence » (pas d'enregistrement automatique)", () => {
     const fin = enPreparation().finChrono!;
     const s = transition(enPreparation(), { type: "TEMPS_ECOULE", maintenant: fin });
-    expect(s.phase).toBe("restitution");
-    expect(s.debutEnregistrement).toBe(fin);
-    expect(s.finChrono).toBe(fin + 3 * MINUTE_MS);
+    expect(s.phase).toBe("preparation");
+    expect(s.finChrono).toBeNull();
   });
 
   it("un TEMPS_ECOULE en avance est ignoré", () => {
-    const s = transition(enPreparation(), { type: "TEMPS_ECOULE", maintenant: T0 + 1 });
-    expect(s.phase).toBe("preparation");
+    const s = enPreparation();
+    expect(transition(s, { type: "TEMPS_ECOULE", maintenant: T0 + 1 })).toBe(s);
   });
 
-  it("« Je suis prêt » démarre l'enregistrement avant la fin", () => {
-    const s = enRestitution();
+  it("« Je commence » est ignoré tant que le chrono de préparation tourne", () => {
+    const s = enPreparation();
+    expect(transition(s, { type: "PRET", maintenant: T0 + 1 })).toBe(s);
+  });
+
+  it("« J'ai fini de préparer » arrête le chrono, puis « Je commence » enregistre", () => {
+    const fini = transition(enPreparation(), { type: "FIN_PREPARATION" });
+    expect(fini.finChrono).toBeNull();
+    const s = transition(fini, { type: "PRET", maintenant: T0 + 10_000 });
     expect(s.phase).toBe("restitution");
     expect(s.debutEnregistrement).toBe(T0 + 10_000);
+    expect(s.finChrono).toBe(T0 + 10_000 + 3 * MINUTE_MS);
   });
 
-  it("double déclenchement : la fin du chrono juste après « prêt » est ignorée", () => {
-    const pret = enRestitution();
-    const apres = transition(pret, { type: "TEMPS_ECOULE", maintenant: pret.debutEnregistrement! + 5 });
-    expect(apres).toBe(pret);
+  it("double déclenchement : la fin du chrono juste après « J'ai fini » est ignorée", () => {
+    const fini = transition(enPreparation(), { type: "FIN_PREPARATION" });
+    expect(transition(fini, { type: "TEMPS_ECOULE", maintenant: enPreparation().finChrono! })).toBe(fini);
   });
 
   it("après un rechargement, plus de chrono : on attend le clic", () => {
@@ -163,6 +169,7 @@ describe("restitution", () => {
     const ecrit = jouer(
       auLancement(),
       { type: "DEMARRER", maintenant: T0, mode: "ecrit" },
+      { type: "FIN_PREPARATION" },
       { type: "PRET", maintenant: T0 },
       { type: "TRANSCRIRE", texte: "mon texte" },
     );
@@ -201,15 +208,16 @@ describe("correction", () => {
       { type: "FILTRER", filtres: { domaines: ["energie"] } },
       { type: "TIRER", sujetId: "eolienne", dureeCible: 3 },
       { type: "CHOISIR_SUJET" },
-      { type: "CHOISIR_PREPARATION", minutes: 1 },
+      { type: "CHOISIR_PREPARATION", minutes: 15 },
       { type: "DEMARRER", maintenant: T0, mode: "video" },
+      { type: "FIN_PREPARATION" },
       { type: "PRET", maintenant: T0 },
       { type: "TERMINER", maintenant: T0 + 1 },
       { type: "NOUVELLE_SESSION" },
     );
     expect(reglee.phase).toBe("tirage");
     expect(reglee.filtres).toEqual({ domaines: ["energie"] });
-    expect(reglee.dureePreparation).toBe(1);
+    expect(reglee.dureePreparation).toBe(15);
     expect(reglee.sujetId).toBeNull();
   });
 });

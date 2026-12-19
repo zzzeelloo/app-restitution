@@ -11,7 +11,7 @@ const ETAPES = [
     titre: "La roue choisit",
     texte: "Une question sur un objet du quotidien : le frigo, le GPS, le micro, l'avion…",
   },
-  { titre: "1 à 3 min pour préparer", texte: "Vous trouvez votre fil : principe, mécanisme, conclusion." },
+  { titre: "15 à 30 min pour préparer", texte: "Vous construisez votre fil : principe, mécanisme, conclusion." },
   { titre: "2 à 5 min pour expliquer", texte: "Face caméra, à voix haute. Le texte est transcrit." },
   { titre: "Correction à chaud", texte: "Sur la transcription, puis la fiche des points clés." },
   { titre: "Revue à froid, 24 h après", texte: "Le son seul, l'image seule, puis les deux, notés de 1 à 5." },

@@ -67,7 +67,7 @@ export default function EcranLancement({ sujet, session, media, envoyer, envoyer
         <legend className="w-full">
           <TitreSection numero="A">Temps de préparation</TitreSection>
         </legend>
-        <div className="mt-3 grid grid-cols-3 gap-3">
+        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {DUREES_PREPARATION.map((minutes) => (
             <label key={minutes} className="option papier-survol flex-col items-start gap-1 p-4">
               <input
@@ -78,13 +78,16 @@ export default function EcranLancement({ sujet, session, media, envoyer, envoyer
                 onChange={() => envoyer({ type: "CHOISIR_PREPARATION", minutes })}
               />
               <span className="font-mono text-3xl font-semibold tabular-nums sm:text-4xl">
-                {minutes}:00
+                {minutes}
               </span>
-              <span className="text-sm">pour réfléchir</span>
+              <span className="text-sm">minutes</span>
             </label>
           ))}
         </div>
-        <p className="meta">L&apos;enregistrement démarre tout seul à la fin de la préparation.</p>
+        <p className="meta normal-case tracking-normal">
+          La caméra est coupée pendant la préparation. À la fin, un signal sonore retentit : vous
+          vous cadrez, puis vous lancez l&apos;enregistrement.
+        </p>
       </fieldset>
 
       <section className="flex flex-col gap-3">

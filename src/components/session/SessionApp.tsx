@@ -103,9 +103,11 @@ export default function SessionApp({ catalogue }: Props) {
     [],
   );
 
-  // La caméra reste allumée du lancement à la fin de l'enregistrement (on se
-  // cadre pendant la préparation), et s'éteint partout ailleurs.
-  const cameraUtile = phase === "lancement" || phase === "preparation" || phase === "restitution";
+  // La caméra sert au test (lancement), au cadrage juste avant de parler (fin de
+  // la préparation) et à l'enregistrement. Pendant les 15 à 30 min de réflexion,
+  // elle est coupée : pas de voyant allumé pour rien.
+  const cameraUtile =
+    phase === "lancement" || phase === "restitution" || (phase === "preparation" && finChrono === null);
   useEffect(() => {
     if (!cameraUtile && flux) {
       couperMedia(flux);

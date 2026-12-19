@@ -5,7 +5,8 @@
 import type { Session } from "./session";
 
 // v6 : étape 9 (préparation, vidéo, transcription, correction ; plus de recherche).
-const CLE = "restitution:session:v6";
+// v7 : préparation de 15 à 30 min au lieu de 1 à 3.
+const CLE = "restitution:session:v7";
 const PHASES = ["tirage", "lancement", "preparation", "restitution", "correction"];
 const MODES = ["video", "audio", "ecrit"];
 

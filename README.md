@@ -4,7 +4,7 @@
 
 Draw an everyday "how does it work?" question (how does a fridge make cold, how does
 a microphone turn your voice into electricity, how does an automatic rifle fire in
-bursts without any electricity…), take 1 to 3 minutes to prepare, then explain it to
+bursts without any electricity…), take 15 to 30 minutes to prepare, then explain it to
 the camera in 2, 3 or 5 minutes. Correct yourself right away on the transcript and a
 hidden answer sheet. **The recording stays locked for 24 hours**: the next day you
 review it cold, sound only, then picture only, then both, grading each on a 1–5 rubric.
@@ -17,8 +17,9 @@ really see your own habits when you watch yourself with fresh eyes.
 1. **Spin the wheel.** 50 topics in 6 domains (home, objects, transport, waves and
    digital, energy, chemistry and life). Each has a level (simple, medium, expert) that
    sets the target speaking time (2, 3 or 5 min).
-2. **Prepare (1–3 min).** A framing preview from the camera and a simple outline
-   (hook, principle, mechanism, conclusion). Recording starts by itself at the end.
+2. **Prepare (15–30 min).** A simple outline (hook, principle, mechanism, conclusion);
+   the camera stays off. A beep marks the end, then you frame yourself with a live
+   preview and start recording.
 3. **Explain.** Camera and microphone are recorded; the browser's speech recognition
    transcribes live (optional). No camera: audio only. No microphone: written answer.
    Up to 3 attempts.

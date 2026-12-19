@@ -8,8 +8,8 @@
 // presque ensemble, le second événement tombe dans la phase suivante, où il
 // est ignoré.
 //
-//   tirage ⇄ lancement → preparation → restitution → correction
-//                             ↑______________|
+//   tirage ⇄ lancement → preparation (chrono → prêt à filmer) → restitution → correction
+//                             ↑_______________________________________|
 //                  recommencer (2 fois au plus)
 //
 // La correction se fait sur la transcription et la fiche. L'enregistrement,
@@ -29,8 +29,8 @@ export type Phase = "tirage" | "lancement" | "preparation" | "restitution" | "co
  */
 export type Mode = "video" | "audio" | "ecrit";
 
-export type DureePreparation = 1 | 2 | 3;
-export const DUREES_PREPARATION: readonly DureePreparation[] = [1, 2, 3];
+export type DureePreparation = 15 | 20 | 25 | 30;
+export const DUREES_PREPARATION: readonly DureePreparation[] = [15, 20, 25, 30];
 
 /** On peut recommencer son explication 2 fois : 3 essais en tout. */
 export const MAX_RECOMMENCEMENTS = 2;
@@ -73,7 +73,9 @@ export type Evenement =
   | { type: "DEMARRER"; maintenant: number; mode: Mode }
   /** La caméra ou le micro ont fait défaut au dernier moment. */
   | { type: "CHANGER_MODE"; mode: Mode }
-  /** « Je suis prêt » avant la fin de la préparation (ou après une interruption). */
+  /** « J'ai fini de préparer » avant la fin du chrono. */
+  | { type: "FIN_PREPARATION" }
+  /** « Je commence » : la caméra est prête, l'enregistrement démarre. */
   | { type: "PRET"; maintenant: number }
   | { type: "TEMPS_ECOULE"; maintenant: number }
   | { type: "TRANSCRIRE"; texte: string }
@@ -92,7 +94,7 @@ export function nouvelleSession(precedente?: Session): Session {
     sujetId: null,
     filtres: precedente?.filtres ?? SANS_FILTRE,
     dureeCible: 3,
-    dureePreparation: precedente?.dureePreparation ?? 2,
+    dureePreparation: precedente?.dureePreparation ?? 20,
     mode: "video",
     transcriptionActive: precedente?.transcriptionActive ?? true,
     finChrono: null,
@@ -179,13 +181,15 @@ export function transition(session: Session, evenement: Evenement): Session {
       switch (evenement.type) {
         case "CHANGER_MODE":
           return { ...session, mode: evenement.mode };
+        case "FIN_PREPARATION":
+          return session.finChrono === null ? session : { ...session, finChrono: null };
         case "PRET":
-          return versRestitution(session, evenement.maintenant);
+          // Seulement une fois la préparation finie : on ne lance pas la caméra par erreur.
+          return session.finChrono === null ? versRestitution(session, evenement.maintenant) : session;
         case "TEMPS_ECOULE":
-          // Fin de la préparation : l'enregistrement démarre tout seul.
-          return chronoFini(session, evenement.maintenant)
-            ? versRestitution(session, evenement.maintenant)
-            : session;
+          // Fin de la préparation : on n'enregistre pas tout seul (après 30 min, la
+          // personne n'est peut-être plus devant l'écran). On attend « Je commence ».
+          return chronoFini(session, evenement.maintenant) ? { ...session, finChrono: null } : session;
         case "INTERRUPTION":
           // Après un rechargement, la caméra est coupée : on attend « Je suis prêt ».
           return { ...session, finChrono: null };

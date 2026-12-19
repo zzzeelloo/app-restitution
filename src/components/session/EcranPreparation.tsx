@@ -1,12 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MAX_RECOMMENCEMENTS, type Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import Fleche from "../Fleche";
 import Apercu from "./Apercu";
 import type { Envoyer, EnvoyerAvecHeure, Media } from "./SessionApp";
-import { Alerte, boutonPrincipal, Chrono, Ecran, EnTeteSujet, TitreSection } from "./ui";
+import { Alerte, boutonPrincipal, boutonSecondaire, Chrono, Ecran, EnTeteSujet, TitreSection } from "./ui";
 
 type Props = {
   sujet: Sujet;
@@ -21,7 +21,10 @@ type Props = {
 const PLAN = [
   { titre: "Accroche", texte: "La question, et pourquoi elle est surprenante." },
   { titre: "Le principe", texte: "L'idée physique ou chimique de base, en une phrase." },
-  { titre: "Le mécanisme", texte: "Les étapes, dans l'ordre : cause → effet → effet." },
+  {
+    titre: "Le mécanisme",
+    texte: "Les étapes dans l'ordre, chacune entraînant la suivante (« le gaz pousse la culasse, qui comprime le ressort, qui… »).",
+  },
   { titre: "Conclusion", texte: "Ce qu'il faut retenir, et une limite ou un exemple." },
 ];
 
@@ -37,8 +40,21 @@ export default function EcranPreparation({
   const [alerte, setAlerte] = useState<string | null>(null);
   const essai = session.recommencements + 1;
   const ecrit = session.mode === "ecrit";
-  /** Après un rechargement ou un recommencement, il n'y a plus de chrono : on attend le clic. */
+  /** Chrono fini (ou « J'ai fini »), rechargement ou recommencement : on passe au cadrage. */
   const sansChrono = session.finChrono === null;
+
+  // Fin du chrono : un bip et un titre d'onglet qui change, pour qui s'est éloigné de l'écran.
+  const avaitChrono = useRef(!sansChrono);
+  useEffect(() => {
+    if (!sansChrono || !avaitChrono.current) return;
+    avaitChrono.current = false;
+    sonner();
+    const titre = document.title;
+    document.title = "⏰ À vous ! · Culturizz";
+    return () => {
+      document.title = titre;
+    };
+  }, [sansChrono]);
   const fluxManquant = !ecrit && media.flux === null;
 
   async function commencer() {
@@ -76,10 +92,10 @@ export default function EcranPreparation({
 
       <p className="border-l-2 border-signal pl-4 font-serif text-2xl italic leading-snug">
         {sansChrono
-          ? "Quand vous êtes prêt, lancez-vous."
-          : `Réfléchissez à votre fil. À la fin du chrono, ${
-              ecrit ? "vous écrirez" : "l'enregistrement démarre tout seul"
-            } : vous aurez ${session.dureeCible} minutes.`}
+          ? ecrit
+            ? "Quand vous êtes prêt, lancez-vous."
+            : "Allumez la caméra, cadrez-vous, puis lancez-vous."
+          : `Construisez votre explication. Notes sur papier bienvenues. Ensuite, vous aurez ${session.dureeCible} minutes pour parler.`}
       </p>
       {alerte && <Alerte>{alerte}</Alerte>}
 
@@ -97,7 +113,7 @@ export default function EcranPreparation({
             ))}
           </ol>
         </section>
-        {media.flux && session.mode === "video" && (
+        {sansChrono && media.flux && session.mode === "video" && (
           <section className="flex flex-col gap-3">
             <TitreSection>Votre cadre</TitreSection>
             <Apercu flux={media.flux} />
@@ -108,14 +124,57 @@ export default function EcranPreparation({
         )}
       </div>
 
-      <button
-        type="button"
-        className={`${boutonPrincipal} self-start px-8 py-4 text-lg`}
-        onClick={commencer}
-        disabled={enCours}
-      >
-        {fluxManquant ? "Réactiver la caméra et commencer" : "Je suis prêt"} <Fleche />
-      </button>
+      {sansChrono ? (
+        <div className="flex flex-wrap gap-3">
+          {fluxManquant && (
+            <button
+              type="button"
+              className={`${boutonSecondaire} px-8 py-4 text-lg`}
+              onClick={() => media.activer(session.mode === "video")}
+              disabled={media.enCours}
+            >
+              {media.enCours ? "En attente…" : session.mode === "video" ? "Allumer la caméra" : "Allumer le micro"}
+            </button>
+          )}
+          <button
+            type="button"
+            className={`${boutonPrincipal} px-8 py-4 text-lg`}
+            onClick={commencer}
+            disabled={enCours || media.enCours}
+          >
+            {ecrit ? "Je commence" : "Lancer l'enregistrement"} <Fleche />
+          </button>
+        </div>
+      ) : (
+        <button
+          type="button"
+          className={`${boutonSecondaire} self-start`}
+          onClick={() => {
+            avaitChrono.current = false; // arrêt volontaire : pas de bip
+            envoyer({ type: "FIN_PREPARATION" });
+          }}
+        >
+          J&apos;ai fini de préparer
+        </button>
+      )}
     </Ecran>
   );
+}
+
+/** Un bip court (Web Audio), sans fichier son. Silencieux si le navigateur refuse. */
+function sonner(): void {
+  try {
+    const contexte = new AudioContext();
+    const oscillateur = contexte.createOscillator();
+    const volume = contexte.createGain();
+    oscillateur.frequency.value = 880;
+    volume.gain.setValueAtTime(0.2, contexte.currentTime);
+    volume.gain.exponentialRampToValueAtTime(0.001, contexte.currentTime + 0.8);
+    oscillateur.connect(volume).connect(contexte.destination);
+    oscillateur.start();
+    oscillateur.stop(contexte.currentTime + 0.8);
+    oscillateur.onended = () => void contexte.close();
+  } catch {
+    // pas de son : le titre de l'onglet et l'écran suffisent
+  }
 }
