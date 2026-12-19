@@ -1,0 +1,32 @@
+{
+  "id": "climatisation",
+  "domaine": "maison",
+  "niveau": "moyen",
+  "titre": "Comment la climatisation refroidit une pièce",
+  "consigne": "Expliquez comment un climatiseur rafraîchit une pièce en été.",
+  "fiche": {
+    "points_cles": [
+      "Comme un frigo : on déplace la chaleur de la pièce vers l'extérieur",
+      "Un fluide frigorigène tourne en boucle entre une unité intérieure et une unité extérieure",
+      "À l'intérieur, le fluide s'évapore et absorbe la chaleur de l'air de la pièce, soufflé par un ventilateur",
+      "Le compresseur, dehors, comprime le gaz, qui devient très chaud",
+      "L'unité extérieure rejette cette chaleur dehors (d'où l'air chaud qu'elle souffle)",
+      "En inversant le cycle, le même appareil chauffe : c'est une pompe à chaleur"
+    ],
+    "notions": [
+      "pompe à chaleur",
+      "fluide frigorigène",
+      "évaporation",
+      "compresseur"
+    ],
+    "pieges": [
+      "Croire que la clim « fabrique de l'air froid »"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Climatisation – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Climatisation"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ascenseur-securite",
+  "domaine": "transports",
+  "niveau": "moyen",
+  "titre": "Comment un ascenseur évite de tomber",
+  "consigne": "Expliquez pourquoi un ascenseur ne tombe pas, même si un câble lâche.",
+  "fiche": {
+    "points_cles": [
+      "La cabine est suspendue à plusieurs câbles, chacun capable de la porter seul",
+      "Un contrepoids équilibre la cabine : le moteur n'a à porter que la différence",
+      "Un limiteur de vitesse surveille en permanence la vitesse de la cabine",
+      "Si la cabine descend trop vite, il déclenche le parachute : des mâchoires serrent les rails et bloquent la cabine",
+      "Ce système est mécanique : il marche même sans électricité",
+      "Elisha Otis l'a présenté en 1854 en faisant couper le câble devant le public"
+    ],
+    "notions": [
+      "contrepoids",
+      "limiteur de vitesse",
+      "parachute de sécurité",
+      "redondance"
+    ],
+    "pieges": [
+      "Croire qu'un seul câble retient la cabine"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Ascenseur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ascenseur"
+    }
+  ]
+}

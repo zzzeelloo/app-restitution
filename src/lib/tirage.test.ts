@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Format, Sujet } from "./sujet";
+import type { Sujet } from "./sujet";
 import {
   basculerDomaine,
   domainesDisponibles,
@@ -8,13 +8,13 @@ import {
   tirerSujet,
 } from "./tirage";
 
-function sujet(id: string, domaine: string, format: Format = "notion"): Sujet {
-  return { id, domaine, format } as Sujet;
+function sujet(id: string, domaine: string): Sujet {
+  return { id, domaine } as Sujet;
 }
 
 const CATALOGUE = [
   sujet("infini", "mathematiques"),
-  sujet("marie-curie", "physique", "personnage"),
+  sujet("marie-curie", "physique"),
   sujet("entropie", "physique"),
   sujet("inflation", "economie"),
 ];

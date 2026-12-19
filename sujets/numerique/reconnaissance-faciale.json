@@ -1,0 +1,33 @@
+{
+  "id": "reconnaissance-faciale",
+  "domaine": "numerique",
+  "niveau": "expert",
+  "titre": "Comment le téléphone reconnaît ton visage",
+  "consigne": "Expliquez comment un téléphone se déverrouille en vous regardant, et pas avec une simple photo de vous.",
+  "fiche": {
+    "points_cles": [
+      "Certains téléphones projettent des milliers de points infrarouges invisibles sur le visage",
+      "Une caméra infrarouge mesure comment ces points se déforment : on obtient une carte en 3D du visage",
+      "Une photo, qui est plate, ne trompe donc pas ce système",
+      "Le téléphone ne garde pas la photo : il calcule une signature mathématique, stockée dans une puce sécurisée",
+      "À chaque déverrouillage, il compare la nouvelle signature avec celle enregistrée, grâce à un réseau de neurones",
+      "Les modèles avec une simple caméra 2D sont plus faciles à tromper"
+    ],
+    "notions": [
+      "infrarouge",
+      "carte de profondeur 3D",
+      "signature biométrique",
+      "puce sécurisée",
+      "réseau de neurones"
+    ],
+    "pieges": [
+      "Croire que le téléphone envoie votre visage sur Internet pour le comparer"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Reconnaissance faciale – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Reconnaissance_faciale"
+    }
+  ]
+}

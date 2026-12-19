@@ -1,0 +1,33 @@
+{
+  "id": "appareil-photo",
+  "domaine": "numerique",
+  "niveau": "moyen",
+  "titre": "Comment un appareil photo capture une image",
+  "consigne": "Expliquez comment la lumière d'une scène devient un fichier image.",
+  "fiche": {
+    "points_cles": [
+      "L'objectif, un ensemble de lentilles, concentre la lumière pour former une image nette sur le capteur (la mise au point)",
+      "Le diaphragme règle la quantité de lumière, l'obturateur le temps d'exposition",
+      "Le capteur est couvert de millions de photosites : chacun transforme la lumière reçue en charge électrique (effet photoélectrique)",
+      "Chaque photosite ne mesure que l'intensité : un filtre rouge, vert ou bleu (filtre de Bayer) donne l'information de couleur",
+      "Le processeur reconstitue les couleurs de chaque pixel et compresse le tout (par exemple en JPEG)",
+      "Avant le numérique, la pellicule faisait ce travail par une réaction chimique"
+    ],
+    "notions": [
+      "objectif",
+      "diaphragme et obturateur",
+      "capteur",
+      "pixel",
+      "filtre de Bayer"
+    ],
+    "pieges": [
+      "Croire que chaque pixel du capteur voit directement les trois couleurs"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Appareil photographique numérique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Appareil_photographique_num%C3%A9rique"
+    }
+  ]
+}

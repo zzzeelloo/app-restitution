@@ -1,0 +1,33 @@
+{
+  "id": "serrure-a-cle",
+  "domaine": "objets",
+  "niveau": "simple",
+  "titre": "Comment fonctionne une serrure à clé",
+  "consigne": "Expliquez pourquoi seule la bonne clé permet de tourner le cylindre d'une serrure.",
+  "fiche": {
+    "points_cles": [
+      "Dans une serrure à goupilles, un cylindre tourne dans un corps fixe",
+      "Des goupilles en deux parties, poussées par des ressorts, traversent le cylindre et le corps : elles le bloquent",
+      "Les goupilles sont de longueurs différentes",
+      "Les dents de la bonne clé soulèvent chaque goupille exactement jusqu'à la ligne de séparation entre cylindre et corps",
+      "Quand toutes les coupures sont alignées, le cylindre peut tourner et entraîne le pêne",
+      "Une mauvaise clé laisse au moins une goupille en travers : rien ne bouge"
+    ],
+    "notions": [
+      "cylindre",
+      "goupilles",
+      "ressorts",
+      "ligne de cisaillement",
+      "pêne"
+    ],
+    "pieges": [
+      "Croire que la clé « pousse » le pêne directement"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Serrure à goupilles – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Serrure_%C3%A0_goupilles"
+    }
+  ]
+}

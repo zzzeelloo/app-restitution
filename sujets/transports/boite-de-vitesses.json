@@ -1,0 +1,33 @@
+{
+  "id": "boite-de-vitesses",
+  "domaine": "transports",
+  "niveau": "expert",
+  "titre": "Comment fonctionne une boîte de vitesses",
+  "consigne": "Expliquez à quoi sert une boîte de vitesses et ce qui se passe quand on change de rapport.",
+  "fiche": {
+    "points_cles": [
+      "Un moteur ne tourne bien que dans une plage de régime, alors que les roues vont de l'arrêt à très vite",
+      "La boîte relie le moteur aux roues par des paires d'engrenages de tailles différentes",
+      "Petite roue qui entraîne une grande : les roues tournent moins vite mais avec plus de force (première, démarrage)",
+      "Rapports élevés : les roues tournent plus vite pour moins de force, à vitesse de croisière",
+      "L'embrayage coupe un instant le lien moteur-roues pour changer de rapport sans casser les dents",
+      "Le principe est le même que les vitesses d'un vélo"
+    ],
+    "notions": [
+      "couple",
+      "régime moteur",
+      "engrenages",
+      "rapport de démultiplication",
+      "embrayage"
+    ],
+    "pieges": [
+      "Croire qu'une vitesse élevée rend le moteur plus puissant"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Boîte de vitesses – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bo%C3%AEte_de_vitesses"
+    }
+  ]
+}

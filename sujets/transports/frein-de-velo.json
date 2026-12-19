@@ -1,0 +1,33 @@
+{
+  "id": "frein-de-velo",
+  "domaine": "transports",
+  "niveau": "simple",
+  "titre": "Comment fonctionne un frein de vélo",
+  "consigne": "Expliquez ce qui se passe entre le moment où vous serrez la poignée et celui où le vélo ralentit.",
+  "fiche": {
+    "points_cles": [
+      "Serrer la poignée tire un câble (ou pousse un liquide dans un frein hydraulique)",
+      "Le câble rapproche des patins de la jante, ou des plaquettes d'un disque fixé à la roue",
+      "Le levier démultiplie l'effort de la main",
+      "Le frottement s'oppose à la rotation de la roue",
+      "L'énergie du mouvement devient de la chaleur : la jante ou le disque chauffent",
+      "Sous la pluie, l'eau diminue le frottement : on freine moins bien"
+    ],
+    "notions": [
+      "câble",
+      "levier",
+      "frottement",
+      "énergie cinétique",
+      "chaleur"
+    ],
+    "pieges": [
+      "Oublier que l'énergie ne disparaît pas : elle devient chaleur"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Frein de vélo – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Frein_de_v%C3%A9lo"
+    }
+  ]
+}

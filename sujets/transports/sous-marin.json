@@ -1,0 +1,33 @@
+{
+  "id": "sous-marin",
+  "domaine": "transports",
+  "niveau": "moyen",
+  "titre": "Comment un sous-marin plonge puis remonte",
+  "consigne": "Expliquez comment un sous-marin peut couler volontairement, puis remonter.",
+  "fiche": {
+    "points_cles": [
+      "Un sous-marin flotte grâce à la poussée d'Archimède, comme un bateau",
+      "Il a des ballasts : de grands réservoirs qu'on remplit d'eau ou d'air",
+      "Pour plonger, on ouvre les ballasts : l'eau entre, le sous-marin devient plus lourd que l'eau qu'il déplace",
+      "Pour remonter, on chasse l'eau avec de l'air comprimé : il redevient plus léger",
+      "Entre deux eaux, il équilibre finement son poids et se dirige avec des gouvernails, comme des ailerons",
+      "La coque doit résister à une pression énorme : +1 bar tous les 10 mètres"
+    ],
+    "notions": [
+      "ballasts",
+      "poussée d'Archimède",
+      "flottabilité",
+      "air comprimé",
+      "pression de l'eau"
+    ],
+    "pieges": [
+      "Croire qu'il plonge seulement avec ses hélices"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Sous-marin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sous-marin"
+    }
+  ]
+}

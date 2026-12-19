@@ -1,0 +1,32 @@
+{
+  "id": "detecteur-de-fumee",
+  "domaine": "objets",
+  "niveau": "moyen",
+  "titre": "Comment un détecteur de fumée sent la fumée",
+  "consigne": "Expliquez comment un petit boîtier au plafond détecte un début d'incendie.",
+  "fiche": {
+    "points_cles": [
+      "Les détecteurs domestiques les plus courants sont optiques (photoélectriques)",
+      "Dans une chambre noire, une LED envoie un faisceau qui ne touche pas la cellule photoélectrique",
+      "Quand de la fumée entre, ses particules dévient (diffusent) une partie de la lumière vers la cellule",
+      "La cellule reçoit de la lumière, le circuit déclenche l'alarme",
+      "Il est au plafond car la fumée chaude monte",
+      "Les détecteurs ioniques, avec une source radioactive, sont aujourd'hui interdits dans les logements en France"
+    ],
+    "notions": [
+      "chambre optique",
+      "diffusion de la lumière",
+      "cellule photoélectrique",
+      "fumée chaude qui monte"
+    ],
+    "pieges": [
+      "Croire qu'il détecte la chaleur ou les flammes"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Détecteur de fumée – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9tecteur_de_fum%C3%A9e"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fusee-dans-le-vide",
+  "domaine": "transports",
+  "niveau": "expert",
+  "titre": "Comment une fusée avance dans le vide",
+  "consigne": "Expliquez comment une fusée peut accélérer dans l'espace alors qu'il n'y a pas d'air sur quoi s'appuyer.",
+  "fiche": {
+    "points_cles": [
+      "Troisième loi de Newton : à toute action correspond une réaction égale et opposée",
+      "La fusée éjecte des gaz très vite vers l'arrière, et les gaz poussent la fusée vers l'avant",
+      "Elle n'a pas besoin d'air pour s'appuyer : c'est comme un patineur qui lance un ballon et recule",
+      "Elle emporte son carburant et son oxygène (comburant), car il n'y en a pas dans l'espace",
+      "Les étages vides sont largués pour ne pas transporter de poids inutile",
+      "Le vide aide même : il n'y a pas de frottement de l'air"
+    ],
+    "notions": [
+      "action-réaction",
+      "quantité de mouvement",
+      "comburant",
+      "étages"
+    ],
+    "pieges": [
+      "Dire que la fusée « pousse sur l'air »"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Moteur-fusée – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Moteur-fus%C3%A9e"
+    }
+  ]
+}

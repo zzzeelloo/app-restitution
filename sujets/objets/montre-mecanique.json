@@ -1,0 +1,33 @@
+{
+  "id": "montre-mecanique",
+  "domaine": "objets",
+  "niveau": "expert",
+  "titre": "Comment une montre mécanique avance sans pile",
+  "consigne": "Expliquez d'où vient l'énergie d'une montre mécanique et comment elle garde un rythme régulier.",
+  "fiche": {
+    "points_cles": [
+      "L'énergie est stockée dans un ressort spiral enroulé, le ressort de barillet, qu'on remonte à la main ou avec une masse oscillante (montre automatique)",
+      "Le ressort se détend et entraîne un train d'engrenages qui fait tourner les aiguilles",
+      "Sans contrôle, il se déroulerait en quelques secondes : l'échappement le libère par petits pas réguliers",
+      "Le balancier, un petit volant relié à un spiral, oscille à fréquence fixe, comme un pendule",
+      "À chaque oscillation, l'échappement laisse avancer une dent : c'est le tic-tac",
+      "L'échappement redonne aussi une petite impulsion au balancier pour qu'il ne s'arrête pas"
+    ],
+    "notions": [
+      "ressort de barillet",
+      "rouage",
+      "échappement",
+      "balancier-spiral",
+      "remontage automatique"
+    ],
+    "pieges": [
+      "Confondre le ressort qui stocke l'énergie et le spiral qui règle le rythme"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Montre mécanique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Montre_m%C3%A9canique"
+    }
+  ]
+}

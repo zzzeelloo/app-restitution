@@ -1,0 +1,32 @@
+{
+  "id": "code-qr",
+  "domaine": "numerique",
+  "niveau": "simple",
+  "titre": "Comment un code QR stocke de l'information",
+  "consigne": "Expliquez comment un carré de points noirs et blancs peut contenir un lien.",
+  "fiche": {
+    "points_cles": [
+      "Chaque petit carré (module) vaut 0 ou 1 : noir ou blanc",
+      "Le texte ou le lien est traduit en une suite de 0 et de 1",
+      "Les trois grands carrés dans les coins indiquent au téléphone où est le code et dans quel sens",
+      "Le code contient aussi une correction d'erreur : de l'information en double qui permet de lire un code abîmé (jusqu'à 30 %)",
+      "La caméra photographie le code, repère la grille et lit les modules un par un",
+      "Inventé en 1994 au Japon pour suivre des pièces automobiles"
+    ],
+    "notions": [
+      "binaire",
+      "module",
+      "motifs de repérage",
+      "correction d'erreur"
+    ],
+    "pieges": [
+      "Croire que le QR code contient le site lui-même : il ne contient souvent qu'une adresse"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Code QR – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Code_QR"
+    }
+  ]
+}

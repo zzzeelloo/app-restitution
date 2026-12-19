@@ -1,0 +1,32 @@
+{
+  "id": "briquet",
+  "domaine": "objets",
+  "niveau": "simple",
+  "titre": "Comment un briquet produit une flamme",
+  "consigne": "Expliquez comment un briquet passe d'un gaz liquide à une flamme en un geste.",
+  "fiche": {
+    "points_cles": [
+      "Le réservoir contient du butane liquide sous pression",
+      "Appuyer ouvre une valve : la pression baisse, le butane redevient gaz et sort",
+      "Il faut trois éléments pour un feu : un combustible (le gaz), de l'oxygène (l'air) et de la chaleur",
+      "La chaleur vient d'une étincelle : la molette frotte une pierre (ferrocérium), ou un cristal piézoélectrique crée une petite décharge quand on le frappe",
+      "Le gaz brûle tant que la valve reste ouverte"
+    ],
+    "notions": [
+      "butane",
+      "pression",
+      "triangle du feu",
+      "pierre à briquet",
+      "piézoélectricité"
+    ],
+    "pieges": [
+      "Oublier pourquoi le gaz est liquide dans le réservoir : c'est la pression"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Briquet – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Briquet"
+    }
+  ]
+}

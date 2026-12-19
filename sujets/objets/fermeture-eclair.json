@@ -1,0 +1,32 @@
+{
+  "id": "fermeture-eclair",
+  "domaine": "objets",
+  "niveau": "simple",
+  "titre": "Comment une fermeture éclair s'ouvre et se ferme",
+  "consigne": "Expliquez comment le curseur d'une fermeture éclair accroche et décroche les dents.",
+  "fiche": {
+    "points_cles": [
+      "Deux rangées de dents en métal ou en plastique, chacune avec un creux et une bosse",
+      "Le curseur a la forme d'un Y : deux entrées en haut, une sortie en bas",
+      "En montant, il rapproche les deux rangées en biais : chaque bosse entre dans le creux de la dent d'en face",
+      "Une fois emboîtées, les dents tiennent car on ne peut pas les séparer en tirant droit",
+      "En descendant, une petite cale au centre du curseur écarte les dents une par une",
+      "Si une dent est tordue, l'emboîtement échoue et la fermeture s'ouvre derrière le curseur"
+    ],
+    "notions": [
+      "dents",
+      "curseur en Y",
+      "emboîtement",
+      "cale"
+    ],
+    "pieges": [
+      "Croire que les dents s'accrochent par aimantation ou par simple pression"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Fermeture à glissière – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fermeture_%C3%A0_glissi%C3%A8re"
+    }
+  ]
+}

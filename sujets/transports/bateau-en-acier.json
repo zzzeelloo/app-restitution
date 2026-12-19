@@ -1,0 +1,32 @@
+{
+  "id": "bateau-en-acier",
+  "domaine": "transports",
+  "niveau": "simple",
+  "titre": "Comment un bateau en acier flotte",
+  "consigne": "Expliquez pourquoi un paquebot en acier flotte alors qu'une bille d'acier coule.",
+  "fiche": {
+    "points_cles": [
+      "Poussée d'Archimède : un objet dans l'eau est poussé vers le haut par une force égale au poids de l'eau qu'il déplace",
+      "Une bille d'acier déplace très peu d'eau : son poids est plus grand que la poussée",
+      "La coque est creuse et remplie d'air : elle déplace un énorme volume d'eau",
+      "Le bateau s'enfonce jusqu'à ce que le poids de l'eau déplacée égale son poids, puis il flotte",
+      "Ce qui compte, c'est la masse volumique moyenne (acier + air), plus faible que celle de l'eau",
+      "Si l'eau entre dans la coque, l'air est remplacé, la moyenne augmente et le bateau coule"
+    ],
+    "notions": [
+      "poussée d'Archimède",
+      "masse volumique",
+      "volume déplacé",
+      "flottabilité"
+    ],
+    "pieges": [
+      "Dire que le bateau flotte parce qu'il est « léger »"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Poussée d'Archimède – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pouss%C3%A9e_d%27Archim%C3%A8de"
+    }
+  ]
+}

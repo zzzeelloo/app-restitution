@@ -1,0 +1,33 @@
+{
+  "id": "moteur-essence",
+  "domaine": "transports",
+  "niveau": "expert",
+  "titre": "Comment un moteur de voiture transforme l'essence en mouvement",
+  "consigne": "Expliquez comment l'explosion d'un peu d'essence finit par faire tourner les roues.",
+  "fiche": {
+    "points_cles": [
+      "Dans chaque cylindre, un piston monte et descend",
+      "Cycle à 4 temps : admission (air et essence entrent), compression, combustion-détente, échappement",
+      "La bougie fait une étincelle : le mélange brûle très vite et les gaz chauds poussent le piston vers le bas",
+      "La bielle et le vilebrequin transforment ce va-et-vient en rotation, comme les jambes sur un pédalier",
+      "Plusieurs cylindres décalés donnent une rotation régulière",
+      "La boîte de vitesses transmet ensuite cette rotation aux roues ; une grande partie de l'énergie part en chaleur"
+    ],
+    "notions": [
+      "piston",
+      "cycle à 4 temps",
+      "bougie",
+      "bielle et vilebrequin",
+      "rendement"
+    ],
+    "pieges": [
+      "Dire que l'essence « explose » : c'est une combustion rapide et contrôlée"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Moteur à quatre temps – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_quatre_temps"
+    }
+  ]
+}

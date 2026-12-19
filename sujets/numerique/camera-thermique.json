@@ -1,0 +1,32 @@
+{
+  "id": "camera-thermique",
+  "domaine": "numerique",
+  "niveau": "expert",
+  "titre": "Comment une caméra thermique voit la chaleur",
+  "consigne": "Expliquez comment une caméra thermique peut montrer une personne dans le noir complet.",
+  "fiche": {
+    "points_cles": [
+      "Tout objet émet un rayonnement infrarouge, d'autant plus fort qu'il est chaud",
+      "Ce rayonnement est invisible pour l'œil, mais c'est de la lumière",
+      "L'objectif est en germanium, car le verre bloque l'infrarouge thermique",
+      "Le capteur est une grille de microbolomètres : de petits éléments qui chauffent avec le rayonnement reçu, et dont la résistance électrique change",
+      "Chaque élément donne une température, transformée en fausses couleurs à l'écran",
+      "Elle voit dans le noir car elle n'a pas besoin de lumière visible, mais ne voit pas à travers les murs"
+    ],
+    "notions": [
+      "rayonnement infrarouge",
+      "corps noir",
+      "microbolomètre",
+      "fausses couleurs"
+    ],
+    "pieges": [
+      "Croire qu'elle voit à travers les murs : elle voit seulement la surface plus chaude du mur"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Caméra thermique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Cam%C3%A9ra_thermique"
+    }
+  ]
+}
