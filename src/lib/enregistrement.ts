@@ -1,7 +1,7 @@
-// Stockage des enregistrements dans IndexedDB (via idb-keyval).
+// Stockage temporaire des enregistrements (vidéo ou audio) dans IndexedDB.
 // Un enregistrement par essai de la session en cours : `essai-0`, `essai-1`,
-// `essai-2`. Quand la session est terminée, le dernier essai est recopié dans
-// l'historique (stockage-historique.ts) et ceux-ci sont effacés.
+// `essai-2`. Quand la session est terminée, le dernier essai est recopié avec
+// le passage (stockage-passages.ts) et ceux-ci sont effacés.
 
 import { clear, createStore, get, set, type UseStore } from "idb-keyval";
 
@@ -25,16 +25,16 @@ export function annoncerSauvegarde(essai: number, fin: Promise<void>): void {
   enCours.set(essai, fin);
 }
 
-export async function sauvegarderAudio(essai: number, audio: Blob): Promise<void> {
-  await set(cle(essai), audio, store());
+export async function sauvegarderEnregistrement(essai: number, media: Blob): Promise<void> {
+  await set(cle(essai), media, store());
 }
 
-export async function chargerAudio(essai: number): Promise<Blob | undefined> {
+export async function chargerEnregistrement(essai: number): Promise<Blob | undefined> {
   await enCours.get(essai);
   return get<Blob>(cle(essai), store());
 }
 
-export async function effacerAudios(): Promise<void> {
+export async function effacerEnregistrements(): Promise<void> {
   enCours.clear();
   await clear(store());
 }

@@ -4,10 +4,10 @@
 
 import type { Session } from "./session";
 
-// v5 : étape 7 (filtre par plusieurs domaines, plus de filtre par format).
-const CLE = "restitution:session:v5";
-const PHASES = ["tirage", "lancement", "recherche", "preparation", "restitution", "reecoute", "bilan"];
-const MODES = ["oral", "ecrit"];
+// v6 : étape 9 (préparation, vidéo, transcription, correction ; plus de recherche).
+const CLE = "restitution:session:v6";
+const PHASES = ["tirage", "lancement", "preparation", "restitution", "correction"];
+const MODES = ["video", "audio", "ecrit"];
 
 /**
  * Relit une sauvegarde. Renvoie null si elle est absente, illisible ou incohérente.
@@ -22,7 +22,7 @@ export function decoderSession(
     const session = JSON.parse(brut) as Session;
     if (!PHASES.includes(session.phase)) return null;
     if (!MODES.includes(session.mode)) return null;
-    if (typeof session.changementUtilise !== "boolean") return null;
+    if (typeof session.transcription !== "string") return null;
     if (!Array.isArray(session.filtres?.domaines)) return null;
     if (session.sujetId === null) {
       // Sans sujet, on ne peut être qu'au tirage.

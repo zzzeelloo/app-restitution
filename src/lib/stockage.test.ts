@@ -2,13 +2,13 @@ import { describe, expect, it } from "vitest";
 import { nouvelleSession, transition, type Session } from "./session";
 import { decoderSession } from "./stockage";
 
-const existe = (id: string) => id === "infini";
+const existe = (id: string) => id === "gps";
 const avecSujet = (sujetId: string): Session =>
-  transition(nouvelleSession(), { type: "TIRER", sujetId });
+  transition(nouvelleSession(), { type: "TIRER", sujetId, dureeCible: 5 });
 
 describe("decoderSession", () => {
   it("relit une session sauvegardée", () => {
-    const session = avecSujet("infini");
+    const session = avecSujet("gps");
     expect(decoderSession(JSON.stringify(session), existe)).toEqual(session);
   });
 
@@ -25,8 +25,13 @@ describe("decoderSession", () => {
     expect(decoderSession("{pas du json", existe)).toBeNull();
   });
 
-  it("renvoie null pour une phase inconnue", () => {
-    const session = { ...avecSujet("infini"), phase: "debat" };
+  it("renvoie null pour une phase de l'ancien format", () => {
+    const session = { ...avecSujet("gps"), phase: "recherche" };
+    expect(decoderSession(JSON.stringify(session), existe)).toBeNull();
+  });
+
+  it("renvoie null pour un mode de l'ancien format", () => {
+    const session = { ...avecSujet("gps"), mode: "oral" };
     expect(decoderSession(JSON.stringify(session), existe)).toBeNull();
   });
 
@@ -34,13 +39,8 @@ describe("decoderSession", () => {
     expect(decoderSession(JSON.stringify(avecSujet("sujet-supprime")), existe)).toBeNull();
   });
 
-  it("renvoie null pour des filtres à l'ancien format", () => {
-    const session = { ...nouvelleSession(), filtres: { domaine: null, format: null } };
-    expect(decoderSession(JSON.stringify(session), existe)).toBeNull();
-  });
-
   it("renvoie null si une phase après le tirage n'a pas de sujet", () => {
-    const session = { ...nouvelleSession(), phase: "recherche" };
+    const session = { ...nouvelleSession(), phase: "preparation" };
     expect(decoderSession(JSON.stringify(session), existe)).toBeNull();
   });
 });
