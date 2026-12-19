@@ -1,0 +1,33 @@
+{
+  "id": "chasse-d-eau",
+  "domaine": "maison",
+  "niveau": "simple",
+  "titre": "Comment une chasse d'eau se remplit puis s'arrête toute seule",
+  "consigne": "Expliquez ce qui se passe dans le réservoir quand vous tirez la chasse, jusqu'à ce que l'eau s'arrête.",
+  "fiche": {
+    "points_cles": [
+      "Appuyer soulève un clapet au fond du réservoir : l'eau tombe d'un coup dans la cuvette",
+      "La masse d'eau pousse le contenu de la cuvette dans le siphon et l'évacue",
+      "Le clapet retombe et referme le fond du réservoir",
+      "Le niveau baisse, donc le flotteur descend et ouvre le robinet d'arrivée",
+      "L'eau remonte, le flotteur aussi, et quand il atteint la bonne hauteur il ferme le robinet",
+      "Un trop-plein évite le débordement si le flotteur est mal réglé"
+    ],
+    "notions": [
+      "clapet",
+      "flotteur",
+      "robinet flotteur",
+      "siphon",
+      "trop-plein"
+    ],
+    "pieges": [
+      "Oublier le rôle du siphon, qui garde un bouchon d'eau contre les odeurs"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Chasse d'eau – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chasse_d%27eau"
+    }
+  ]
+}

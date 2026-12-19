@@ -1,19 +1,23 @@
 "use client";
 
 import { useEffect } from "react";
-import { annoncerSauvegarde, sauvegarderAudio } from "@/lib/audio";
-import { choisirFormatAudio } from "@/lib/micro";
+import { annoncerSauvegarde, sauvegarderEnregistrement } from "@/lib/enregistrement";
+import { choisirFormat, OPTIONS_ENREGISTREMENT } from "@/lib/media";
 
 /**
- * Enregistre le flux du micro tant que ce composant est affiché.
+ * Enregistre le flux (caméra + micro, ou micro seul) tant que ce composant est affiché.
  * Il n'affiche rien : il démarre l'enregistreur à l'apparition et l'arrête à la
  * disparition (fin du chrono, « J'ai terminé » ou « Recommencer »), puis
  * sauvegarde le fichier sous le numéro de l'essai.
  */
 export default function Enregistreur({ flux, essai }: { flux: MediaStream; essai: number }) {
   useEffect(() => {
-    const format = choisirFormatAudio((f) => MediaRecorder.isTypeSupported(f));
-    const enregistreur = new MediaRecorder(flux, format ? { mimeType: format } : undefined);
+    const video = flux.getVideoTracks().length > 0;
+    const format = choisirFormat(video, (f) => MediaRecorder.isTypeSupported(f));
+    const enregistreur = new MediaRecorder(flux, {
+      ...(format ? { mimeType: format } : {}),
+      ...OPTIONS_ENREGISTREMENT,
+    });
     const morceaux: Blob[] = [];
 
     let signalerFin = () => {};
@@ -25,9 +29,9 @@ export default function Enregistreur({ flux, essai }: { flux: MediaStream; essai
       if (evenement.data.size > 0) morceaux.push(evenement.data);
     };
     enregistreur.onstop = () => {
-      const audio = new Blob(morceaux, { type: enregistreur.mimeType });
-      sauvegarderAudio(essai, audio)
-        .catch(() => {}) // stockage plein ou bloqué : la réécoute dira qu'il n'y a rien
+      const media = new Blob(morceaux, { type: enregistreur.mimeType });
+      sauvegarderEnregistrement(essai, media)
+        .catch(() => {}) // stockage plein ou bloqué : le passage sera enregistré sans média
         .finally(signalerFin);
     };
 
@@ -36,7 +40,7 @@ export default function Enregistreur({ flux, essai }: { flux: MediaStream; essai
 
     return () => {
       if (enregistreur.state !== "inactive") {
-        // On prévient tout de suite : l'écran de réécoute attendra la fin de la sauvegarde.
+        // On prévient tout de suite : l'enregistrement du passage attendra la fin de la sauvegarde.
         annoncerSauvegarde(essai, fin);
         enregistreur.stop();
       }

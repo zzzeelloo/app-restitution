@@ -1,0 +1,32 @@
+{
+  "id": "lampe-dynamo",
+  "domaine": "energie",
+  "niveau": "simple",
+  "titre": "Comment une lampe torche à dynamo produit de la lumière",
+  "consigne": "Expliquez comment tourner une manivelle peut allumer une lampe.",
+  "fiche": {
+    "points_cles": [
+      "En tournant la manivelle, on fait tourner un aimant près d'une bobine de fil",
+      "Un champ magnétique qui varie dans une bobine y crée un courant : c'est l'induction",
+      "La lampe convertit donc l'énergie de nos muscles en électricité",
+      "Des engrenages font tourner l'aimant beaucoup plus vite que la manivelle",
+      "Le courant charge souvent une petite batterie, pour que la lumière dure quand on arrête",
+      "C'est le même principe que les centrales et les éoliennes, en tout petit"
+    ],
+    "notions": [
+      "induction électromagnétique",
+      "aimant",
+      "bobine",
+      "conversion d'énergie"
+    ],
+    "pieges": [
+      "Dire que la lampe « crée » de l'énergie : elle transforme celle de nos muscles"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Dynamo (électrotechnique) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Dynamo_(%C3%A9lectrotechnique)"
+    }
+  ]
+}

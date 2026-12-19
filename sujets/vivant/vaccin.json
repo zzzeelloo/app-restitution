@@ -1,0 +1,33 @@
+{
+  "id": "vaccin",
+  "domaine": "vivant",
+  "niveau": "moyen",
+  "titre": "Comment un vaccin apprend au corps à se défendre",
+  "consigne": "Expliquez ce qui se passe dans le corps après une vaccination.",
+  "fiche": {
+    "points_cles": [
+      "Le vaccin présente au corps un morceau ou une version inoffensive d'un microbe (antigène) : virus atténué ou inactivé, protéine, ou ARN messager",
+      "Le système immunitaire le repère comme étranger",
+      "Les lymphocytes B produisent des anticorps qui s'y accrochent, les lymphocytes T détruisent les cellules infectées",
+      "Après, des cellules mémoire restent dans le corps",
+      "Si le vrai microbe arrive, la réponse est rapide et forte : on n'est pas malade, ou beaucoup moins",
+      "Quand assez de gens sont vaccinés, le microbe circule moins : on protège aussi les autres (immunité collective)"
+    ],
+    "notions": [
+      "antigène",
+      "anticorps",
+      "lymphocytes",
+      "mémoire immunitaire",
+      "immunité collective"
+    ],
+    "pieges": [
+      "Dire que le vaccin contient des anticorps : c'est le corps qui les fabrique"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Vaccin – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Vaccin"
+    }
+  ]
+}

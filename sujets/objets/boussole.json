@@ -1,0 +1,33 @@
+{
+  "id": "boussole",
+  "domaine": "objets",
+  "niveau": "simple",
+  "titre": "Comment une boussole indique le nord",
+  "consigne": "Expliquez pourquoi l'aiguille d'une boussole pointe toujours dans la même direction.",
+  "fiche": {
+    "points_cles": [
+      "La Terre se comporte comme un énorme aimant : elle a un champ magnétique",
+      "Ce champ vient des mouvements du fer liquide dans le noyau terrestre",
+      "L'aiguille de la boussole est un petit aimant, libre de tourner",
+      "Elle s'aligne avec les lignes du champ magnétique terrestre et pointe vers le nord magnétique",
+      "Le nord magnétique n'est pas exactement le nord géographique, et il se déplace : c'est la déclinaison",
+      "Un aimant ou un objet en fer proche peut fausser la boussole"
+    ],
+    "notions": [
+      "champ magnétique terrestre",
+      "noyau",
+      "aimant",
+      "nord magnétique",
+      "déclinaison"
+    ],
+    "pieges": [
+      "Confondre nord magnétique et pôle Nord géographique"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Boussole – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Boussole"
+    }
+  ]
+}

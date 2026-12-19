@@ -1,0 +1,33 @@
+{
+  "id": "pile-electrique",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment une pile stocke de l'électricité",
+  "consigne": "Expliquez d'où vient le courant d'une pile et pourquoi elle finit par s'user.",
+  "fiche": {
+    "points_cles": [
+      "Une pile ne stocke pas d'électricité toute prête : elle stocke de l'énergie chimique",
+      "Elle a deux électrodes de matériaux différents (par exemple zinc et dioxyde de manganèse) séparées par un électrolyte",
+      "D'un côté une réaction libère des électrons (borne −), de l'autre une réaction en consomme (borne +)",
+      "Les électrons ne peuvent pas traverser l'électrolyte : ils passent par le circuit extérieur, c'est le courant",
+      "Quand les réactifs sont épuisés, la pile est vide",
+      "Une batterie rechargeable permet d'inverser la réaction en lui envoyant du courant"
+    ],
+    "notions": [
+      "énergie chimique",
+      "électrodes",
+      "électrolyte",
+      "oxydoréduction",
+      "batterie"
+    ],
+    "pieges": [
+      "Croire que la pile est un réservoir d'électrons qui se vide"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Pile électrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Pile_%C3%A9lectrique"
+    }
+  ]
+}

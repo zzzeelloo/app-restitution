@@ -1,0 +1,33 @@
+{
+  "id": "paiement-sans-contact",
+  "domaine": "numerique",
+  "niveau": "expert",
+  "titre": "Comment fonctionne un paiement sans contact",
+  "consigne": "Expliquez ce qui se passe quand vous posez votre carte sur le terminal pour payer.",
+  "fiche": {
+    "points_cles": [
+      "La carte contient une puce et une antenne, mais pas de pile",
+      "Le terminal émet un champ magnétique (NFC, 13,56 MHz) qui alimente la puce par induction quand la carte est à quelques centimètres",
+      "La puce et le terminal échangent des données par ce même champ",
+      "La puce génère un code à usage unique (cryptogramme) à partir de clés secrètes : copier l'échange ne permet pas de repayer",
+      "Le terminal envoie la demande à la banque, qui accepte ou refuse",
+      "Un plafond par paiement et un code demandé de temps en temps limitent la fraude"
+    ],
+    "notions": [
+      "NFC",
+      "induction",
+      "puce",
+      "cryptogramme",
+      "autorisation bancaire"
+    ],
+    "pieges": [
+      "Croire que le numéro de carte suffit pour copier un paiement sans contact"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Near-field communication – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Near-field_communication"
+    }
+  ]
+}

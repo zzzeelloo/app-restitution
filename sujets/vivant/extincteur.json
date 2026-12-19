@@ -1,0 +1,33 @@
+{
+  "id": "extincteur",
+  "domaine": "vivant",
+  "niveau": "simple",
+  "titre": "Comment un extincteur éteint un feu",
+  "consigne": "Expliquez comment un extincteur arrête un incendie, et pourquoi il en existe plusieurs sortes.",
+  "fiche": {
+    "points_cles": [
+      "Un feu a besoin de trois choses : un combustible, de l'oxygène et de la chaleur (triangle du feu)",
+      "Éteindre, c'est retirer au moins un des trois",
+      "L'eau refroidit ; la mousse recouvre le combustible et le prive d'oxygène",
+      "Le CO2 chasse l'oxygène et refroidit : idéal sur les appareils électriques",
+      "La poudre bloque les réactions chimiques de la flamme",
+      "Il faut le bon extincteur selon le feu : pas d'eau sur l'huile ou l'électricité"
+    ],
+    "notions": [
+      "triangle du feu",
+      "classes de feu",
+      "CO2",
+      "poudre",
+      "mousse"
+    ],
+    "pieges": [
+      "Jeter de l'eau sur une poêle d'huile en feu : l'huile est projetée et le feu grossit"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Extincteur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Extincteur"
+    }
+  ]
+}

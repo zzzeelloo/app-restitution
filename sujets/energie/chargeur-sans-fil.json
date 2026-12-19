@@ -1,0 +1,33 @@
+{
+  "id": "chargeur-sans-fil",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment le chargeur sans fil recharge ton téléphone",
+  "consigne": "Expliquez comment un téléphone posé sur un socle se recharge sans câble.",
+  "fiche": {
+    "points_cles": [
+      "Le socle contient une bobine parcourue par un courant alternatif : elle crée un champ magnétique qui varie",
+      "Le téléphone contient aussi une bobine",
+      "Le champ variable traverse la bobine du téléphone et y crée un courant : c'est l'induction, comme dans un transformateur",
+      "Ce courant est redressé puis charge la batterie",
+      "Il faut que les deux bobines soient très proches et bien alignées",
+      "Une partie de l'énergie se perd en chaleur : c'est moins efficace qu'un câble"
+    ],
+    "notions": [
+      "induction",
+      "bobine",
+      "courant alternatif",
+      "transformateur",
+      "norme Qi"
+    ],
+    "pieges": [
+      "Croire que l'électricité passe « dans l'air » comme le wifi sur de grandes distances"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Recharge sans fil – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Recharge_sans_fil"
+    }
+  ]
+}

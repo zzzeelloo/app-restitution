@@ -1,0 +1,33 @@
+{
+  "id": "eolienne",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment une éolienne produit de l'électricité",
+  "consigne": "Expliquez comment le vent devient du courant électrique.",
+  "fiche": {
+    "points_cles": [
+      "Le vent pousse les pales, dont la forme fonctionne comme une aile d'avion",
+      "Les pales font tourner un axe, lentement (une quinzaine de tours par minute)",
+      "Un multiplicateur (ou un générateur spécial) augmente la vitesse de rotation",
+      "L'axe fait tourner un alternateur : des aimants qui tournent près de bobines créent un courant (induction)",
+      "L'éolienne s'oriente face au vent et se met en sécurité si le vent est trop fort",
+      "Elle ne produit que quand il y a du vent : production variable, qu'il faut compléter"
+    ],
+    "notions": [
+      "énergie cinétique du vent",
+      "pale",
+      "alternateur",
+      "induction",
+      "intermittence"
+    ],
+    "pieges": [
+      "Croire que l'éolienne produit en permanence"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Éolienne – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89olienne"
+    }
+  ]
+}

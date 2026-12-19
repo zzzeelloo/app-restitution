@@ -1,52 +1,43 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { effacerAudios } from "@/lib/audio";
-import { couperMicro, demanderMicro, type StatutMicro } from "@/lib/micro";
-import type { DureeRestitution, Session } from "@/lib/session";
+import { useSyncExternalStore } from "react";
+import { DUREES_PREPARATION, type Mode, type Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
 import Fleche from "../Fleche";
+import Apercu from "./Apercu";
 import Jauge from "./Jauge";
-import type { Envoyer, EnvoyerAvecHeure } from "./SessionApp";
+import { nettoyerEssais, type Envoyer, type EnvoyerAvecHeure, type Media } from "./SessionApp";
 import {
   Alerte,
+  Annotation,
   BadgesSujet,
   boutonPrincipal,
   boutonSecondaire,
-  ConseilPapier,
   Ecran,
   EnTeteSujet,
   TitreSection,
 } from "./ui";
-
-const DUREES: DureeRestitution[] = [2, 5];
+import { reconnaissanceDisponible } from "./useReconnaissanceVocale";
 
 type Props = {
   sujet: Sujet;
   session: Session;
+  media: Media;
   envoyer: Envoyer;
   envoyerAvecHeure: EnvoyerAvecHeure;
 };
 
-export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeure }: Props) {
-  const [statut, setStatut] = useState<StatutMicro>("inconnu");
-  const [flux, setFlux] = useState<MediaStream | null>(null);
-  const [demandeEnCours, setDemandeEnCours] = useState(false);
+const pasDAbonnement = () => () => {};
 
-  // Le micro ne sert ici qu'au test : on le coupe en quittant l'écran.
-  useEffect(() => () => couperMicro(flux), [flux]);
+export default function EcranLancement({ sujet, session, media, envoyer, envoyerAvecHeure }: Props) {
+  const { statut, flux } = media;
+  // Lu côté navigateur seulement (au build, `window` n'existe pas).
+  const transcriptionPossible = useSyncExternalStore(pasDAbonnement, reconnaissanceDisponible, () => false);
 
-  async function testerMicro() {
-    setDemandeEnCours(true);
-    const resultat = await demanderMicro();
-    setDemandeEnCours(false);
-    setStatut(resultat.statut);
-    setFlux(resultat.statut === "autorise" ? resultat.flux : null);
-  }
+  const mode: Mode = statut === "video" ? "video" : statut === "audio" ? "audio" : "ecrit";
 
   function demarrer() {
-    void effacerAudios(); // enregistrements d'une session précédente
-    const mode = statut === "autorise" ? "oral" : "ecrit";
+    nettoyerEssais();
     envoyerAvecHeure((maintenant) => ({ type: "DEMARRER", maintenant, mode }));
   }
 
@@ -65,66 +56,89 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         </div>
         <BadgesSujet sujet={sujet} />
         <EnTeteSujet titre={sujet.titre} consigne={sujet.consigne} />
+        <p>
+          Vous aurez <strong>{session.dureeCible} minutes</strong> pour l&apos;expliquer à voix haute,
+          comme à quelqu&apos;un qui n&apos;y connaît rien. La fiche de réponse reste cachée
+          jusqu&apos;à la fin.
+        </p>
       </header>
 
       <fieldset className="flex flex-col gap-3">
         <legend className="w-full">
-          <TitreSection numero="A">Durée de votre restitution orale</TitreSection>
+          <TitreSection numero="A">Temps de préparation</TitreSection>
         </legend>
-        <div className="mt-3 grid grid-cols-2 gap-3">
-          {DUREES.map((duree) => (
-            <label key={duree} className="option papier-survol flex-col items-start gap-1 p-4">
+        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {DUREES_PREPARATION.map((minutes) => (
+            <label key={minutes} className="option papier-survol flex-col items-start gap-1 p-4">
               <input
                 type="radio"
-                name="duree"
+                name="preparation"
                 className="sr-only"
-                checked={session.dureeRestitution === duree}
-                onChange={() => envoyer({ type: "CHOISIR_DUREE", duree })}
+                checked={session.dureePreparation === minutes}
+                onChange={() => envoyer({ type: "CHOISIR_PREPARATION", minutes })}
               />
-              <span className="font-mono text-4xl font-semibold tabular-nums">{duree}:00</span>
-              <span className="text-sm">minutes pour raconter</span>
+              <span className="font-mono text-3xl font-semibold tabular-nums sm:text-4xl">
+                {minutes}
+              </span>
+              <span className="text-sm">minutes</span>
             </label>
           ))}
         </div>
+        <p className="meta normal-case tracking-normal">
+          La caméra est coupée pendant la préparation. À la fin, un signal sonore retentit : vous
+          vous cadrez, puis vous lancez l&apos;enregistrement.
+        </p>
       </fieldset>
 
       <section className="flex flex-col gap-3">
-        <TitreSection numero="B">Micro</TitreSection>
+        <TitreSection numero="B">Caméra et micro</TitreSection>
         {statut === "inconnu" && (
           <>
             <p>
-              Votre restitution sera enregistrée pour que vous puissiez la réécouter. Elle reste
-              sur votre appareil.
+              Vous serez filmé pour vous revoir plus tard. La vidéo reste sur cet appareil, rien
+              n&apos;est envoyé en ligne.
             </p>
             <button
               type="button"
               className={`${boutonSecondaire} self-start`}
-              onClick={testerMicro}
-              disabled={demandeEnCours}
+              onClick={() => media.activer()}
+              disabled={media.enCours}
             >
-              {demandeEnCours ? "En attente de votre accord…" : "Activer et tester le micro"}
+              {media.enCours ? "En attente de votre accord…" : "Activer la caméra et le micro"}
             </button>
           </>
         )}
-        {statut === "autorise" && (
+        {(statut === "video" || statut === "audio") && (
           <>
             <p className="flex items-center gap-2 font-medium">
               <span className="font-mono text-document-fonce" aria-hidden>
                 ✓
               </span>
-              Micro activé. Parlez : la barre doit bouger.
+              {statut === "video"
+                ? "Caméra et micro activés. Cadrez-vous et parlez : la barre doit bouger."
+                : "Micro activé, sans caméra : vous ferez seulement la revue audio."}
             </p>
+            {flux && <Apercu flux={flux} className="max-w-sm" />}
             <Jauge flux={flux} />
+            {statut === "audio" && (
+              <button
+                type="button"
+                className="lien self-start text-sm"
+                onClick={() => media.activer()}
+              >
+                Réessayer avec la caméra
+              </button>
+            )}
           </>
         )}
         {statut === "refuse" && (
           <>
             <Alerte>
-              L&apos;accès au micro est bloqué. Pour l&apos;autoriser, cliquez sur l&apos;icône à
-              gauche de l&apos;adresse du site, puis réessayez. Sinon, vous ferez votre restitution
-              à l&apos;écrit.
+              L&apos;accès au micro est bloqué. Pour l&apos;autoriser, touchez l&apos;icône à gauche
+              de l&apos;adresse du site, puis réessayez. Sinon, vous écrirez votre explication (sans
+              revue audio ni vidéo).
             </Alerte>
-            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+            <button type="button" className={`${boutonSecondaire} self-start`} onClick={() => media.activer()}>
               Réessayer
             </button>
           </>
@@ -132,30 +146,62 @@ export default function EcranLancement({ sujet, session, envoyer, envoyerAvecHeu
         {statut === "absent" && (
           <>
             <Alerte>
-              Aucun micro utilisable n&apos;a été trouvé. Vous ferez votre restitution à
-              l&apos;écrit.
+              Aucun micro utilisable n&apos;a été trouvé. Vous écrirez votre explication (sans revue
+              audio ni vidéo).
             </Alerte>
-            <button type="button" className={`${boutonSecondaire} self-start`} onClick={testerMicro}>
+            <button type="button" className={`${boutonSecondaire} self-start`} onClick={() => media.activer()}>
               Réessayer
             </button>
           </>
         )}
       </section>
 
-      <div className="flex flex-col gap-3">
-        <p>Vous avez ensuite 30 minutes pour chercher, sans IA. Vous pouvez finir plus tôt.</p>
-        <ConseilPapier />
-      </div>
+      {mode !== "ecrit" && (
+        <section className="flex flex-col gap-3">
+          <TitreSection numero="C">Transcription</TitreSection>
+          {transcriptionPossible ? (
+            <>
+              <label className="option items-start gap-3 p-3">
+                <input
+                  type="checkbox"
+                  className="mt-1"
+                  checked={session.transcriptionActive}
+                  onChange={(e) => envoyer({ type: "CHOISIR_TRANSCRIPTION", active: e.target.checked })}
+                />
+                <span>
+                  Transcrire ce que je dis, pour me corriger sur le texte juste après.
+                  <span className="meta mt-1 block normal-case tracking-normal">
+                    La reconnaissance vocale est celle du navigateur : sur Chrome, le son passe par
+                    les serveurs de Google pour être transcrit. La vidéo, elle, reste sur votre
+                    appareil.
+                  </span>
+                </span>
+              </label>
+            </>
+          ) : (
+            <p className="meta normal-case tracking-normal">
+              Ce navigateur ne sait pas transcrire la voix (c&apos;est le cas de Firefox). Après
+              l&apos;enregistrement, vous noterez de mémoire ce que vous avez dit. Chrome, Edge ou
+              Safari savent le faire.
+            </p>
+          )}
+        </section>
+      )}
+
+      <Annotation>
+        Après l&apos;enregistrement, vous vous corrigez sur la transcription et la fiche. La vidéo,
+        elle, reste verrouillée 24 h : on se juge beaucoup mieux à froid.
+      </Annotation>
 
       <button
         type="button"
         className={`${boutonPrincipal} self-start px-8 py-4 text-lg`}
         onClick={demarrer}
-        disabled={statut === "inconnu"}
+        disabled={statut === "inconnu" || media.enCours}
       >
-        {statut === "inconnu" || statut === "autorise"
-          ? "Démarrer les 30 minutes"
-          : "Démarrer (restitution à l'écrit)"}{" "}
+        {mode === "ecrit" && statut !== "inconnu"
+          ? "Commencer (explication écrite)"
+          : `Lancer les ${session.dureePreparation} min de préparation`}{" "}
         <Fleche />
       </button>
     </Ecran>

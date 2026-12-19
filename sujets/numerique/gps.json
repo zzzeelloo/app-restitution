@@ -1,0 +1,33 @@
+{
+  "id": "gps",
+  "domaine": "numerique",
+  "niveau": "expert",
+  "titre": "Comment un GPS sait où tu es",
+  "consigne": "Expliquez comment votre téléphone trouve sa position à quelques mètres près.",
+  "fiche": {
+    "points_cles": [
+      "Une trentaine de satellites tournent autour de la Terre et envoient en continu leur position et l'heure exacte",
+      "Ils embarquent des horloges atomiques très précises",
+      "Le téléphone ne fait qu'écouter : il calcule le temps mis par chaque signal pour arriver, donc sa distance à chaque satellite",
+      "Avec au moins 4 satellites, on trouve un seul point possible (trilatération) ; le 4e sert à corriger l'horloge du téléphone",
+      "Une erreur d'un millionième de seconde fait une erreur d'environ 300 mètres",
+      "La relativité doit être prise en compte : sans correction, l'erreur grossirait de plusieurs kilomètres par jour"
+    ],
+    "notions": [
+      "satellite",
+      "horloge atomique",
+      "trilatération",
+      "vitesse de la lumière",
+      "relativité"
+    ],
+    "pieges": [
+      "Croire que le téléphone envoie sa position au satellite"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Global Positioning System – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System"
+    }
+  ]
+}

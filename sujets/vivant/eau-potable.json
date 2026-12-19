@@ -1,0 +1,33 @@
+{
+  "id": "eau-potable",
+  "domaine": "vivant",
+  "niveau": "moyen",
+  "titre": "Comment l'eau devient potable au robinet",
+  "consigne": "Expliquez le trajet de l'eau entre la rivière ou la nappe et votre robinet.",
+  "fiche": {
+    "points_cles": [
+      "L'eau est prélevée dans une rivière, un lac ou une nappe souterraine",
+      "Le dégrillage et le tamisage retirent les gros déchets",
+      "On ajoute un produit qui agglomère les petites particules en flocons (floculation), qui tombent au fond (décantation)",
+      "L'eau passe à travers des filtres de sable, parfois de charbon actif contre les goûts et les polluants",
+      "Elle est désinfectée (chlore, ozone ou ultraviolets) pour tuer les microbes",
+      "Elle est stockée en hauteur (châteaux d'eau) et contrôlée régulièrement avant d'arriver au robinet"
+    ],
+    "notions": [
+      "captage",
+      "floculation et décantation",
+      "filtration",
+      "désinfection",
+      "château d'eau"
+    ],
+    "pieges": [
+      "Croire que l'eau du robinet est simplement filtrée"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Eau potable – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Eau_potable"
+    }
+  ]
+}

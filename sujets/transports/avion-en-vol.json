@@ -1,0 +1,33 @@
+{
+  "id": "avion-en-vol",
+  "domaine": "transports",
+  "niveau": "expert",
+  "titre": "Comment un avion tient en l'air",
+  "consigne": "Expliquez comment un avion de plusieurs centaines de tonnes reste en l'air.",
+  "fiche": {
+    "points_cles": [
+      "Quatre forces : le poids, la portance, la poussée des moteurs et la traînée de l'air",
+      "Les moteurs ne soulèvent pas l'avion : ils le font avancer vite",
+      "C'est l'aile qui crée la portance : sa forme et son inclinaison (angle d'attaque) dévient l'air vers le bas",
+      "En déviant l'air vers le bas, l'aile est poussée vers le haut (action-réaction) ; la pression est plus basse au-dessus qu'en dessous",
+      "La portance augmente avec la vitesse : c'est pour ça qu'il faut une longue piste pour décoller",
+      "Si l'angle est trop fort, l'air décroche de l'aile et la portance s'effondre (décrochage)"
+    ],
+    "notions": [
+      "portance",
+      "angle d'attaque",
+      "traînée",
+      "poussée",
+      "décrochage"
+    ],
+    "pieges": [
+      "Réciter la théorie du « temps de transit égal » (l'air du dessus devrait rejoindre l'air du dessous) : elle est fausse"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Portance (mécanique des fluides) – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Portance_(m%C3%A9canique_des_fluides)"
+    }
+  ]
+}

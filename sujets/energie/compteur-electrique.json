@@ -1,0 +1,32 @@
+{
+  "id": "compteur-electrique",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment un compteur électrique mesure ta consommation",
+  "consigne": "Expliquez ce que mesure le compteur électrique et comment.",
+  "fiche": {
+    "points_cles": [
+      "Le compteur mesure l'énergie consommée, en kilowattheures (kWh), pas le courant à un instant",
+      "La puissance est le produit tension × intensité (en watts)",
+      "Le compteur mesure en continu la tension et l'intensité du courant qui entre dans le logement",
+      "Il multiplie les deux et additionne au fil du temps : énergie = puissance × durée",
+      "Un appareil de 1 000 W allumé une heure consomme 1 kWh",
+      "Les anciens compteurs avaient un disque qui tournait plus vite quand on consommait plus ; les compteurs communicants envoient les relevés à distance"
+    ],
+    "notions": [
+      "énergie (kWh)",
+      "puissance (W)",
+      "tension",
+      "intensité"
+    ],
+    "pieges": [
+      "Confondre puissance (watts) et énergie consommée (kilowattheures)"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Compteur électrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Compteur_%C3%A9lectrique"
+    }
+  ]
+}

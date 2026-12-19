@@ -1,0 +1,33 @@
+{
+  "id": "thermos",
+  "domaine": "maison",
+  "niveau": "simple",
+  "titre": "Comment un thermos garde le chaud et le froid",
+  "consigne": "Expliquez comment une bouteille isotherme garde un café chaud pendant des heures.",
+  "fiche": {
+    "points_cles": [
+      "La chaleur passe de trois façons : conduction (contact), convection (mouvements d'air ou de liquide) et rayonnement",
+      "Le thermos a deux parois séparées par du vide",
+      "Sans matière dans le vide, ni conduction ni convection",
+      "Les parois sont souvent argentées ou polies : elles renvoient le rayonnement",
+      "Le bouchon limite les pertes par le haut, le point faible",
+      "Le même principe garde le froid : il ralentit la chaleur dans les deux sens"
+    ],
+    "notions": [
+      "conduction",
+      "convection",
+      "rayonnement",
+      "vide",
+      "isolation"
+    ],
+    "pieges": [
+      "Croire que le thermos « produit » du chaud ou du froid"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Bouteille isotherme – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Bouteille_isotherme"
+    }
+  ]
+}

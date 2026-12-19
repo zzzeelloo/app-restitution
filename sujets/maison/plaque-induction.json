@@ -1,0 +1,33 @@
+{
+  "id": "plaque-induction",
+  "domaine": "maison",
+  "niveau": "expert",
+  "titre": "Comment une plaque à induction chauffe la casserole mais pas ta main",
+  "consigne": "Expliquez pourquoi une plaque à induction chauffe la casserole tout en restant presque froide.",
+  "fiche": {
+    "points_cles": [
+      "Sous la vitre, une bobine parcourue par un courant alternatif rapide crée un champ magnétique qui varie",
+      "Ce champ crée des courants électriques directement dans le fond métallique de la casserole (courants de Foucault)",
+      "Ces courants chauffent le métal par effet Joule : c'est la casserole elle-même qui chauffe",
+      "Il faut un métal magnétique (fonte, acier) : l'aluminium ou le verre ne marchent pas sans fond adapté",
+      "La main n'est pas conductrice comme le métal : il ne s'y crée pas de courant",
+      "La vitre ne chauffe que par contact avec la casserole chaude"
+    ],
+    "notions": [
+      "induction",
+      "courant alternatif",
+      "courants de Foucault",
+      "effet Joule",
+      "matériau ferromagnétique"
+    ],
+    "pieges": [
+      "Croire que la plaque chauffe puis transmet la chaleur, comme une plaque classique"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Plaque à induction – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Plaque_%C3%A0_induction"
+    }
+  ]
+}

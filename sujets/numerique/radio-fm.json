@@ -1,0 +1,33 @@
+{
+  "id": "radio-fm",
+  "domaine": "numerique",
+  "niveau": "moyen",
+  "titre": "Comment la radio FM transporte la musique",
+  "consigne": "Expliquez comment la musique d'une station arrive jusqu'à votre poste de radio.",
+  "fiche": {
+    "points_cles": [
+      "Au studio, le micro transforme le son en signal électrique",
+      "L'émetteur produit une onde radio porteuse, à une fréquence fixe (par exemple 98,2 MHz)",
+      "FM veut dire modulation de fréquence : on fait varier légèrement la fréquence de la porteuse au rythme du son",
+      "L'antenne émet l'onde ; l'antenne du poste la capte",
+      "Le poste se règle sur la fréquence de la station, en retire les variations et retrouve le signal sonore",
+      "Le haut-parleur le transforme en son ; la FM résiste mieux aux parasites que l'AM (modulation d'amplitude)"
+    ],
+    "notions": [
+      "onde porteuse",
+      "modulation de fréquence",
+      "antenne",
+      "démodulation",
+      "AM et FM"
+    ],
+    "pieges": [
+      "Croire que l'onde radio est du son : c'est une onde électromagnétique"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Modulation de fréquence – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Modulation_de_fr%C3%A9quence"
+    }
+  ]
+}

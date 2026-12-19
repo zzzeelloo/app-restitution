@@ -1,0 +1,32 @@
+{
+  "id": "savon-et-graisse",
+  "domaine": "vivant",
+  "niveau": "simple",
+  "titre": "Comment le savon enlève la graisse",
+  "consigne": "Expliquez pourquoi l'eau seule n'enlève pas la graisse, et ce que le savon change.",
+  "fiche": {
+    "points_cles": [
+      "L'eau et l'huile ne se mélangent pas",
+      "Une molécule de savon a deux bouts : une tête qui aime l'eau (hydrophile) et une queue qui aime le gras (hydrophobe)",
+      "Les queues plongent dans la graisse, les têtes restent tournées vers l'eau",
+      "Les molécules entourent les gouttes de graisse et forment de petites boules, les micelles",
+      "Les micelles restent dans l'eau et partent au rinçage",
+      "Le savon casse aussi l'enveloppe grasse de certains virus"
+    ],
+    "notions": [
+      "hydrophile",
+      "hydrophobe",
+      "tensioactif",
+      "micelle"
+    ],
+    "pieges": [
+      "Croire que le savon « dissout » la graisse comme le sucre dans l'eau"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Savon – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Savon"
+    }
+  ]
+}

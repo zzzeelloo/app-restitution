@@ -24,53 +24,65 @@ function dossierAvec(fichiers: Record<string, unknown>): string {
 }
 
 const VALIDE = {
-  id: "infini",
-  famille: "sciences",
-  domaine: "mathematiques",
-  format: "notion",
-  titre: "L'infini",
+  id: "refrigerateur",
+  domaine: "maison",
+  niveau: "moyen",
+  titre: "Comment un frigo produit du froid",
   consigne: "Expliquez.",
-  niveau: 2,
-  references: [{ titre: "Wikipédia", url: "https://fr.wikipedia.org/wiki/Infini", licence: "CC BY-SA", a_lire: "Tout" }],
-  corrige: { points_cles: ["a", "b", "c"], notions: ["n"], pieges: [], pour_aller_plus_loin: [] },
+  fiche: { points_cles: ["a", "b", "c", "d"], notions: ["n"], pieges: [] },
+  references: [{ titre: "Wikipédia", url: "https://fr.wikipedia.org/wiki/R%C3%A9frig%C3%A9rateur" }],
 };
 
 describe("chargerCatalogue", () => {
   it("lit un sujet valide", () => {
-    const racine = dossierAvec({ "mathematiques/infini.json": VALIDE });
-    expect(chargerCatalogue(racine).map((s) => s.id)).toEqual(["infini"]);
+    const racine = dossierAvec({ "maison/refrigerateur.json": VALIDE });
+    expect(chargerCatalogue(racine).map((s) => s.id)).toEqual(["refrigerateur"]);
   });
 
-  it("refuse un format inconnu", () => {
-    const racine = dossierAvec({ "mathematiques/infini.json": { ...VALIDE, format: "debat" } });
-    expect(() => chargerCatalogue(racine)).toThrow(/format/);
+  it("refuse un niveau inconnu", () => {
+    const racine = dossierAvec({ "maison/refrigerateur.json": { ...VALIDE, niveau: "facile" } });
+    expect(() => chargerCatalogue(racine)).toThrow(/niveau/);
+  });
+
+  it("refuse une fiche avec moins de 4 points clés", () => {
+    const fiche = { ...VALIDE.fiche, points_cles: ["a", "b", "c"] };
+    const racine = dossierAvec({ "maison/refrigerateur.json": { ...VALIDE, fiche } });
+    expect(() => chargerCatalogue(racine)).toThrow(/points_cles/);
   });
 
   it("refuse un champ en trop (faute de frappe)", () => {
-    const racine = dossierAvec({ "mathematiques/infini.json": { ...VALIDE, titr: "x" } });
+    const racine = dossierAvec({ "maison/refrigerateur.json": { ...VALIDE, titr: "x" } });
     expect(() => chargerCatalogue(racine)).toThrow(/titr/);
   });
 
   it("refuse un id différent du nom de fichier", () => {
-    const racine = dossierAvec({ "mathematiques/autre.json": VALIDE });
+    const racine = dossierAvec({ "maison/autre.json": VALIDE });
     expect(() => chargerCatalogue(racine)).toThrow(/attendu "autre"/);
   });
 
   it("refuse un domaine différent du dossier", () => {
-    const racine = dossierAvec({ "physique/infini.json": VALIDE });
-    expect(() => chargerCatalogue(racine)).toThrow(/attendu "physique"/);
+    const racine = dossierAvec({ "energie/refrigerateur.json": VALIDE });
+    expect(() => chargerCatalogue(racine)).toThrow(/attendu "energie"/);
   });
 
   it("refuse un JSON illisible", () => {
-    const racine = dossierAvec({ "mathematiques/infini.json": "{ pas du json" });
+    const racine = dossierAvec({ "maison/refrigerateur.json": "{ pas du json" });
     expect(() => chargerCatalogue(racine)).toThrow(/JSON illisible/);
   });
 
   it("liste toutes les erreurs d'un coup", () => {
     const racine = dossierAvec({
-      "mathematiques/infini.json": { ...VALIDE, niveau: 7 },
-      "physique/entropie.json": { ...VALIDE, id: "entropie", domaine: "physique", references: [] },
+      "energie/eolienne.json": { ...VALIDE, id: "eolienne", domaine: "energie", titre: "" },
+      "maison/refrigerateur.json": { ...VALIDE, niveau: 7 },
     });
-    expect(() => chargerCatalogue(racine)).toThrow(/niveau[\s\S]*references/);
+    expect(() => chargerCatalogue(racine)).toThrow(/titre[\s\S]*niveau/);
+  });
+});
+
+describe("le vrai catalogue, contenu", () => {
+  it("a 50 sujets, chacun avec au moins 4 points clés", () => {
+    const sujets = chargerCatalogue();
+    expect(sujets).toHaveLength(50);
+    for (const sujet of sujets) expect(sujet.fiche.points_cles.length).toBeGreaterThanOrEqual(4);
   });
 });

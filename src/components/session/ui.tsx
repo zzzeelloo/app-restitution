@@ -4,7 +4,8 @@
 import type { CSSProperties, ReactNode } from "react";
 import { formaterDuree } from "@/lib/chrono";
 import { couleurDomaine } from "@/lib/couleurs";
-import { LIBELLES_FORMAT, libelleDomaine } from "@/lib/libelles";
+import { libelleDomaine } from "@/lib/libelles";
+import { DUREE_CIBLE, LIBELLES_NIVEAU } from "@/lib/niveaux";
 import type { Sujet } from "@/lib/sujet";
 
 export const boutonPrincipal = "btn btn-principal";
@@ -31,20 +32,6 @@ export function TitreSection({ numero, children }: { numero?: string; children: 
       {numero && <span className="font-mono text-sm font-medium text-signal-fonce">{numero}</span>}
       {children}
     </h2>
-  );
-}
-
-/** Les notes de recherche, visibles mais plus modifiables (préparation, restitution). */
-export function NotesEnLecture({ notes }: { notes: string }) {
-  return (
-    <section className="flex flex-col gap-3">
-      <TitreSection>Vos notes</TitreSection>
-      {notes.trim() ? (
-        <p className="carte whitespace-pre-wrap font-mono text-sm leading-relaxed">{notes}</p>
-      ) : (
-        <p className="meta">Pas de notes dans l&apos;app.</p>
-      )}
-    </section>
   );
 }
 
@@ -96,13 +83,13 @@ export function EtiquetteDomaine({ domaine }: { domaine: string }) {
   );
 }
 
-/** Domaine et format du sujet, en petites étiquettes. */
-export function BadgesSujet({ sujet }: { sujet: Sujet }) {
+/** Domaine, niveau et temps de parole visé, en petites étiquettes. */
+export function BadgesSujet({ sujet }: { sujet: Pick<Sujet, "domaine" | "niveau"> }) {
   return (
     <p className="flex flex-wrap items-center gap-2">
       <EtiquetteDomaine domaine={sujet.domaine} />
       <span className="border border-encre px-2 py-0.5 font-mono text-xs uppercase tracking-wider">
-        {LIBELLES_FORMAT[sujet.format]}
+        {LIBELLES_NIVEAU[sujet.niveau]} · {DUREE_CIBLE[sujet.niveau]} min
       </span>
     </p>
   );
@@ -114,14 +101,6 @@ export function Annotation({ children }: { children: ReactNode }) {
     <p className="border-l-2 border-signal pl-3 font-serif text-lg italic leading-snug">
       {children}
     </p>
-  );
-}
-
-export function ConseilPapier() {
-  return (
-    <Annotation>
-      Conseil : prenez vos notes sur papier, on retient mieux ce qu&apos;on écrit à la main.
-    </Annotation>
   );
 }
 

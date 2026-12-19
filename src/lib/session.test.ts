@@ -1,342 +1,234 @@
 import { describe, expect, it } from "vitest";
-import { DUREE_RECHERCHE_MS, MINUTE_MS } from "./chrono";
-import {
-  DELAI_CHANGEMENT_MS,
-  nouvelleSession,
-  peutChangerSujet,
-  transition,
-  type Evenement,
-  type Mode,
-  type Session,
-} from "./session";
+import { MINUTE_MS } from "./chrono";
+import { MAX_RECOMMENCEMENTS, nouvelleSession, transition, type Evenement, type Session } from "./session";
 
-const T0 = 1_000_000;
-const FILTRES = { domaines: ["mathematiques"] };
-
-function enchainer(session: Session, ...evenements: Evenement[]): Session {
-  return evenements.reduce(transition, session);
+/** Applique une suite d'événements à partir d'une session. */
+function jouer(depart: Session, ...evenements: Evenement[]): Session {
+  return evenements.reduce(transition, depart);
 }
 
-function enLancement(): Session {
-  return enchainer(
-    nouvelleSession(FILTRES),
-    { type: "TIRER", sujetId: "infini" },
+const T0 = 1_000_000;
+
+function auLancement(): Session {
+  return jouer(
+    nouvelleSession(),
+    { type: "TIRER", sujetId: "refrigerateur", dureeCible: 3 },
     { type: "CHOISIR_SUJET" },
   );
 }
 
-function enRecherche(mode: Mode = "oral"): Session {
-  return transition(enLancement(), { type: "DEMARRER", maintenant: T0, mode });
+function enPreparation(): Session {
+  return jouer(auLancement(), { type: "DEMARRER", maintenant: T0, mode: "video" });
 }
 
-function enPreparation(mode: Mode = "oral"): Session {
-  return transition(enRecherche(mode), { type: "PRET" });
+function enRestitution(): Session {
+  return jouer(enPreparation(), { type: "FIN_PREPARATION" }, { type: "PRET", maintenant: T0 + 10_000 });
 }
 
-function enRestitution(mode: Mode = "oral"): Session {
-  return transition(enPreparation(mode), { type: "COMMENCER", maintenant: T0 + MINUTE_MS });
-}
-
-function enReecoute(): Session {
-  return transition(enRestitution(), { type: "TERMINER" });
-}
-
-function enBilan(): Session {
-  return transition(enReecoute(), { type: "VOIR_CORRIGE" });
-}
-
-describe("tirage", () => {
-  it("une nouvelle session commence au tirage, sans sujet ni chrono", () => {
-    const session = nouvelleSession();
-    expect(session.phase).toBe("tirage");
-    expect(session.sujetId).toBeNull();
-    expect(session.finChrono).toBeNull();
-    expect(session.changementUtilise).toBe(false);
+describe("tirage et lancement", () => {
+  it("le tirage garde le temps cible du sujet", () => {
+    const s = auLancement();
+    expect(s.phase).toBe("lancement");
+    expect(s.dureeCible).toBe(3);
   });
 
-  it("on peut retirer autant qu'on veut avant le chrono", () => {
-    const session = enchainer(
+  it("on ne peut pas choisir sans avoir tiré", () => {
+    const s = transition(nouvelleSession(), { type: "CHOISIR_SUJET" });
+    expect(s.phase).toBe("tirage");
+  });
+
+  it("changer de filtres retire le sujet tiré", () => {
+    const s = jouer(
       nouvelleSession(),
-      { type: "TIRER", sujetId: "infini" },
-      { type: "TIRER", sujetId: "entropie" },
-      { type: "TIRER", sujetId: "inflation" },
+      { type: "TIRER", sujetId: "gps", dureeCible: 5 },
+      { type: "FILTRER", filtres: { domaines: ["maison"] } },
     );
-    expect(session.sujetId).toBe("inflation");
-    expect(session.phase).toBe("tirage");
+    expect(s.sujetId).toBeNull();
   });
 
-  it("changer les filtres retire le sujet tiré", () => {
-    const tire = transition(nouvelleSession(), { type: "TIRER", sujetId: "infini" });
-    const session = transition(tire, { type: "FILTRER", filtres: FILTRES });
-    expect(session.filtres).toEqual(FILTRES);
-    expect(session.sujetId).toBeNull();
+  it("on choisit la préparation (15 à 30 min) et la transcription", () => {
+    const s = jouer(
+      auLancement(),
+      { type: "CHOISIR_PREPARATION", minutes: 30 },
+      { type: "CHOISIR_TRANSCRIPTION", active: false },
+    );
+    expect(s.dureePreparation).toBe(30);
+    expect(s.transcriptionActive).toBe(false);
   });
 
-  it("on ne peut pas choisir avant d'avoir tiré", () => {
-    const avant = nouvelleSession();
-    expect(transition(avant, { type: "CHOISIR_SUJET" })).toBe(avant);
-  });
-
-  it("on ne peut pas démarrer la recherche depuis le tirage", () => {
-    const avant = transition(nouvelleSession(), { type: "TIRER", sujetId: "infini" });
-    expect(transition(avant, { type: "DEMARRER", maintenant: T0, mode: "oral" })).toBe(avant);
-  });
-});
-
-describe("lancement", () => {
-  it("« Choisir ce sujet » mène au lancement", () => {
-    const session = enLancement();
-    expect(session.phase).toBe("lancement");
-    expect(session.sujetId).toBe("infini");
-  });
-
-  it("on peut revenir au tirage, en gardant le sujet tiré", () => {
-    const session = transition(enLancement(), { type: "RETOUR_AU_TIRAGE" });
-    expect(session.phase).toBe("tirage");
-    expect(session.sujetId).toBe("infini");
-  });
-
-  it("on peut choisir la durée de restitution", () => {
-    const session = transition(enLancement(), { type: "CHOISIR_DUREE", duree: 5 });
-    expect(session.dureeRestitution).toBe(5);
-  });
-
-  it("DEMARRER lance 30 minutes de recherche et fixe le mode", () => {
-    const session = enRecherche("ecrit");
-    expect(session.phase).toBe("recherche");
-    expect(session.mode).toBe("ecrit");
-    expect(session.finChrono).toBe(T0 + DUREE_RECHERCHE_MS);
-    expect(session.debut).toBe(T0);
-  });
-});
-
-describe("recherche", () => {
-  it("on peut écrire des notes", () => {
-    const session = transition(enRecherche(), { type: "ECRIRE_NOTES", notes: "Cantor" });
-    expect(session.notes).toBe("Cantor");
-  });
-
-  it("la durée ne peut plus changer une fois la recherche lancée", () => {
-    const avant = enRecherche();
-    expect(transition(avant, { type: "CHOISIR_DUREE", duree: 5 })).toBe(avant);
-  });
-
-  it("« Je suis prêt » mène à la préparation, sans chrono", () => {
-    const session = enPreparation();
-    expect(session.phase).toBe("preparation");
-    expect(session.finChrono).toBeNull();
-  });
-
-  it("un TEMPS_ECOULE arrivé trop tôt est ignoré", () => {
-    const avant = enRecherche();
-    expect(transition(avant, { type: "TEMPS_ECOULE", maintenant: T0 + 1000 })).toBe(avant);
-  });
-
-  it("la fin du chrono mène aussi à la préparation, pas directement à la restitution", () => {
-    const fin = T0 + DUREE_RECHERCHE_MS;
-    const session = transition(enRecherche(), { type: "TEMPS_ECOULE", maintenant: fin });
-    expect(session.phase).toBe("preparation");
-  });
-});
-
-describe("changement de sujet", () => {
-  const changer = (maintenant: number, sujetId = "entropie"): Evenement => ({
-    type: "CHANGER_SUJET",
-    sujetId,
-    maintenant,
-  });
-
-  it("remplace le sujet, efface les notes et relance 30 minutes", () => {
-    const avecNotes = transition(enRecherche(), { type: "ECRIRE_NOTES", notes: "Cantor" });
-    const t = T0 + 5 * MINUTE_MS;
-    const session = transition(avecNotes, changer(t));
-    expect(session.sujetId).toBe("entropie");
-    expect(session.notes).toBe("");
-    expect(session.finChrono).toBe(t + DUREE_RECHERCHE_MS);
-    expect(session.changementUtilise).toBe(true);
-    expect(session.phase).toBe("recherche");
-  });
-
-  it("n'est possible qu'une fois", () => {
-    const une = transition(enRecherche(), changer(T0 + MINUTE_MS));
-    expect(transition(une, changer(T0 + 2 * MINUTE_MS, "inflation"))).toBe(une);
-  });
-
-  it("n'est plus possible après 10 minutes de recherche", () => {
-    const avant = enRecherche();
-    expect(peutChangerSujet(avant, T0 + DELAI_CHANGEMENT_MS - 1)).toBe(true);
-    expect(peutChangerSujet(avant, T0 + DELAI_CHANGEMENT_MS)).toBe(false);
-    expect(transition(avant, changer(T0 + DELAI_CHANGEMENT_MS))).toBe(avant);
-  });
-
-  it("vers le même sujet, est ignoré", () => {
-    const avant = enRecherche();
-    expect(transition(avant, changer(T0, "infini"))).toBe(avant);
-  });
-
-  it("est impossible hors de la recherche", () => {
-    const avant = enPreparation();
-    expect(peutChangerSujet(avant, T0)).toBe(false);
-    expect(transition(avant, changer(T0))).toBe(avant);
-  });
-});
-
-describe("double déclenchement", () => {
-  it("si la fin du chrono arrive juste après « Je suis prêt », elle est ignorée", () => {
-    const apresClic = transition(enRecherche(), { type: "PRET" });
-    const apresChrono = transition(apresClic, {
-      type: "TEMPS_ECOULE",
-      maintenant: T0 + DUREE_RECHERCHE_MS,
+  it("démarrer lance le chrono de préparation", () => {
+    const s = jouer(auLancement(), { type: "CHOISIR_PREPARATION", minutes: 15 }, {
+      type: "DEMARRER",
+      maintenant: T0,
+      mode: "audio",
     });
-    expect(apresChrono).toBe(apresClic);
-    expect(apresChrono.phase).toBe("preparation");
+    expect(s.phase).toBe("preparation");
+    expect(s.mode).toBe("audio");
+    expect(s.finChrono).toBe(T0 + 15 * MINUTE_MS);
   });
 });
 
 describe("préparation", () => {
-  it("« Je commence » lance le chrono de restitution", () => {
-    const session = enRestitution();
-    expect(session.phase).toBe("restitution");
-    expect(session.finChrono).toBe(T0 + MINUTE_MS + 2 * MINUTE_MS);
+  it("à la fin du chrono, on attend « Je commence » (pas d'enregistrement automatique)", () => {
+    const fin = enPreparation().finChrono!;
+    const s = transition(enPreparation(), { type: "TEMPS_ECOULE", maintenant: fin });
+    expect(s.phase).toBe("preparation");
+    expect(s.finChrono).toBeNull();
   });
 
-  it("si le micro manque au dernier moment, on passe à l'écrit", () => {
-    const session = transition(enPreparation("oral"), { type: "PASSER_A_L_ECRIT" });
-    expect(session.mode).toBe("ecrit");
-    expect(session.phase).toBe("preparation");
+  it("un TEMPS_ECOULE en avance est ignoré", () => {
+    const s = enPreparation();
+    expect(transition(s, { type: "TEMPS_ECOULE", maintenant: T0 + 1 })).toBe(s);
   });
 
-  it("les notes ne sont plus modifiables", () => {
-    const avant = enPreparation();
-    expect(transition(avant, { type: "ECRIRE_NOTES", notes: "triche" })).toBe(avant);
+  it("« Je commence » est ignoré tant que le chrono de préparation tourne", () => {
+    const s = enPreparation();
+    expect(transition(s, { type: "PRET", maintenant: T0 + 1 })).toBe(s);
+  });
+
+  it("« J'ai fini de préparer » arrête le chrono, puis « Je commence » enregistre", () => {
+    const fini = transition(enPreparation(), { type: "FIN_PREPARATION" });
+    expect(fini.finChrono).toBeNull();
+    const s = transition(fini, { type: "PRET", maintenant: T0 + 10_000 });
+    expect(s.phase).toBe("restitution");
+    expect(s.debutEnregistrement).toBe(T0 + 10_000);
+    expect(s.finChrono).toBe(T0 + 10_000 + 3 * MINUTE_MS);
+  });
+
+  it("double déclenchement : la fin du chrono juste après « J'ai fini » est ignorée", () => {
+    const fini = transition(enPreparation(), { type: "FIN_PREPARATION" });
+    expect(transition(fini, { type: "TEMPS_ECOULE", maintenant: enPreparation().finChrono! })).toBe(fini);
+  });
+
+  it("après un rechargement, plus de chrono : on attend le clic", () => {
+    const s = transition(enPreparation(), { type: "INTERRUPTION" });
+    expect(s.phase).toBe("preparation");
+    expect(s.finChrono).toBeNull();
+  });
+
+  it("on peut basculer en audio seul si la caméra lâche", () => {
+    const s = transition(enPreparation(), { type: "CHANGER_MODE", mode: "audio" });
+    expect(s.mode).toBe("audio");
   });
 });
 
 describe("restitution", () => {
-  it("TERMINER mène à la réécoute et arrête le chrono", () => {
-    const session = enReecoute();
-    expect(session.phase).toBe("reecoute");
-    expect(session.finChrono).toBeNull();
+  it("la transcription est mise à jour en direct", () => {
+    const s = transition(enRestitution(), { type: "TRANSCRIRE", texte: "le frigo déplace la chaleur" });
+    expect(s.transcription).toBe("le frigo déplace la chaleur");
   });
 
-  it("la fin du chrono mène à la réécoute", () => {
-    const avant = enRestitution();
-    const session = transition(avant, { type: "TEMPS_ECOULE", maintenant: avant.finChrono! });
-    expect(session.phase).toBe("reecoute");
+  it("« J'ai terminé » passe à la correction et note l'heure de fin", () => {
+    const s = transition(enRestitution(), { type: "TERMINER", maintenant: T0 + 100_000 });
+    expect(s.phase).toBe("correction");
+    expect(s.finEnregistrement).toBe(T0 + 100_000);
+    expect(s.finChrono).toBeNull();
   });
 
-  it("en mode écrit, on écrit sa restitution", () => {
-    const session = transition(enRestitution("ecrit"), {
-      type: "ECRIRE_RESTITUTION",
-      texte: "L'infini…",
-    });
-    expect(session.texteRestitution).toBe("L'infini…");
+  it("la fin du temps de parole passe à la correction", () => {
+    const fin = enRestitution().finChrono!;
+    const s = transition(enRestitution(), { type: "TEMPS_ECOULE", maintenant: fin });
+    expect(s.phase).toBe("correction");
+    expect(s.finEnregistrement).toBe(fin);
   });
 
-  it("en mode oral, le texte de restitution est ignoré", () => {
-    const avant = enRestitution("oral");
-    expect(transition(avant, { type: "ECRIRE_RESTITUTION", texte: "x" })).toBe(avant);
-  });
-});
-
-describe("refaire la restitution", () => {
-  it("renvoie en préparation, compte l'essai et efface le texte", () => {
-    const ecrit = transition(enRestitution("ecrit"), { type: "ECRIRE_RESTITUTION", texte: "x" });
-    const session = transition(ecrit, { type: "REFAIRE_RESTITUTION" });
-    expect(session.phase).toBe("preparation");
-    expect(session.recommencements).toBe(1);
-    expect(session.texteRestitution).toBe("");
-    expect(session.finChrono).toBeNull();
+  it("recommencer revient à la préparation, sans chrono, et efface la transcription", () => {
+    const s = jouer(enRestitution(), { type: "TRANSCRIRE", texte: "raté" }, { type: "REFAIRE" });
+    expect(s.phase).toBe("preparation");
+    expect(s.recommencements).toBe(1);
+    expect(s.transcription).toBe("");
+    expect(s.finChrono).toBeNull();
   });
 
-  it("est possible depuis la réécoute", () => {
-    const session = transition(enReecoute(), { type: "REFAIRE_RESTITUTION" });
-    expect(session.phase).toBe("preparation");
+  it(`on ne peut recommencer que ${MAX_RECOMMENCEMENTS} fois`, () => {
+    let s = enRestitution();
+    for (let i = 0; i < MAX_RECOMMENCEMENTS; i++) {
+      s = jouer(s, { type: "REFAIRE" }, { type: "PRET", maintenant: T0 + i });
+    }
+    expect(s.recommencements).toBe(MAX_RECOMMENCEMENTS);
+    expect(transition(s, { type: "REFAIRE" })).toBe(s);
   });
 
-  it("est limité à 2 fois : 3 restitutions en tout", () => {
-    const refaireUneFois: Evenement[] = [
-      { type: "COMMENCER", maintenant: T0 },
-      { type: "REFAIRE_RESTITUTION" },
-    ];
-    const apresDeux = enchainer(enPreparation(), ...refaireUneFois, ...refaireUneFois);
-    expect(apresDeux.recommencements).toBe(2);
-
-    const troisieme = transition(apresDeux, { type: "COMMENCER", maintenant: T0 });
-    expect(transition(troisieme, { type: "REFAIRE_RESTITUTION" })).toBe(troisieme);
-
-    const reecoute = transition(troisieme, { type: "TERMINER" });
-    expect(transition(reecoute, { type: "REFAIRE_RESTITUTION" })).toBe(reecoute);
-  });
-});
-
-describe("interruption (rechargement pendant l'enregistrement)", () => {
-  it("compte comme un essai et renvoie en préparation", () => {
-    const session = transition(enRestitution(), { type: "INTERRUPTION" });
-    expect(session.phase).toBe("preparation");
-    expect(session.recommencements).toBe(1);
+  it("un rechargement pendant l'enregistrement compte comme un essai", () => {
+    const s = transition(enRestitution(), { type: "INTERRUPTION" });
+    expect(s.phase).toBe("preparation");
+    expect(s.recommencements).toBe(1);
   });
 
-  it("sans essai restant, mène à la réécoute", () => {
-    const dernier = { ...enRestitution(), recommencements: 2 };
-    expect(transition(dernier, { type: "INTERRUPTION" }).phase).toBe("reecoute");
+  it("au dernier essai, un rechargement mène à la correction, sans média", () => {
+    let s = enRestitution();
+    for (let i = 0; i < MAX_RECOMMENCEMENTS; i++) {
+      s = jouer(s, { type: "REFAIRE" }, { type: "PRET", maintenant: T0 + i });
+    }
+    s = transition(s, { type: "INTERRUPTION" });
+    expect(s.phase).toBe("correction");
+    expect(s.mode).toBe("ecrit");
   });
 
-  it("est ignorée en mode écrit : le texte est sauvegardé", () => {
-    const avant = enRestitution("ecrit");
-    expect(transition(avant, { type: "INTERRUPTION" })).toBe(avant);
+  it("en mode écrit, un rechargement ne perd rien", () => {
+    const ecrit = jouer(
+      auLancement(),
+      { type: "DEMARRER", maintenant: T0, mode: "ecrit" },
+      { type: "FIN_PREPARATION" },
+      { type: "PRET", maintenant: T0 },
+      { type: "TRANSCRIRE", texte: "mon texte" },
+    );
+    expect(transition(ecrit, { type: "INTERRUPTION" })).toBe(ecrit);
   });
 });
 
-describe("réécoute", () => {
-  it("« Voir le corrigé » mène au bilan", () => {
-    expect(enBilan().phase).toBe("bilan");
+describe("correction", () => {
+  const enCorrection = () => transition(enRestitution(), { type: "TERMINER", maintenant: T0 + 60_000 });
+
+  it("cocher puis décocher un point clé", () => {
+    const s = jouer(enCorrection(), { type: "BASCULER_POINT", index: 2 }, { type: "BASCULER_POINT", index: 0 });
+    expect(s.pointsCoches).toEqual([0, 2]);
+    expect(transition(s, { type: "BASCULER_POINT", index: 2 }).pointsCoches).toEqual([0]);
+  });
+
+  it("ignore un indice invalide", () => {
+    const s = enCorrection();
+    expect(transition(s, { type: "BASCULER_POINT", index: -1 })).toBe(s);
+    expect(transition(s, { type: "BASCULER_POINT", index: 1.5 })).toBe(s);
+  });
+
+  it("on écrit ses corrections", () => {
+    const s = transition(enCorrection(), { type: "ECRIRE_CORRECTIONS", texte: "oublié le compresseur" });
+    expect(s.corrections).toBe("oublié le compresseur");
+  });
+
+  it("le dernier morceau de transcription, arrivé en retard, est accepté", () => {
+    const s = transition(enCorrection(), { type: "TRANSCRIRE", texte: "fin de phrase" });
+    expect(s.transcription).toBe("fin de phrase");
+  });
+
+  it("une nouvelle session garde les réglages", () => {
+    const reglee = jouer(
+      nouvelleSession(),
+      { type: "FILTRER", filtres: { domaines: ["energie"] } },
+      { type: "TIRER", sujetId: "eolienne", dureeCible: 3 },
+      { type: "CHOISIR_SUJET" },
+      { type: "CHOISIR_PREPARATION", minutes: 15 },
+      { type: "DEMARRER", maintenant: T0, mode: "video" },
+      { type: "FIN_PREPARATION" },
+      { type: "PRET", maintenant: T0 },
+      { type: "TERMINER", maintenant: T0 + 1 },
+      { type: "NOUVELLE_SESSION" },
+    );
+    expect(reglee.phase).toBe("tirage");
+    expect(reglee.filtres).toEqual({ domaines: ["energie"] });
+    expect(reglee.dureePreparation).toBe(15);
+    expect(reglee.sujetId).toBeNull();
   });
 });
 
-describe("bilan", () => {
-  it("cocher deux fois un point le décoche", () => {
-    const coche = transition(enBilan(), { type: "BASCULER_POINT", index: 1 });
-    expect(coche.pointsCoches).toEqual([1]);
-    const decoche = transition(coche, { type: "BASCULER_POINT", index: 1 });
-    expect(decoche.pointsCoches).toEqual([]);
-  });
-
-  it("un index invalide est ignoré", () => {
-    const avant = enBilan();
-    expect(transition(avant, { type: "BASCULER_POINT", index: -1 })).toBe(avant);
-  });
-
-  it("on note un critère, et une nouvelle note remplace l'ancienne", () => {
-    let session = transition(enBilan(), { type: "NOTER_CRITERE", critere: "structure", note: 1 });
-    session = transition(session, { type: "NOTER_CRITERE", critere: "structure", note: 2 });
-    expect(session.notesCriteres).toEqual({ structure: 2 });
-  });
-
-  it("on ne peut plus refaire sa restitution après avoir vu le corrigé", () => {
-    const avant = enBilan();
-    expect(transition(avant, { type: "REFAIRE_RESTITUTION" })).toBe(avant);
-  });
-
-  it("NOUVELLE_SESSION repart au tirage, en gardant les filtres", () => {
-    const session = transition(enBilan(), { type: "NOUVELLE_SESSION" });
-    expect(session).toEqual(nouvelleSession(FILTRES));
-  });
-});
-
-describe("transitions interdites", () => {
-  it("on ne peut pas cocher de point avant le bilan", () => {
-    const avant = enReecoute();
-    expect(transition(avant, { type: "BASCULER_POINT", index: 0 })).toBe(avant);
-  });
-
-  it("on ne peut pas commencer la restitution pendant la recherche", () => {
-    const avant = enRecherche();
-    expect(transition(avant, { type: "COMMENCER", maintenant: T0 })).toBe(avant);
-  });
-
-  it("on ne peut pas recommencer une session en pleine recherche", () => {
-    const avant = enRecherche();
-    expect(transition(avant, { type: "NOUVELLE_SESSION" })).toBe(avant);
+describe("événements hors phase", () => {
+  it("sont ignorés (même objet renvoyé)", () => {
+    const tirage = nouvelleSession();
+    expect(transition(tirage, { type: "TERMINER", maintenant: T0 })).toBe(tirage);
+    const lancement = auLancement();
+    expect(transition(lancement, { type: "TRANSCRIRE", texte: "x" })).toBe(lancement);
+    const prep = enPreparation();
+    expect(transition(prep, { type: "BASCULER_POINT", index: 0 })).toBe(prep);
   });
 });

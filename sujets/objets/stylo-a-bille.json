@@ -1,0 +1,32 @@
+{
+  "id": "stylo-a-bille",
+  "domaine": "objets",
+  "niveau": "simple",
+  "titre": "Comment un stylo à bille écrit sans couler",
+  "consigne": "Expliquez pourquoi un stylo à bille laisse de l'encre sur le papier mais ne coule pas dans la poche.",
+  "fiche": {
+    "points_cles": [
+      "Au bout, une minuscule bille tourne librement, tenue par la pointe",
+      "La bille ferme le réservoir comme un bouchon",
+      "En roulant sur le papier, elle se couvre d'encre côté réservoir et la dépose côté papier",
+      "L'encre est épaisse et grasse : elle ne coule pas toute seule",
+      "La gravité amène l'encre vers la pointe : c'est pour ça qu'il écrit mal la tête en bas",
+      "Le stylo moderne a été popularisé par László Bíró dans les années 1940"
+    ],
+    "notions": [
+      "bille",
+      "viscosité de l'encre",
+      "gravité",
+      "capillarité"
+    ],
+    "pieges": [
+      "Oublier le rôle de bouchon de la bille"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Stylo à bille – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Stylo_%C3%A0_bille"
+    }
+  ]
+}

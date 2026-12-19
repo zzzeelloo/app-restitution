@@ -1,0 +1,32 @@
+{
+  "id": "four-micro-ondes",
+  "domaine": "maison",
+  "niveau": "moyen",
+  "titre": "Comment un micro-ondes chauffe les aliments",
+  "consigne": "Expliquez comment un four à micro-ondes chauffe la nourriture sans flamme ni résistance.",
+  "fiche": {
+    "points_cles": [
+      "Un magnétron produit des ondes électromagnétiques (environ 2,45 GHz), proches de celles du wifi",
+      "Les molécules d'eau sont des dipôles : un côté légèrement positif, l'autre négatif",
+      "Le champ électrique de l'onde change de sens des milliards de fois par seconde : les molécules d'eau tournent pour suivre",
+      "Ces mouvements et frottements entre molécules produisent de la chaleur dans l'aliment lui-même",
+      "Les parois métalliques et la grille de la porte renvoient les ondes et les gardent à l'intérieur",
+      "Le plateau tourne pour répartir la chauffe, car il y a des zones chaudes et des zones froides"
+    ],
+    "notions": [
+      "magnétron",
+      "onde électromagnétique",
+      "molécule d'eau (dipôle)",
+      "cage de Faraday"
+    ],
+    "pieges": [
+      "Croire que le micro-ondes chauffe « de l'intérieur vers l'extérieur » ou rend la nourriture radioactive"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Four à micro-ondes – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_micro-ondes"
+    }
+  ]
+}

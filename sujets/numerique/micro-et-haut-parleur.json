@@ -1,0 +1,33 @@
+{
+  "id": "micro-et-haut-parleur",
+  "domaine": "numerique",
+  "niveau": "moyen",
+  "titre": "Comment un micro capte la voix et comment un haut-parleur la restitue",
+  "consigne": "Expliquez le trajet de votre voix : de l'air qui vibre au signal électrique, puis de nouveau à l'air qui vibre.",
+  "fiche": {
+    "points_cles": [
+      "La voix est une onde de pression : l'air vibre, plus ou moins vite (hauteur) et plus ou moins fort (volume)",
+      "Dans un micro, une membrane très fine vibre avec l'air",
+      "Cette vibration devient un signal électrique : par exemple une bobine qui bouge près d'un aimant crée un courant (induction)",
+      "Le signal, très faible, est amplifié (et souvent numérisé, transmis, puis reconverti)",
+      "Le haut-parleur fait l'inverse : le courant traverse une bobine collée à une membrane, placée dans un aimant",
+      "La bobine est attirée puis repoussée au rythme du signal : la membrane pousse l'air et recrée le son"
+    ],
+    "notions": [
+      "onde sonore",
+      "membrane",
+      "induction électromagnétique",
+      "bobine et aimant",
+      "amplification"
+    ],
+    "pieges": [
+      "Oublier que micro et haut-parleur sont le même principe, utilisé dans un sens puis dans l'autre"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Haut-parleur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Haut-parleur"
+    }
+  ]
+}

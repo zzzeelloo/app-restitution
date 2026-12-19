@@ -1,0 +1,33 @@
+{
+  "id": "ampoule-led",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment une ampoule LED éclaire",
+  "consigne": "Expliquez comment une LED produit de la lumière, et pourquoi elle consomme moins qu'une ancienne ampoule.",
+  "fiche": {
+    "points_cles": [
+      "Une LED est une diode : un composant semi-conducteur qui laisse passer le courant dans un seul sens",
+      "Au passage du courant, des électrons rencontrent des « trous » et libèrent leur énergie sous forme de lumière (électroluminescence)",
+      "La couleur dépend du matériau semi-conducteur",
+      "Pour faire du blanc, on recouvre souvent une LED bleue d'une couche de phosphore jaune",
+      "Une ampoule à filament chauffait un fil jusqu'à le rendre incandescent : environ 95 % de l'énergie partait en chaleur",
+      "La LED produit beaucoup moins de chaleur, donc consomme beaucoup moins pour la même lumière"
+    ],
+    "notions": [
+      "diode",
+      "semi-conducteur",
+      "électroluminescence",
+      "phosphore",
+      "incandescence"
+    ],
+    "pieges": [
+      "Dire qu'une LED ne chauffe pas du tout : elle chauffe un peu, surtout à sa base"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Diode électroluminescente – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Diode_%C3%A9lectroluminescente"
+    }
+  ]
+}

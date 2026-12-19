@@ -1,0 +1,33 @@
+{
+  "id": "wifi",
+  "domaine": "numerique",
+  "niveau": "moyen",
+  "titre": "Comment le wifi transporte des données sans fil",
+  "consigne": "Expliquez comment une vidéo arrive de votre box à votre téléphone sans aucun câble.",
+  "fiche": {
+    "points_cles": [
+      "Le wifi utilise des ondes radio, autour de 2,4 GHz et 5 GHz",
+      "Les données sont des 0 et des 1 : on les code en modifiant l'onde (sa phase et son amplitude), c'est la modulation",
+      "La box émet, le téléphone capte avec son antenne et décode",
+      "Les données sont découpées en paquets, chacun avec une adresse, et renvoyés s'ils sont perdus",
+      "Plusieurs appareils partagent le canal à tour de rôle",
+      "Les murs et la distance affaiblissent le signal ; le 5 GHz va plus vite mais porte moins loin"
+    ],
+    "notions": [
+      "onde radio",
+      "fréquence",
+      "modulation",
+      "paquet",
+      "routeur"
+    ],
+    "pieges": [
+      "Croire que wifi et Internet sont la même chose : le wifi n'est que le dernier mètre jusqu'à la box"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Wi-Fi – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Wi-Fi"
+    }
+  ]
+}

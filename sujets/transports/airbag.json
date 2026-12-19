@@ -1,0 +1,32 @@
+{
+  "id": "airbag",
+  "domaine": "transports",
+  "niveau": "moyen",
+  "titre": "Comment fonctionne un airbag",
+  "consigne": "Expliquez comment un airbag se gonfle en une fraction de seconde lors d'un choc.",
+  "fiche": {
+    "points_cles": [
+      "Un capteur (accéléromètre) détecte une décélération brutale, signe d'un choc",
+      "Le calculateur décide en quelques millisecondes de déclencher",
+      "Une charge chimique s'enflamme et produit très vite un grand volume de gaz (souvent de l'azote)",
+      "Le sac se gonfle en environ 30 millisecondes, plus vite qu'un clignement d'œil",
+      "Des trous laissent le gaz s'échapper : le sac amortit en se dégonflant au lieu de faire rebondir",
+      "Il complète la ceinture, il ne la remplace pas"
+    ],
+    "notions": [
+      "accéléromètre",
+      "décélération",
+      "réaction chimique",
+      "amortissement"
+    ],
+    "pieges": [
+      "Croire que l'airbag se gonfle avec de l'air comprimé"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Coussin gonflable de sécurité – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Coussin_gonflable_de_s%C3%A9curit%C3%A9"
+    }
+  ]
+}

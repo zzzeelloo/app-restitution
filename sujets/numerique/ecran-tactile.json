@@ -1,0 +1,32 @@
+{
+  "id": "ecran-tactile",
+  "domaine": "numerique",
+  "niveau": "moyen",
+  "titre": "Comment un écran tactile sent ton doigt",
+  "consigne": "Expliquez comment l'écran de votre téléphone sait où vous le touchez.",
+  "fiche": {
+    "points_cles": [
+      "La plupart des téléphones ont un écran capacitif",
+      "Sous la vitre, une grille d'électrodes transparentes en lignes et en colonnes porte une petite charge électrique",
+      "Le corps humain conduit l'électricité : le doigt modifie localement le champ électrique (la capacité)",
+      "Le circuit mesure en permanence chaque croisement et repère où la capacité a changé",
+      "Cela permet de suivre plusieurs doigts à la fois (multitouch)",
+      "C'est pour ça qu'un gant épais ou un stylo en plastique ne marchent pas"
+    ],
+    "notions": [
+      "écran capacitif",
+      "électrode",
+      "condensateur",
+      "multitouch"
+    ],
+    "pieges": [
+      "Croire que l'écran détecte la pression ou la chaleur du doigt"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Écran tactile – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89cran_tactile"
+    }
+  ]
+}

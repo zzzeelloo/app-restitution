@@ -1,0 +1,32 @@
+{
+  "id": "parachute",
+  "domaine": "transports",
+  "niveau": "simple",
+  "titre": "Comment un parachute ralentit la chute",
+  "consigne": "Expliquez comment un parachute permet d'atterrir à une vitesse raisonnable.",
+  "fiche": {
+    "points_cles": [
+      "En tombant, on subit deux forces : le poids vers le bas et la résistance de l'air vers le haut",
+      "La résistance de l'air augmente avec la vitesse et avec la surface",
+      "Sans parachute, on atteint une vitesse limite d'environ 200 km/h",
+      "La voile ouvre une très grande surface : la résistance de l'air devient énorme",
+      "On ralentit jusqu'à une nouvelle vitesse limite, environ 20 km/h, où résistance et poids s'équilibrent",
+      "Les parachutes modernes en forme d'aile permettent aussi de se diriger"
+    ],
+    "notions": [
+      "poids",
+      "résistance de l'air (traînée)",
+      "vitesse limite",
+      "surface"
+    ],
+    "pieges": [
+      "Croire que le parachute fait remonter : la sensation vient du ralentissement brusque"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Parachute – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Parachute"
+    }
+  ]
+}

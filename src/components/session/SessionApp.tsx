@@ -3,47 +3,41 @@
 import { useRouter } from "next/navigation";
 import { use, useCallback, useEffect, useState } from "react";
 import { browser } from "react-dom";
-import { chargerAudio, effacerAudios } from "@/lib/audio";
-import { DUREE_RECHERCHE_MS, tempsRestant } from "@/lib/chrono";
-import { creerEntree } from "@/lib/historique";
-import { couperMicro, demanderMicro } from "@/lib/micro";
-import {
-  DELAI_CHANGEMENT_MS,
-  nouvelleSession,
-  peutChangerSujet,
-  transition,
-  type Evenement,
-  type Session,
-} from "@/lib/session";
+import { tempsRestant } from "@/lib/chrono";
+import { chargerEnregistrement, effacerEnregistrements } from "@/lib/enregistrement";
+import { couperMedia, demanderMedia, type StatutMedia } from "@/lib/media";
+import { creerPassage } from "@/lib/passage";
+import { nouvelleSession, transition, type Evenement, type Session } from "@/lib/session";
 import { chargerSession, sauvegarderSession } from "@/lib/stockage";
-import { enregistrerDansHistorique } from "@/lib/stockage-historique";
+import { demanderStockagePersistant, enregistrerPassage } from "@/lib/stockage-passages";
 import type { Sujet } from "@/lib/sujet";
-import { tirerSujet } from "@/lib/tirage";
-import EcranBilan from "./EcranBilan";
+import EcranCorrection from "./EcranCorrection";
 import EcranLancement from "./EcranLancement";
 import EcranPreparation from "./EcranPreparation";
-import EcranRecherche from "./EcranRecherche";
-import EcranReecoute from "./EcranReecoute";
 import EcranRestitution from "./EcranRestitution";
 import EcranTirage from "./EcranTirage";
 
 /** Fréquence à laquelle on vérifie le chrono (le temps restant, lui, vient de l'heure de fin). */
 const INTERVALLE_CHRONO_MS = 250;
 
-const ALERTES_MICRO = {
-  refuse: "L'accès au micro est bloqué : vous ferez cette restitution à l'écrit.",
-  absent: "Le micro n'est plus disponible : vous ferez cette restitution à l'écrit.",
-};
-
 export type Envoyer = (evenement: Evenement) => void;
 /** Pour les événements qui ont besoin de l'heure : on la lit au moment du clic. */
 export type EnvoyerAvecHeure = (creer: (maintenant: number) => Evenement) => void;
 
+/** Caméra et micro : le flux vit dans l'onglet, jamais dans la session sauvegardée. */
+export type Media = {
+  statut: StatutMedia;
+  flux: MediaStream | null;
+  /** Demande (ou redemande) l'accès. `avecVideo: false` pour le micro seul. */
+  activer: (avecVideo?: boolean) => Promise<StatutMedia>;
+  enCours: boolean;
+};
+
 function sessionDeDepart(catalogue: readonly Sujet[]): Session {
   const sauvegardee = chargerSession((id) => catalogue.some((s) => s.id === id));
   if (!sauvegardee) return nouvelleSession();
-  // Un rechargement pendant un enregistrement le perd : la machine à états
-  // décide de la suite (nouvel essai, ou réécoute s'il n'en reste plus).
+  // Un rechargement coupe la caméra et perd l'enregistrement en cours : la
+  // machine à états décide de la suite (nouvel essai, attente, ou correction).
   return transition(sauvegardee, { type: "INTERRUPTION" });
 }
 
@@ -59,9 +53,9 @@ export default function SessionApp({ catalogue }: Props) {
   const router = useRouter();
   const [session, setSession] = useState<Session>(() => sessionDeDepart(catalogue));
   const [maintenant, setMaintenant] = useState(() => Date.now());
-  /** Flux du micro pendant la restitution orale. Jamais sauvegardé : il n'existe que dans cet onglet. */
   const [flux, setFlux] = useState<MediaStream | null>(null);
-  const [alerteMicro, setAlerteMicro] = useState<string | null>(null);
+  const [statutMedia, setStatutMedia] = useState<StatutMedia>("inconnu");
+  const [demandeEnCours, setDemandeEnCours] = useState(false);
 
   const envoyer = useCallback<Envoyer>((evenement) => {
     setSession((courante) => transition(courante, evenement));
@@ -83,7 +77,7 @@ export default function SessionApp({ catalogue }: Props) {
 
   // Tant qu'un chrono tourne, on regarde l'heure régulièrement. TEMPS_ECOULE est
   // envoyé à chaque fois : la machine à états l'ignore tant que la fin n'est pas atteinte.
-  const { finChrono, phase, mode } = session;
+  const { finChrono, phase } = session;
   useEffect(() => {
     if (finChrono === null) return;
     const id = setInterval(() => {
@@ -94,55 +88,57 @@ export default function SessionApp({ catalogue }: Props) {
     return () => clearInterval(id);
   }, [finChrono, envoyer]);
 
-  // Hors restitution, le micro est coupé (l'indicateur d'enregistrement du navigateur s'éteint).
+  const activer = useCallback(
+    async (avecVideo = true): Promise<StatutMedia> => {
+      setDemandeEnCours(true);
+      const resultat = await demanderMedia(avecVideo);
+      setDemandeEnCours(false);
+      setStatutMedia(resultat.statut);
+      setFlux((ancien) => {
+        couperMedia(ancien);
+        return "flux" in resultat ? resultat.flux : null;
+      });
+      return resultat.statut;
+    },
+    [],
+  );
+
+  // La caméra sert au test (lancement), au cadrage juste avant de parler (fin de
+  // la préparation) et à l'enregistrement. Pendant les 15 à 30 min de réflexion,
+  // elle est coupée : pas de voyant allumé pour rien.
+  const cameraUtile =
+    phase === "lancement" || phase === "restitution" || (phase === "preparation" && finChrono === null);
   useEffect(() => {
-    if (phase !== "restitution") couperMicro(flux);
-  }, [phase, flux]);
-
-  // « Je commence » : en mode oral, on reprend le micro (le navigateur se souvient
-  // de l'accord donné au lancement). S'il fait défaut, on bascule à l'écrit.
-  const commencer = useCallback(async () => {
-    if (mode === "oral") {
-      const resultat = await demanderMicro();
-      if (resultat.statut !== "autorise") {
-        setAlerteMicro(ALERTES_MICRO[resultat.statut]);
-        envoyer({ type: "PASSER_A_L_ECRIT" });
-        return;
-      }
-      setFlux(resultat.flux);
+    if (!cameraUtile && flux) {
+      couperMedia(flux);
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- on synchronise avec le matériel
+      setFlux(null);
     }
-    envoyerAvecHeure((t) => ({ type: "COMMENCER", maintenant: t }));
-  }, [mode, envoyer, envoyerAvecHeure]);
+  }, [cameraUtile, flux]);
+  // En quittant la page, on coupe tout.
+  useEffect(() => () => couperMedia(flux), [flux]);
 
-  // Changer de sujet : nouveau tirage avec les mêmes filtres, sans retomber sur le sujet actuel.
-  const { filtres, sujetId } = session;
-  const changerSujet = useCallback(() => {
-    const nouveau = tirerSujet(catalogue, filtres, sujetId);
-    if (!nouveau) return;
-    const ok = window.confirm(
-      "Changer de sujet ? Vos notes seront effacées et le chrono repartira à 30:00. " +
-        "Vous ne pourrez le faire qu'une fois.",
-    );
-    if (ok) envoyerAvecHeure((t) => ({ type: "CHANGER_SUJET", sujetId: nouveau.id, maintenant: t }));
-  }, [catalogue, filtres, sujetId, envoyerAvecHeure]);
+  const media: Media = { statut: statutMedia, flux, activer, enCours: demandeEnCours };
 
-  const sujet = catalogue.find((s) => s.id === sujetId);
+  const sujet = catalogue.find((s) => s.id === session.sujetId);
   const restantMs = finChrono === null ? 0 : tempsRestant(finChrono, maintenant);
 
-  // « Terminer et enregistrer » : le score est figé dans l'historique avec le
-  // dernier enregistrement, puis on repart d'une session vierge.
+  // « Enregistrer et verrouiller » : le passage est figé avec le dernier
+  // enregistrement, qui ne sera visible qu'après 24 h.
   const terminer = useCallback(async () => {
     if (!sujet) return;
-    const audio = session.mode === "oral" ? await chargerAudio(session.recommencements) : undefined;
-    const avecAudio = audio !== undefined && audio.size > 0;
-    const entree = creerEntree(session, sujet, Date.now(), avecAudio);
-    await enregistrerDansHistorique(entree, avecAudio ? audio : null);
-    await effacerAudios();
+    const enregistrement =
+      session.mode === "ecrit" ? undefined : await chargerEnregistrement(session.recommencements);
+    const avecMedia = enregistrement !== undefined && enregistrement.size > 0;
+    const passage = creerPassage(session, sujet, avecMedia);
+    await demanderStockagePersistant();
+    await enregistrerPassage(passage, avecMedia ? enregistrement : null);
+    await effacerEnregistrements();
     // Sauvegardée tout de suite : on quitte la page juste après.
     const suivante = transition(session, { type: "NOUVELLE_SESSION" });
     sauvegarderSession(suivante);
     setSession(suivante);
-    router.push(`/historique#${entree.id}`);
+    router.push(`/historique#${passage.id}`);
   }, [session, sujet, router]);
 
   if (phase === "tirage") {
@@ -150,12 +146,7 @@ export default function SessionApp({ catalogue }: Props) {
   }
   // Après le tirage, le sujet existe toujours : la machine à états l'exige pour en
   // sortir, et une sauvegarde qui pointe vers un sujet retiré est ignorée au chargement.
-  if (!sujet) throw new Error(`Sujet introuvable : ${sujetId}`);
-
-  const changement =
-    peutChangerSujet(session, maintenant) && tirerSujet(catalogue, filtres, sujetId) !== null
-      ? { restantMs: restantMs - (DUREE_RECHERCHE_MS - DELAI_CHANGEMENT_MS), changer: changerSujet }
-      : null;
+  if (!sujet) throw new Error(`Sujet introuvable : ${session.sujetId}`);
 
   switch (phase) {
     case "lancement":
@@ -163,18 +154,9 @@ export default function SessionApp({ catalogue }: Props) {
         <EcranLancement
           sujet={sujet}
           session={session}
+          media={media}
           envoyer={envoyer}
           envoyerAvecHeure={envoyerAvecHeure}
-        />
-      );
-    case "recherche":
-      return (
-        <EcranRecherche
-          sujet={sujet}
-          session={session}
-          restantMs={restantMs}
-          envoyer={envoyer}
-          changement={changement}
         />
       );
     case "preparation":
@@ -182,8 +164,10 @@ export default function SessionApp({ catalogue }: Props) {
         <EcranPreparation
           sujet={sujet}
           session={session}
-          alerteMicro={alerteMicro}
-          commencer={commencer}
+          restantMs={restantMs}
+          media={media}
+          envoyer={envoyer}
+          envoyerAvecHeure={envoyerAvecHeure}
         />
       );
     case "restitution":
@@ -194,11 +178,15 @@ export default function SessionApp({ catalogue }: Props) {
           restantMs={restantMs}
           flux={flux}
           envoyer={envoyer}
+          envoyerAvecHeure={envoyerAvecHeure}
         />
       );
-    case "reecoute":
-      return <EcranReecoute sujet={sujet} session={session} envoyer={envoyer} />;
-    case "bilan":
-      return <EcranBilan sujet={sujet} session={session} envoyer={envoyer} terminer={terminer} />;
+    case "correction":
+      return <EcranCorrection sujet={sujet} session={session} envoyer={envoyer} terminer={terminer} />;
   }
+}
+
+/** Efface les essais d'une session précédente avant d'en commencer une. */
+export function nettoyerEssais(): void {
+  void effacerEnregistrements();
 }

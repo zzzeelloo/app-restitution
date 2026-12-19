@@ -1,0 +1,33 @@
+{
+  "id": "pain-qui-leve",
+  "domaine": "vivant",
+  "niveau": "simple",
+  "titre": "Comment le pain lève",
+  "consigne": "Expliquez pourquoi la pâte à pain gonfle et devient aérée.",
+  "fiche": {
+    "points_cles": [
+      "La levure est un champignon microscopique vivant",
+      "Elle mange les sucres de la farine et produit du gaz carbonique et un peu d'alcool : c'est la fermentation",
+      "En pétrissant, on forme le gluten, un réseau élastique de protéines",
+      "Le gluten retient les bulles de gaz comme un ballon : la pâte gonfle",
+      "À la cuisson, les bulles se dilatent encore, l'alcool s'évapore et la levure meurt",
+      "La mie garde la forme des bulles, la croûte dore (réaction de Maillard)"
+    ],
+    "notions": [
+      "levure",
+      "fermentation",
+      "gaz carbonique",
+      "gluten",
+      "réaction de Maillard"
+    ],
+    "pieges": [
+      "Oublier le gluten : sans lui, le gaz s'échappe"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Levure de boulanger – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Levure_de_boulanger"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "casque-antibruit",
+  "domaine": "numerique",
+  "niveau": "expert",
+  "titre": "Comment un casque antibruit supprime le son",
+  "consigne": "Expliquez comment un casque à réduction de bruit active fait disparaître le bruit autour de vous.",
+  "fiche": {
+    "points_cles": [
+      "Un son est une onde de pression qui alterne surpressions et dépressions",
+      "Des micros sur le casque captent le bruit ambiant",
+      "Une puce calcule l'onde inverse : une dépression là où il y a une surpression",
+      "Le haut-parleur joue cette anti-onde en plus de la musique",
+      "Les deux ondes s'annulent (interférence destructive) : le bruit diminue",
+      "Ça marche surtout pour les bruits graves et réguliers (moteur d'avion) ; les aigus sont bloqués par l'isolation passive des coussinets"
+    ],
+    "notions": [
+      "onde sonore",
+      "phase",
+      "interférence destructive",
+      "réduction de bruit passive et active"
+    ],
+    "pieges": [
+      "Croire que le casque bloque seulement le son en bouchant les oreilles"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Contrôle actif du bruit – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_actif_du_bruit"
+    }
+  ]
+}

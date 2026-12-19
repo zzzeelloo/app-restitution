@@ -1,0 +1,33 @@
+{
+  "id": "barrage-hydroelectrique",
+  "domaine": "energie",
+  "niveau": "moyen",
+  "titre": "Comment un barrage produit de l'électricité",
+  "consigne": "Expliquez comment l'eau retenue derrière un barrage devient de l'électricité.",
+  "fiche": {
+    "points_cles": [
+      "Le barrage retient l'eau en hauteur : elle a de l'énergie potentielle",
+      "On laisse descendre l'eau dans des conduites forcées : elle prend de la vitesse",
+      "L'eau fait tourner une turbine",
+      "La turbine entraîne un alternateur, qui produit le courant par induction",
+      "Plus la chute est haute et le débit grand, plus on produit",
+      "On peut arrêter ou lancer la production très vite, et même remonter l'eau quand l'électricité est en trop (stations de pompage)"
+    ],
+    "notions": [
+      "énergie potentielle",
+      "conduite forcée",
+      "turbine",
+      "alternateur",
+      "station de pompage"
+    ],
+    "pieges": [
+      "Croire que l'eau est « consommée » : elle repart dans la rivière"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Centrale hydroélectrique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Centrale_hydro%C3%A9lectrique"
+    }
+  ]
+}

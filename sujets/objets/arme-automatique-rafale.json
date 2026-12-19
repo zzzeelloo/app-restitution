@@ -1,0 +1,33 @@
+{
+  "id": "arme-automatique-rafale",
+  "domaine": "objets",
+  "niveau": "expert",
+  "titre": "Comment une arme automatique tire en rafale sans électricité",
+  "consigne": "Expliquez d'où vient l'énergie qui fait tirer une arme automatique coup après coup, sans moteur ni pile.",
+  "fiche": {
+    "points_cles": [
+      "L'énergie vient de la poudre : en brûlant, elle produit des gaz sous très forte pression qui poussent la balle",
+      "Une partie de cette énergie est récupérée, soit par un emprunt de gaz dans le canon, soit par le recul (culasse qui recule)",
+      "Ce gaz ou ce recul repousse la culasse en arrière : elle éjecte la douille vide et comprime un ressort",
+      "Le ressort renvoie la culasse en avant : elle prend une nouvelle cartouche dans le chargeur et la place dans la chambre",
+      "Tant que la détente reste appuyée, le percuteur frappe à nouveau : le cycle recommence seul, jusqu'à vider le chargeur",
+      "Différence avec le semi-automatique : une seule balle par appui sur la détente"
+    ],
+    "notions": [
+      "poudre et gaz",
+      "emprunt de gaz",
+      "culasse",
+      "ressort récupérateur",
+      "cycle de tir"
+    ],
+    "pieges": [
+      "Croire qu'il y a un moteur ou une source d'énergie extérieure : tout vient de l'énergie de la cartouche précédente"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Arme automatique – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Arme_automatique"
+    }
+  ]
+}

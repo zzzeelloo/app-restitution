@@ -1,0 +1,33 @@
+{
+  "id": "imprimante",
+  "domaine": "objets",
+  "niveau": "moyen",
+  "titre": "Comment une imprimante dépose l'encre",
+  "consigne": "Expliquez comment une imprimante à jet d'encre reproduit un texte ou une photo.",
+  "fiche": {
+    "points_cles": [
+      "La tête d'impression a des centaines de buses microscopiques",
+      "Elle va de gauche à droite pendant que le papier avance ligne par ligne",
+      "Pour éjecter une goutte, soit une résistance chauffe l'encre et une bulle la pousse (jet thermique), soit un cristal piézoélectrique se déforme",
+      "Les couleurs sont faites avec quatre encres : cyan, magenta, jaune et noir (CMJN)",
+      "Les points sont si petits et si serrés que l'œil mélange les couleurs (trame)",
+      "L'imprimante laser, elle, utilise de la poudre (toner) collée par électricité statique puis fondue"
+    ],
+    "notions": [
+      "buse",
+      "jet thermique",
+      "piézoélectricité",
+      "CMJN",
+      "trame"
+    ],
+    "pieges": [
+      "Croire que l'imprimante mélange les encres avant de les déposer"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Imprimante à jet d'encre – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Imprimante_%C3%A0_jet_d%27encre"
+    }
+  ]
+}

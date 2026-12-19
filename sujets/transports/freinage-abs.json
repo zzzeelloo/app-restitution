@@ -1,0 +1,32 @@
+{
+  "id": "freinage-abs",
+  "domaine": "transports",
+  "niveau": "expert",
+  "titre": "Comment l'ABS empêche les roues de bloquer",
+  "consigne": "Expliquez à quoi sert l'ABS et ce qu'il fait pendant un freinage d'urgence.",
+  "fiche": {
+    "points_cles": [
+      "Si une roue se bloque, elle glisse : on freine moins bien et on ne peut plus tourner",
+      "Un capteur sur chaque roue mesure sa vitesse de rotation",
+      "Un calculateur compare les roues : une roue qui ralentit brutalement va se bloquer",
+      "Il relâche alors un instant la pression de freinage sur cette roue, puis la remet",
+      "Ce cycle se répète plusieurs fois par seconde : on sent la pédale vibrer",
+      "La roue reste à la limite de l'adhérence : on freine fort tout en gardant la direction"
+    ],
+    "notions": [
+      "adhérence",
+      "capteur de vitesse",
+      "calculateur",
+      "modulation de pression"
+    ],
+    "pieges": [
+      "Croire que l'ABS raccourcit toujours la distance de freinage : son but premier est de pouvoir diriger"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Système antiblocage des roues – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_antiblocage_des_roues"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "cocotte-minute",
+  "domaine": "maison",
+  "niveau": "moyen",
+  "titre": "Comment une cocotte-minute cuit plus vite",
+  "consigne": "Expliquez pourquoi les aliments cuisent plus vite dans un autocuiseur.",
+  "fiche": {
+    "points_cles": [
+      "Dans une casserole ouverte, l'eau ne dépasse pas 100 °C : au-delà elle s'évapore",
+      "La cocotte est fermée hermétiquement : la vapeur ne s'échappe pas, la pression monte",
+      "Plus la pression est haute, plus l'eau bout à haute température : environ 120 °C dans une cocotte",
+      "Les aliments sont donc cuits plus chauds, et la cuisson va beaucoup plus vite",
+      "La soupape laisse sortir l'excès de vapeur pour garder une pression sûre",
+      "Une soupape de sécurité s'ouvre en cas de problème"
+    ],
+    "notions": [
+      "pression",
+      "point d'ébullition",
+      "vapeur",
+      "soupape"
+    ],
+    "pieges": [
+      "Dire que c'est la pression elle-même qui « écrase » et cuit les aliments"
+    ]
+  },
+  "references": [
+    {
+      "titre": "Autocuiseur – Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Autocuiseur"
+    }
+  ]
+}
