@@ -3,6 +3,7 @@ import { Cormorant_Garamond, IBM_Plex_Mono, Space_Grotesk } from "next/font/goog
 import Link from "next/link";
 import EffetsEncre from "@/components/EffetsEncre";
 import Logo from "@/components/Logo";
+import Notifications from "@/components/passages/Notifications";
 import "./globals.css";
 
 // Les trois polices de la charte. next/font les télécharge au build et les sert
@@ -26,9 +27,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Culturizz : cherche, comprends, raconte",
+  title: "Culturizz : explique, revois-toi, progresse",
   description:
-    "Tirez un sujet, cherchez 30 minutes sans IA, racontez-le à l'oral, puis comparez-vous au corrigé.",
+    "Expliquez à voix haute comment marchent les objets du quotidien, corrigez-vous sur la transcription, puis revoyez-vous à froid 24 h plus tard.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex min-h-full flex-col">
         <EffetsEncre />
+        <Notifications />
         <header className="border-b-2 border-encre">
           <nav className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-3">
             <Link href="/" aria-label="Culturizz, accueil" className="transition-transform hover:-rotate-2">
@@ -52,7 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </li>
               <li>
                 <Link href="/historique" className="hover:text-signal-fonce">
-                  Historique
+                  Passages
                 </Link>
               </li>
             </ul>
@@ -63,7 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
         <footer className="mt-12 border-t border-encre">
           <p className="meta mx-auto w-full max-w-5xl px-4 py-4">
-            Culturizz — cherche sans IA, raconte de mémoire.
+            Culturizz — explique à voix haute, revois-toi à froid.
           </p>
         </footer>
       </body>

@@ -4,6 +4,7 @@ import { useMemo, useRef, useState, type CSSProperties } from "react";
 import { couleurDomaine } from "@/lib/couleurs";
 import { genererEclats, type Eclat } from "@/lib/eclats";
 import { libelleDomaine } from "@/lib/libelles";
+import { DUREE_CIBLE } from "@/lib/niveaux";
 import { numeroDossier, toursPourVitesse, TOURS_PAR_LANCER } from "@/lib/roue";
 import type { Session } from "@/lib/session";
 import type { Sujet } from "@/lib/sujet";
@@ -105,7 +106,7 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
     tireEnAttente.current = null;
     setEnRotation(false);
     if (!tire) return;
-    envoyer({ type: "TIRER", sujetId: tire.id });
+    envoyer({ type: "TIRER", sujetId: tire.id, dureeCible: DUREE_CIBLE[tire.niveau] });
     if (!mouvementReduit()) {
       const { fond } = couleurDomaine(tire.domaine);
       const couleurs = [fond, fond, "#20201E", "#F8F6F0", "#E64B35", "#B8B5AC"];
@@ -125,8 +126,8 @@ export default function EcranTirage({ catalogue, session, sujet, envoyer }: Prop
           Faites tourner la <Souligne>roue</Souligne>.
         </h1>
         <p className="max-w-xl font-serif text-xl italic leading-snug text-encre/80">
-          Choisissez les domaines qui vous tentent : la roue ne contiendra que leurs sujets.
-          Relancez autant que vous voulez avant de commencer la recherche.
+          Une question sur un objet du quotidien, à expliquer à voix haute. Choisissez les domaines
+          qui vous tentent, et relancez autant que vous voulez.
         </p>
       </header>
 
